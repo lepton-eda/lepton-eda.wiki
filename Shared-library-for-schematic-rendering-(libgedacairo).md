@@ -1,6 +1,6 @@
 **Note: This wiki page will be moved to the [main gEDA wiki](http://geda.seul.org/wiki) when I get back editing privileges there.**
 
-This page describes the "libgedacairo" development branch and its current status.
+This page describes the "libgedacairo" development branch and its current status.  See also [the Launchpad blueprint](https://blueprints.launchpad.net/geda/+spec/libgedacairo).
 
 ## Overview
 
