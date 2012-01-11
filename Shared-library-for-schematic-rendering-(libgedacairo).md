@@ -31,10 +31,12 @@ At the moment, all of the core functionality for the library is implemented.  Th
 
 The `EdaRenderer` drawing methods are based on lower-level primitive drawing functions, which manage coordinate transformations and hinting.  These are also accessible to library users, and are useful e.g. for drawing rubber band or other overlay/hint graphics.
 
-**Still to do:** Add `libgedacairo.pc` to help 3rd party applications; API documentation; arc and picture drawing under transformation.
+**Still to do:** API documentation.
 
 ### Integration into gschem
 
-Good progress has been made on integrating `libgedacairo` into `gschem`.  All of the normal rendering operations now take place via an `EdaRenderer`.  The current problems are with "rubber" rendering.  At the moment, objects being created or modified are rendered directly from parameters stored in `GSCHEM_TOPLEVEL`.  Ideally, `gschem` should create a temporary `OBJECT`, and render it the normal way.
+Good progress has been made on integrating `libgedacairo` into `gschem`.  All of the normal rendering operations now take place via an `EdaRenderer`.
+
+There is quite a lot of duplicative code for dealing with "rubber" rendering.  At the moment, objects being created or modified are rendered directly from parameters stored in `GSCHEM_TOPLEVEL`.  Ideally, `gschem` should create a temporary `OBJECT`, and render it the normal way.
 
 There are also some rudimentary, initial patch for printing using `libgedacairo` via native print dialogs.
