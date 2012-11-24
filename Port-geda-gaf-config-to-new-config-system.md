@@ -19,3 +19,99 @@ This blueprint is still in the progress of being defined.
 4. Remaining configuration variable will need handling more carefully.  Particular difficulties will be presented by items that have very complex interactions (e.g. component library) or that are likely to be accessed very frequently and that may have performance implications (e.g. anything affecting rendering or netlisting).
 
 Configuration UI and writeback of changed configuration variables is _not_ within the scope of this blueprint.
+
+## List of RC configuration functions
+
+This section lists known functions used in RC files for configuration purposes, and any notes on how to transition them.
+
+### libgeda
+
+* `component-library`
+* `component-library-command`
+* `component-library-funcs`
+* `reset-component-library`
+* `source-library`
+* `source-library-search`
+* `reset-source-library`
+* `world-size`
+* `untitled-name`
+* `scheme-directory`
+* `bitmap-directory`
+* `bus-ripper-symname`
+* `attribute-promotion`
+* `promote-invisible`
+* `keep-invisible`
+* `always-promote-attributes`
+* `make-backup-files`
+* `print-color-map`
+
+### gschem
+
+* `net-endpoint-mode`
+* `net-midpoint-mode`
+* `net-direction-mode`
+* `net-selection-mode`
+* `net-style`
+* `bus-style`
+* `pin-style`
+* `line-style`
+* `zoom-with-pan`
+* `action-feedback-mode`
+* `text-feedback`
+* `text-display-zoomfactor`
+* `scrollbars`
+* `scrollbar-update`
+* `object-clipping`
+* `embed-components`
+* `component-dialog-attributes`
+* `logging`
+* `text-size`
+* `snap-size`
+* `text-caps-style`
+* `logging-destination`
+* `attribute-name`
+* `print-paper`
+* `print-orientation`
+* `print-color`
+* `image-color`
+* `image-size`
+* `log-window`
+* `log-window-type`
+* `third-button`
+* `middle-button`
+* `scroll-wheel`
+* `net-consolidate`
+* `file-preview`
+* `enforce-hierarchy`
+* `text-origin-marker`
+* `fast-mousepan`
+* `raise-dialog-boxes-on-expose`
+* `continue-component-place`
+* `undo-levels`
+* `undo-control`
+* `undo-type`
+* `undo-panzoom`
+* `draw-grips`
+* `netconn-rubberband`
+* `magnetic-net-mode`
+* `sort-component-library`
+* `add-menu`
+* `window-size`
+* `warp-cursor`
+* `toolbars`
+* `handleboxes`
+* `bus-ripper-size`
+* `bus-ripper-type`
+* `bus-ripper-rotation`
+* `force-boundingbox`
+* `dots-grid-dot-size`
+* `dots-grid-mode`
+* `dots-grid-fixed-threshold`
+* `mesh-grid-display-threshold`
+* `add-attribute-offset`
+* `mousepan-gain`
+* `keyboardpan-gain`
+* `select-slack-pixels`
+* `zoom-gain`
+* `scrollpan-steps`
+* `auto-save-interval`
