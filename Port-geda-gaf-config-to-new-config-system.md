@@ -10,9 +10,9 @@ This blueprint is still in the progress of being defined, although some prelimin
 
 ## Tasks
 
-1. Get applications to load the new configuration files.  This can be carried out initially by hooking into the libgeda `g_rc_parse` functions in `libgeda/src/g_rc.c`.  Done; see [commit 603f0c3c](https://github.com/peter-b/geda-gaf/commit/603f0c3cb51c87ef5d15f8593a8b04005ecb3369).
+1. Get applications to load the new configuration files.  This can be carried out initially by hooking into the libgeda `g_rc_parse` functions in `libgeda/src/g_rc.c`.  **DONE**; see [commit 603f0c3c](https://github.com/peter-b/geda-gaf/commit/603f0c3cb51c87ef5d15f8593a8b04005ecb3369).
 
-2. Ensure that the appropriate configuration context can be accessed while loading an RC file, by using a Guile fluid and a new `g_rc_rc_config()` function.  Done; see [commit 603f0c3c](https://github.com/peter-b/geda-gaf/commit/603f0c3cb51c87ef5d15f8593a8b04005ecb3369).
+2. Ensure that the appropriate configuration context can be accessed while loading an RC file, by using a Guile fluid and a new `g_rc_rc_config()` function.  **DONE**; see [commit 603f0c3c](https://github.com/peter-b/geda-gaf/commit/603f0c3cb51c87ef5d15f8593a8b04005ecb3369).
 
 3. Start porting less frequently-accessed / widely-used configuration variables over to the new config system, in a backwards-compatible way.  For example, add `(gschem deprecated-config)` Scheme module, containing definitions of Scheme functions that replace legacy RC functions with calls to the new config system.  Make sure they also print a "deprecated" warning message.
 
