@@ -62,6 +62,7 @@ Ported:
 * `net-midpoint-mode`: Remove.
 * `object-clipping`: Remove.
 * `text-origin-marker`: Remove.
+* `text-display-zoomfactor`: Remove.
 
 Not ported yet:
 
@@ -70,7 +71,6 @@ Not ported yet:
 * `zoom-with-pan`
 * `action-feedback-mode`
 * `text-feedback`
-* `text-display-zoomfactor`
 * `scrollbars`
 * `scrollbar-update`
 * `embed-components`
