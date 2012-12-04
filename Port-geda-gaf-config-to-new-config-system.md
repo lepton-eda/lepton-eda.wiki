@@ -125,3 +125,21 @@ Not ported yet:
 * `zoom-gain`
 * `scrollpan-steps`
 * `auto-save-interval`
+
+### gnetlist
+
+Not ported yet:
+
+* `net-naming-priority`
+* `hierarchy-traversal`
+* `hierarchy-uref-mangle`
+* `hierarchy-netname-mangle`
+* `hierarchy-netattrib-mangle`
+* `hierarchy-uref-separator`
+* `hierarchy-netname-separator`
+* `hierarchy-netattrib-separator`
+* `hierarchy-netattrib-order`
+* `hierarchy-netname-order`
+* `hierarchy-uref-order`
+* `unnamed-netname`
+* `unnamed-busname`
