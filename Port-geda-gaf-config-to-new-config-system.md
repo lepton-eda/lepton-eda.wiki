@@ -6,7 +6,9 @@ gEDA has a fairly serious security vulnerability in the fact that it executes rc
 
 ## Current status
 
-Simpler configuration variables are in the process of being ported.  A good solution to more challenging settings (e.g. libraries) still needs to be defined.
+Simpler configuration variables are in the process of being ported.
+
+This blueprint depends on the ["per-project-libraries" blueprint](https://blueprints.launchpad.net/geda/+spec/per-project-libraries).
 
 ## Tasks
 
