@@ -65,6 +65,7 @@ Ported:
 * `text-origin-marker`: Remove.
 * `text-display-zoomfactor`: Remove.
 * `text-feedback`: Remove.
+* `scrollbar-update`: Remove.
 
 Not ported yet:
 
@@ -73,7 +74,6 @@ Not ported yet:
 * `zoom-with-pan`
 * `action-feedback-mode`
 * `scrollbars`
-* `scrollbar-update`
 * `embed-components`
 * `component-dialog-attributes`
 * `logging`
