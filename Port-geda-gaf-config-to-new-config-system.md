@@ -47,14 +47,17 @@ This section lists known functions used in RC files for configuration purposes, 
 
 ### gschem
 
+* `print-paper`: **gschem.printing→paper** = _[string]_ PWG 5101.1-2002 paper name.
+* `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
+* `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
+* `net-style`: Remove.
+* `bus-style`: Remove.
+* `pin-style`: Remove.
+* `line-style`: Remove.
 * `net-endpoint-mode`
 * `net-midpoint-mode`
 * `net-direction-mode`
 * `net-selection-mode`
-* `net-style`
-* `bus-style`
-* `pin-style`
-* `line-style`
 * `zoom-with-pan`
 * `action-feedback-mode`
 * `text-feedback`
@@ -70,9 +73,6 @@ This section lists known functions used in RC files for configuration purposes, 
 * `text-caps-style`
 * `logging-destination`
 * `attribute-name`
-* `print-paper`: **gschem.printing→paper** = _[string]_ PWG 5101.1-2002 paper name.
-* `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
-* `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
 * `image-color`
 * `image-size`
 * `log-window`
