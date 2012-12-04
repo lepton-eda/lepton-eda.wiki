@@ -26,6 +26,8 @@ This section lists known functions used in RC files for configuration purposes, 
 
 ### libgeda
 
+Not ported yet:
+
 * `component-library`
 * `component-library-command`
 * `component-library-funcs`
@@ -47,6 +49,8 @@ This section lists known functions used in RC files for configuration purposes, 
 
 ### gschem
 
+Ported:
+
 * `print-paper`: **gschem.printing→paper** = _[string]_ PWG 5101.1-2002 paper name.
 * `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
 * `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
@@ -56,6 +60,8 @@ This section lists known functions used in RC files for configuration purposes, 
 * `line-style`: Remove.
 * `net-endpoint-mode`: Remove.
 * `net-midpoint-mode`: Remove.
+
+Not ported yet:
 
 * `net-direction-mode`
 * `net-selection-mode`
