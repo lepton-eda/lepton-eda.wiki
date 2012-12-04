@@ -54,8 +54,9 @@ This section lists known functions used in RC files for configuration purposes, 
 * `bus-style`: Remove.
 * `pin-style`: Remove.
 * `line-style`: Remove.
-* `net-endpoint-mode`
-* `net-midpoint-mode`
+* `net-endpoint-mode`: Remove.
+* `net-midpoint-mode`: Remove.
+
 * `net-direction-mode`
 * `net-selection-mode`
 * `zoom-with-pan`
