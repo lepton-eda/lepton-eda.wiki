@@ -60,6 +60,7 @@ Ported:
 * `line-style`: Remove.
 * `net-endpoint-mode`: Remove.
 * `net-midpoint-mode`: Remove.
+* `object-clipping`: Remove.
 
 Not ported yet:
 
@@ -71,7 +72,6 @@ Not ported yet:
 * `text-display-zoomfactor`
 * `scrollbars`
 * `scrollbar-update`
-* `object-clipping`
 * `embed-components`
 * `component-dialog-attributes`
 * `logging`
