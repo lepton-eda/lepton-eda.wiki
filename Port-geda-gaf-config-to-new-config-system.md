@@ -61,6 +61,7 @@ Ported:
 * `net-endpoint-mode`: Remove.
 * `net-midpoint-mode`: Remove.
 * `object-clipping`: Remove.
+* `text-origin-marker`: Remove.
 
 Not ported yet:
 
@@ -90,7 +91,6 @@ Not ported yet:
 * `net-consolidate`
 * `file-preview`
 * `enforce-hierarchy`
-* `text-origin-marker`
 * `fast-mousepan`
 * `raise-dialog-boxes-on-expose`
 * `continue-component-place`
