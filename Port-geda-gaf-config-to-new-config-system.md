@@ -58,6 +58,7 @@ Ported:
 * `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
 * `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
 * `sort-component-library`: **gschem.library→sort** = _[boolean]_ if true, sort libraries by name in the component library window.
+* `component-dialog-attributes`: **gschem.library→component-attributes** = _[string]_ `*` to display all attributes, or empty to display none; or _[string list]_ list of attributes to show.
 * `net-style`: Remove.
 * `bus-style`: Remove.
 * `pin-style`: Remove.
@@ -78,7 +79,6 @@ Not ported yet:
 * `action-feedback-mode`
 * `scrollbars`
 * `embed-components`
-* `component-dialog-attributes`
 * `logging`
 * `text-size`
 * `snap-size`
