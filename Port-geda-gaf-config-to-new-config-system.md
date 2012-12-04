@@ -6,7 +6,7 @@ gEDA has a fairly serious security vulnerability in the fact that it executes rc
 
 ## Current status
 
-This blueprint is still in the progress of being defined, although some preliminary patches are available.
+Simpler configuration variables are in the process of being ported.  A good solution to more challenging settings (e.g. libraries) still needs to be defined.
 
 ## Tasks
 
@@ -14,7 +14,7 @@ This blueprint is still in the progress of being defined, although some prelimin
 
 2. Ensure that the appropriate configuration context can be accessed while loading an RC file, by using a Guile fluid and a new `g_rc_rc_config()` function.  **DONE**; see [commit 603f0c3c](https://github.com/peter-b/geda-gaf/commit/603f0c3cb51c87ef5d15f8593a8b04005ecb3369).
 
-3. Start porting less frequently-accessed / widely-used configuration variables over to the new config system, in a backwards-compatible way.  For example, add `(gschem deprecated-config)` Scheme module, containing definitions of Scheme functions that replace legacy RC functions with calls to the new config system.  Make sure they also print a "deprecated" warning message.
+3. Start porting less frequently-accessed / widely-used configuration variables over to the new config system, in a backwards-compatible way.  Add `geda-deprecated-config` Scheme file containing definitions of Scheme functions that replace legacy RC functions with calls to the new config system.  Make sure they also print a "deprecated" warning message.  **IN PROGRESS**; see [commit 5fbfd797](https://github.com/peter-b/geda-gaf/commit/5fbfd797aba9b6c14677c270e9edd0e8d0a14da7) and list of config variables below.
 
 4. Remaining configuration variable will need handling more carefully.  Particular difficulties will be presented by items that have very complex interactions (e.g. component library) or that are likely to be accessed very frequently and that may have performance implications (e.g. anything affecting rendering or netlisting).
 
@@ -70,9 +70,9 @@ This section lists known functions used in RC files for configuration purposes, 
 * `text-caps-style`
 * `logging-destination`
 * `attribute-name`
-* `print-paper`
-* `print-orientation`
-* `print-color`
+* `print-paper`: **gschem.printing→paper** = _[string]_ PWG 5101.1-2002 paper name.
+* `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
+* `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
 * `image-color`
 * `image-size`
 * `log-window`
