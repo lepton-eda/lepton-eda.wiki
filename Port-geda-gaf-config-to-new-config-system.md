@@ -16,7 +16,9 @@ Simpler configuration variables are in the process of being ported.  A good solu
 
 3. Start porting less frequently-accessed / widely-used configuration variables over to the new config system, in a backwards-compatible way.  Add `geda-deprecated-config` Scheme file containing definitions of Scheme functions that replace legacy RC functions with calls to the new config system.  Make sure they also print a "deprecated" warning message.  **IN PROGRESS**; see [commit 5fbfd797](https://github.com/peter-b/geda-gaf/commit/5fbfd797aba9b6c14677c270e9edd0e8d0a14da7) and list of config variables below.
 
-4. Remaining configuration variable will need handling more carefully.  Particular difficulties will be presented by items that have very complex interactions (e.g. component library) or that are likely to be accessed very frequently and that may have performance implications (e.g. anything affecting rendering or netlisting).
+4. Get gschem to save its dialog geometry to the user config file.
+
+5. Remaining configuration variable will need handling more carefully.  Particular difficulties will be presented by items that have very complex interactions (e.g. component library) or that are likely to be accessed very frequently and that may have performance implications (e.g. anything affecting rendering or netlisting).
 
 Configuration UI and writeback of changed configuration variables is _not_ within the scope of this blueprint.
 
