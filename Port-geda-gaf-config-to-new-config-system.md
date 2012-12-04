@@ -26,6 +26,8 @@ This section lists known functions used in RC files for configuration purposes, 
 
 ### libgeda
 
+* `untitled-name`: **gschem→default-filename** = _[string]_ Default filename base for newly-created schematic files.
+
 Not ported yet:
 
 * `component-library`
@@ -36,7 +38,6 @@ Not ported yet:
 * `source-library-search`
 * `reset-source-library`
 * `world-size`
-* `untitled-name`
 * `scheme-directory`
 * `bitmap-directory`
 * `bus-ripper-symname`
