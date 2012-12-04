@@ -55,6 +55,7 @@ Ported:
 * `print-paper`: **gschem.printing→paper** = _[string]_ PWG 5101.1-2002 paper name.
 * `print-orientation`: **gschem.printing→layout** = _[string]_ `landscape` or `portrait` or `auto` (choose best fit for drawing).
 * `print-color`: **gschem.printing→monochrome** = _[boolean]_ if true, use monochrome color map.
+* `sort-component-library`: **gschem.library→sort** = _[boolean]_ if true, sort libraries by name in the component library window.
 * `net-style`: Remove.
 * `bus-style`: Remove.
 * `pin-style`: Remove.
@@ -102,7 +103,6 @@ Not ported yet:
 * `draw-grips`
 * `netconn-rubberband`
 * `magnetic-net-mode`
-* `sort-component-library`
 * `add-menu`
 * `window-size`
 * `warp-cursor`
