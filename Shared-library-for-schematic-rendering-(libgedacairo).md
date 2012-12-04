@@ -1,5 +1,3 @@
-**Note: This wiki page will be moved to the [main gEDA wiki](http://geda.seul.org/wiki) when I get back editing privileges there.**
-
 This page describes the "libgedacairo" development branch and its current status.  See also [the Launchpad blueprint](https://blueprints.launchpad.net/geda/+spec/libgedacairo).
 
 ## Overview
@@ -19,4 +17,4 @@ There two several main objectives for the `libgedacairo` rendering library:
 
 ## Current status
 
-This project has been completed, and will be released in [gEDA/gaf 1.9.0](https://launchpad.net/geda/+milestone/1.9.0).
+This project has been completed, and was released in [gEDA/gaf 1.9.0](https://launchpad.net/geda/+milestone/1.9.0).
