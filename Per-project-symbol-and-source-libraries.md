@@ -17,8 +17,9 @@ This blueprint blocks the ["config-sys-transition" blueprint](https://blueprints
 * Get rid of "command" and "Scheme" component libraries, and only support "directory" libraries. There hasn't been any significant uptake of the "virtual" library types.
 * Having separate symbol and source libraries is confusing.  Normally, a directory for hierarchical subcircuits will contain both the subcircuit schematics and their corresponding symbols.  Forcing the user to tweak the configuration in two different places to tell gEDA how to find the subcircuits is counterintuitive.
 * Support resources other than `.sch` and `.sym` files.  It's possible that the code (or something based on it) might be useful for other tools (e.g. PCB).
-* Provide a signal-based method to get notified if a library changes.  Important to carefully consider the corner cases that occur if two libraries contain a resource with the same name.
+* Provide a signal-based method to get notified if a library changes.  Important to carefully consider the corner cases that occur if two libraries contain a resource with the same name.  Also, what about applications that may not provide a main loop (e.g. `gaf shell`)?
 * Make API as simple & foolproof as possible.  Consider referencing an `EdaConfig` instance, and use config modification signals to automatically update the library if the library-related configuration changes.
+* If caching is used, make sure it's as invisible to the API user as possible.  It shouldn't ever be necessary to call a "refresh the cache" function, for example.
 * Use [GIO](http://developer.gnome.org/gio/) extensively (for example, `GFileMonitor` will be very useful).  Also, if the API uses `GFile` as much as possible rather than passing filenames around, it'll be easier to (a) make a future upgrade to support libraries that aren't filesystem-backed and (b) make sure to avoid OS-specific filename quirks (e.g. special characters, etc).
 
 ### Configuring libraries
