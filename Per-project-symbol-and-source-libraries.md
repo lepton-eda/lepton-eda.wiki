@@ -22,6 +22,21 @@ This blueprint blocks the ["config-sys-transition" blueprint](https://blueprints
 * If caching is used, make sure it's as invisible to the API user as possible.  It shouldn't ever be necessary to call a "refresh the cache" function, for example.
 * Use [GIO](http://developer.gnome.org/gio/) extensively (for example, `GFileMonitor` will be very useful).  Also, if the API uses `GFile` as much as possible rather than passing filenames around, it'll be easier to (a) make a future upgrade to support libraries that aren't filesystem-backed and (b) make sure to avoid OS-specific filename quirks (e.g. special characters, etc).
 
+### Library info
+
+* There needs to be some way to obtain a translatable, human-friendly name and description for a library.
+* Also, it would be useful to annotate a library with what types of resources it contains.
+
+A `library.conf` key-value file in each library directory would be a good way to do this (and would also provide a simple way to determine whether a directory's supposed to be a library or not).
+
+Some keys that might be useful (just one **library** section needed in the file at this stage):
+
+* **name** _[locale string]_ "human-friendly", internationalised name for the library.
+* **description** _[locale string]_ similarly, a more detailed description of the library.
+* **resource-types** _[string list]_ mimetypes of the resources that the library contains.  The default would probably be `application/x-geda-schematic;application/x-geda-symbol`.
+
+N.b. will need update to `desktop-i18n` tool to support translating library files for the symbol libraries distributed with gEDA/gaf.
+
 ### Configuring libraries
 
 How to find libraries:
@@ -37,6 +52,6 @@ Use a **library** section in gEDA config files for library-related config.
 How to select libraries:
 
 * Treat the actual directory basename of a library as the library's "real" name.  In case of a conflict, the less specific is masked (i.e. a "foo" user library masks a "foo" system library).  If two libraries at the same level of specificity have the same name (e.g. both `${XDG_DATA_HOME}/gEDA/libraries/bar/` and `${HOME}/.gEDA/libraries/bar` exist), then the one found later in the search path is masked.
-* **library→libraries** _[string-list]_ should be a list of library names to use.  We should set a default value that's minimal but still useful.  Libraries earlier in the list should get priority if two selected libraries contain a resource with the same name.
+* **library→libraries** _[string-list]_ should be a list of library names to use.  We should set a default value that's minimal but still useful.  Libraries earlier in the list should get priority if two selected libraries contain a resource with the same name.  (Is this info even necessary?)
 
 ...and that's it. Probably only 4 config variables required.
