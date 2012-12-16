@@ -132,11 +132,11 @@ Not ported yet:
 
 * `unnamed-netname`: **gnetlist→default-net-name** = _[string]_ Default base name for otherwise-unnamed nets.
 * `unnamed-busname`: **gnetlist→default-bus-name** = _[string]_ Default base name for otherwise-unnamed buses.
+* `hierarchy-traversal`: **gnetlist→traverse-hierarchy** = _[boolean]_ if true, carry out hierarchical schematic processing.
+* `net-naming-priority`: **gnetlist→net-naming-priority** = _[string]_ `net-attribute` to prioritise net names found from `net=` attributes attached to components, or `netname-attribute` to prioritise names from `netname=` attributes attached to net segments.
 
 Not ported yet:
 
-* `net-naming-priority`
-* `hierarchy-traversal`
 * `hierarchy-uref-mangle`
 * `hierarchy-netname-mangle`
 * `hierarchy-netattrib-mangle`
