@@ -130,6 +130,9 @@ Not ported yet:
 
 ### gnetlist
 
+* `unnamed-netname`: **gnetlist→default-net-name** = _[string]_ Default base name for otherwise-unnamed nets.
+* `unnamed-busname`: **gnetlist→default-bus-name** = _[string]_ Default base name for otherwise-unnamed buses.
+
 Not ported yet:
 
 * `net-naming-priority`
@@ -143,5 +146,3 @@ Not ported yet:
 * `hierarchy-netattrib-order`
 * `hierarchy-netname-order`
 * `hierarchy-uref-order`
-* `unnamed-netname`
-* `unnamed-busname`
