@@ -1,0 +1,71 @@
+* **Configuration system migration.**  There is infrastructure in libgeda and the gaf tool for configuring
+  the suite without relying on executing Scheme scripts.  Most, if not
+  all, configuration variables should be ported over to use it.  There
+  are two main benefits to doing this: 1) it avoids the necessity of
+  executing code of unknown provenance when loading projects provided
+  by untrusted sources, and 2) it makes it much easier for other
+  tools to access gEDA data and configuration.
+
+* **Typed signal support.**  For many designs, it is useful to consider several individual wires
+  on the board level as a single signal for the purpose of high-level
+  circuit design (for example, a differential pair, or a data and
+  address bus).  Currently, gschem etc. only support individual wires
+  (the buses are purely graphical).  Introducing the idea of signal
+  types either atomic or composite) would make it much easier to draw
+  and interpret complex hierarchical designs.
+
+* Text boxes
+
+* Project libraries
+
+* Generalized libraries
+
+* Self-contained commands in gschem
+
+* Customise gschem pop-up menu(s)
+
+* Run-time menus via Scheme
+
+* Mouse bindings via Scheme
+
+* Extensible gschem state machine
+
+* R*-trees instead of tiles
+
+* Scheme netlister
+
+* Multithreaded gschem (non-blocking UI)
+
+* DBUS interface for gschem
+
+* Better support for multipage schematics in gschem
+
+* Make gschem project-oriented
+
+* Attribute editing spreadsheet in gschem
+
+* Port libgeda to GObject
+
+* Arbitrarily large schematics
+
+* Configuration & settings UI in gschem
+
+* Strict attributes
+
+* Attribute override and inheritance
+
+* Subcircuit instance editing in gschem
+
+* Symbol editing UI
+
+* Symbol auto-translation
+
+* Improved libgeda file loader that can detect loops
+
+* Better handling of missing files
+
+* Run-time plugins
+
+* Fix gEDA logging (log rotation; consider journald)
+
+* DRC in gschem
