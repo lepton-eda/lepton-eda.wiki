@@ -69,3 +69,5 @@
 * Fix gEDA logging (log rotation; consider journald)
 
 * DRC in gschem
+
+* Get rid of libdmalloc stuff
