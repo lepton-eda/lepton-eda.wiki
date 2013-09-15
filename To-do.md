@@ -20,11 +20,11 @@
 
 * Generalized libraries
 
-* Self-contained commands in gschem
+* Self-contained commands in gschem **IN PROGRESS**
 
-* Customise gschem pop-up menu(s)
+* Customise gschem pop-up menu(s) **IN PROGRESS**
 
-* Run-time menus via Scheme
+* Run-time menus via Scheme **IN PROGRESS**
 
 * Mouse bindings via Scheme
 
@@ -71,3 +71,5 @@
 * DRC in gschem
 
 * Get rid of libdmalloc stuff
+
+* **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
