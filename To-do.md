@@ -18,6 +18,8 @@
 
 * R*-trees instead of tiles
 
+* Get rid of libdmalloc stuff
+
 ### Not Started
 
 * **Typed signal support.**  For many designs, it is useful to consider several individual wires
@@ -75,7 +77,5 @@
 * Fix gEDA logging (log rotation; consider journald)
 
 * DRC in gschem
-
-* Get rid of libdmalloc stuff
 
 * **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
