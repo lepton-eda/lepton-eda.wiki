@@ -1,8 +1,12 @@
-* Self-contained commands in gschem **DONE**
+### Done
 
-* Customise gschem pop-up menu(s) **IN PROGRESS**
+* Self-contained commands in gschem
 
-* Run-time menus via Scheme **IN PROGRESS**
+### In Progress
+
+* Customise gschem pop-up menu(s)
+
+* Run-time menus via Scheme
 
 * **Configuration system migration.**  There is infrastructure in libgeda and the gaf tool for configuring
   the suite without relying on executing Scheme scripts.  Most, if not
@@ -10,7 +14,11 @@
   are two main benefits to doing this: 1) it avoids the necessity of
   executing code of unknown provenance when loading projects provided
   by untrusted sources, and 2) it makes it much easier for other
-  tools to access gEDA data and configuration. **IN PROGRESS**
+  tools to access gEDA data and configuration.
+
+* R*-trees instead of tiles
+
+### Not Started
 
 * **Typed signal support.**  For many designs, it is useful to consider several individual wires
   on the board level as a single signal for the purpose of high-level
@@ -29,8 +37,6 @@
 * Mouse bindings via Scheme
 
 * Extensible gschem state machine
-
-* R*-trees instead of tiles
 
 * Scheme netlister
 
