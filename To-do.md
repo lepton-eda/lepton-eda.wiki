@@ -1,10 +1,16 @@
+* Self-contained commands in gschem **DONE**
+
+* Customise gschem pop-up menu(s) **IN PROGRESS**
+
+* Run-time menus via Scheme **IN PROGRESS**
+
 * **Configuration system migration.**  There is infrastructure in libgeda and the gaf tool for configuring
   the suite without relying on executing Scheme scripts.  Most, if not
   all, configuration variables should be ported over to use it.  There
   are two main benefits to doing this: 1) it avoids the necessity of
   executing code of unknown provenance when loading projects provided
   by untrusted sources, and 2) it makes it much easier for other
-  tools to access gEDA data and configuration.
+  tools to access gEDA data and configuration. **IN PROGRESS**
 
 * **Typed signal support.**  For many designs, it is useful to consider several individual wires
   on the board level as a single signal for the purpose of high-level
@@ -19,12 +25,6 @@
 * Project libraries
 
 * Generalized libraries
-
-* Self-contained commands in gschem **IN PROGRESS**
-
-* Customise gschem pop-up menu(s) **IN PROGRESS**
-
-* Run-time menus via Scheme **IN PROGRESS**
 
 * Mouse bindings via Scheme
 
