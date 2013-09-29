@@ -2,6 +2,8 @@
 
 * Self-contained commands in gschem
 
+* Get rid of libdmalloc stuff
+
 ### In Progress
 
 * Customise gschem pop-up menu(s)
@@ -17,8 +19,6 @@
   tools to access gEDA data and configuration.
 
 * R*-trees instead of tiles
-
-* Get rid of libdmalloc stuff
 
 ### Not Started
 
@@ -79,3 +79,5 @@
 * DRC in gschem
 
 * **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
+
+* Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
