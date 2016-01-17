@@ -4,7 +4,15 @@
 
 * Get rid of libdmalloc stuff
 
+* Load configuration & data files from XDG directories
+
 ### In Progress
+
+* "Unzip and run" Windows builds that don't require any environment variables to be set
+
+* Log rotation - stop thousands of log files piling up
+
+### Stalled
 
 * Customise gschem pop-up menu(s)
 
@@ -21,6 +29,17 @@
 * R*-trees instead of tiles
 
 ### Not Started
+
+* New website
+
+* Regular builds
+
+  - Fedora (RPM repository)
+  - Ubuntu (PPA)
+  - Windows (zip files)
+  - Source code (.tar.gz)
+
+* Port documentation to Sphinx
 
 * **Typed signal support.**  For many designs, it is useful to consider several individual wires
   on the board level as a single signal for the purpose of high-level
@@ -73,8 +92,6 @@
 * Better handling of missing files
 
 * Run-time plugins
-
-* Fix gEDA logging (log rotation; consider journald)
 
 * DRC in gschem
 
