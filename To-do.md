@@ -14,6 +14,8 @@
 
 ### Stalled
 
+* Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
+
 * Customise gschem pop-up menu(s)
 
 * Run-time menus via Scheme
