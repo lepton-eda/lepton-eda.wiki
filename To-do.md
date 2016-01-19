@@ -30,6 +30,10 @@
 
 ### Not Started
 
+* Gridless component placement and connection (with cues for snapping things in line with each other)
+
+* Attributes which aren't text objects
+
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
 
 * Update gettext version and replace `desktop-i18n` with something less fragile.
