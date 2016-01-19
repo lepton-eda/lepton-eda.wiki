@@ -4,7 +4,7 @@
 
 * Get rid of libdmalloc stuff
 
-* Load configuration & data files from XDG directories
+* [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
 
 ### In Progress
 
