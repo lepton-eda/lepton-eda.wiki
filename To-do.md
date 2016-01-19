@@ -14,8 +14,6 @@
 
 ### Stalled
 
-* Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
-
 * Customise gschem pop-up menu(s)
 
 * Run-time menus via Scheme
@@ -32,7 +30,11 @@
 
 ### Not Started
 
+* Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
+
 * Update gettext version and replace `desktop-i18n` with something less fragile.
+
+* Logging from Scheme API to same mechanisms as C code
 
 * Better gschem log window/interface
 
