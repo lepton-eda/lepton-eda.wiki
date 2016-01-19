@@ -30,6 +30,8 @@
 
 ### Not Started
 
+* Update gettext version and replace `desktop-i18n` with something less fragile.
+
 * Better gschem log window/interface
 
 * Remove dead/bitrotten tools and tools better maintained as separate packages
