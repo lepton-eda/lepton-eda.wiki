@@ -30,6 +30,10 @@
 
 ### Not Started
 
+* Better gschem log window/interface
+
+* Remove dead/bitrotten tools and tools better maintained as separate packages
+
 * New website
 
 * Regular builds
@@ -55,6 +59,8 @@
 
 * Generalized libraries
 
+* Versioned libraries
+
 * Mouse bindings via Scheme
 
 * Extensible gschem state machine
@@ -69,7 +75,7 @@
 
 * Make gschem project-oriented
 
-* Attribute editing spreadsheet in gschem
+* Attribute editing spreadsheet in gschem (replacing gattrib)
 
 * Port libgeda to GObject
 
