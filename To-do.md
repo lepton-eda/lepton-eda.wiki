@@ -1,16 +1,16 @@
 ### Done
 
+* [Log rotation](https://github.com/peter-b/geda-gaf/pull/30) - stop thousands of log files piling up
+
+* [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
+
 * Self-contained commands in gschem
 
 * Get rid of libdmalloc stuff
 
-* [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
-
 ### In Progress
 
 * "Unzip and run" Windows builds that don't require any environment variables to be set
-
-* Log rotation - stop thousands of log files piling up
 
 ### Stalled
 
