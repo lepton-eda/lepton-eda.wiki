@@ -1,5 +1,7 @@
 ### Done
 
+* [Update gettext version and get `desktop-i18n` working again](https://github.com/peter-b/geda-gaf/pull/31)
+
 * [Log rotation](https://github.com/peter-b/geda-gaf/pull/30) - stop thousands of log files piling up
 
 * [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
@@ -35,8 +37,6 @@
 * Attributes which aren't text objects
 
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
-
-* Update gettext version and replace `desktop-i18n` with something less fragile.
 
 * Logging from Scheme API to same mechanisms as C code
 
