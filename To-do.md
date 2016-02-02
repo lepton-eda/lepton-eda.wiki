@@ -10,6 +10,12 @@
 
 * Get rid of libdmalloc stuff
 
+* Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
+
+* Logging from Scheme API to same mechanisms as C code
+
+* Remove dead/bitrotten tools and tools better maintained as separate packages
+
 ### In Progress
 
 * "Unzip and run" Windows builds that don't require any environment variables to be set
@@ -36,13 +42,7 @@
 
 * Attributes which aren't text objects
 
-* Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
-
-* Logging from Scheme API to same mechanisms as C code
-
 * Better gschem log window/interface
-
-* Remove dead/bitrotten tools and tools better maintained as separate packages
 
 * New website
 
