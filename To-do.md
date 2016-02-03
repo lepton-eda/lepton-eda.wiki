@@ -38,6 +38,26 @@
 
 ### Not Started
 
+Easy jobs are marked with a :gem:!
+
+* Groups
+
+* Attributes of groups
+
+* Extensible hierarchy refdes mangling
+
+* :gem: Smaller number of localised strings
+
+* :gem: Remove trailing newlines from log messages
+
+* :gem: Indent all source code according to coding standard and make CI build check indentation is correct
+
+* :gem: Fix all Doxygen warnings and make CI build fail if Doxygen produces warnings
+
+* :gem: Fix all build warnings and do CI builds with `-Werror`
+
+* Component and net tagging
+
 * Gridless component placement and connection (with cues for snapping things in line with each other)
 
 * Attributes which aren't text objects
@@ -101,7 +121,7 @@
 
 * Symbol editing UI
 
-* Symbol auto-translation
+* Symbol auto-translation (i.e. setting the symbol origin)
 
 * Improved libgeda file loader that can detect loops
 
@@ -111,6 +131,6 @@
 
 * DRC in gschem
 
-* **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
+* :gem: **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
 
 * Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
