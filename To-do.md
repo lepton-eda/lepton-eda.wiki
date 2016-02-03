@@ -114,3 +114,8 @@
 * **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
 
 * Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
+
+---
+Copyright &copy; 2016 Peter Brett
+
+License: [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
