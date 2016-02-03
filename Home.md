@@ -17,8 +17,3 @@ I have a gEDA [todo list](wiki/To-Do).  There are also some comments / blueprint
 
 * [Resource libraries](wiki/Resource-libraries)
 * [Composite signal support](wiki/Composite-signal-support)
-
----
-Copyright &copy; 2016 Peter Brett
-
-License: [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
