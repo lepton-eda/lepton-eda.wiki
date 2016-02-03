@@ -10,13 +10,13 @@
 
 * Get rid of libdmalloc stuff
 
+* [Logging from Scheme API to same mechanisms as C code](https://github.com/peter-b/geda-gaf/pull/34)
+
 ### In Progress
 
 * "Unzip and run" Windows builds that don't require any environment variables to be set
 
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
-
-* Logging from Scheme API to same mechanisms as C code
 
 * Remove dead/bitrotten tools and tools better maintained as separate packages
 
