@@ -40,6 +40,10 @@
 
 Easy jobs are marked with a :gem:!
 
+* :gem: Better user experience for bill-of-materials generation
+
+* :gem: Make sure localised strings have re-orderable substitutions where possible
+
 * Groups
 
 * Attributes of groups
