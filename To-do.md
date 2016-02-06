@@ -40,6 +40,8 @@
 
 Easy jobs are marked with a :gem:!
 
+* :gem: Ensure gnetlist backends, gschem plugins etc. emit log messages using `log!`
+
 * :gem: Better user experience for bill-of-materials generation
 
 * :gem: Make sure localised strings have re-orderable substitutions where possible
@@ -60,7 +62,7 @@ Easy jobs are marked with a :gem:!
 
 * :gem: Fix all build warnings and do CI builds with `-Werror`
 
-* Component and net tagging
+* Component and net tagging user interface
 
 * Gridless component placement and connection (with cues for snapping things in line with each other)
 
