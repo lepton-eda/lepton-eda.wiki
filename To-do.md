@@ -40,6 +40,8 @@
 
 Easy jobs are marked with a :gem:!
 
+* :gem: Specify a gnetlist backend by path to a `.scm` file (for PCB's "import schematic" feature)
+
 * :gem: Ensure gnetlist backends, gschem plugins etc. emit log messages using `log!`
 
 * :gem: Better user experience for bill-of-materials generation
