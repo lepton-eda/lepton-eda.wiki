@@ -19,6 +19,12 @@
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
 
 * Remove dead/bitrotten tools and tools better maintained as separate packages
+   * First step may be to make `contrib` directory optionally built? - gareth8118
+
+* :gem: Make sure localised strings have re-orderable substitutions where possible - gareth8118
+
+* :gem: Remove trailing newlines from log messages - gareth8118
+
 
 ### Stalled
 
@@ -46,7 +52,6 @@ Easy jobs are marked with a :gem:!
 
 * :gem: Better user experience for bill-of-materials generation
 
-* :gem: Make sure localised strings have re-orderable substitutions where possible
 
 * Groups
 
@@ -55,8 +60,6 @@ Easy jobs are marked with a :gem:!
 * Extensible hierarchy refdes mangling
 
 * :gem: Smaller number of localised strings
-
-* :gem: Remove trailing newlines from log messages
 
 * :gem: Indent all source code according to coding standard and make CI build check indentation is correct
 
@@ -77,7 +80,7 @@ Easy jobs are marked with a :gem:!
 * Regular builds
 
   - Fedora (RPM repository)
-  - Ubuntu (PPA)
+  - Ubuntu (PPA) - gareth8118
   - Windows (zip files)
   - Source code (.tar.gz)
 
