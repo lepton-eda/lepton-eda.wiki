@@ -12,6 +12,11 @@
 
 * [Logging from Scheme API to same mechanisms as C code](https://github.com/peter-b/geda-gaf/pull/34)
 
+* Make sure localised strings have re-orderable substitutions where possible ([#56](https://github.com/lepton-eda/lepton-eda/pull/56))
+
+* Remove trailing newlines from log messages ([#59](https://github.com/lepton-eda/lepton-eda/pull/59))
+
+
 ### In Progress
 
 * "Unzip and run" Windows builds that don't require any environment variables to be set
@@ -21,9 +26,6 @@
 * Remove dead/bitrotten tools and tools better maintained as separate packages
    * First step may be to make `contrib` directory optionally built? - gareth8118
 
-* :gem: Make sure localised strings have re-orderable substitutions where possible - gareth8118
-
-* :gem: Remove trailing newlines from log messages - gareth8118
 
 
 ### Stalled
