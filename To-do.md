@@ -24,7 +24,7 @@
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
 
 * Remove dead/bitrotten tools and tools better maintained as separate packages
-   * First step may be to make `contrib` directory optionally built? - gareth8118
+   * First step may be to make `contrib` directory optionally built? - gareth8118 (#73)
 
 
 
