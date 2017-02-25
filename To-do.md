@@ -16,6 +16,8 @@
 
 * Remove trailing newlines from log messages ([#59](https://github.com/lepton-eda/lepton-eda/pull/59))
 
+* Make `contrib` directory optionally built ([#73](https://github.com/lepton-eda/lepton-eda/pull/73))
+
 
 ### In Progress
 
@@ -24,7 +26,6 @@
 * Add basic path manipulation functions into the `(geda os)` module of the Scheme API.
 
 * Remove dead/bitrotten tools and tools better maintained as separate packages
-   * First step may be to make `contrib` directory optionally built? - gareth8118 ([#73](https://github.com/lepton-eda/lepton-eda/pull/73))
 
 
 
