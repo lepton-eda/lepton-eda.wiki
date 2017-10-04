@@ -1,1 +1,19 @@
-Just a new page...
+# Test circuit for T-type Flip flop.
+
+You can find schematic and other files of this example in the directory *gnetlist/examples/verilog/T_FF_example* of your Lepton EDA repository.
+
+![verilog_rip_test](https://user-images.githubusercontent.com/1515901/31175179-70368b26-a91f-11e7-95ce-42bc577d5ae5.png)
+
+In order to simulate this schematic, proceed as follows.
+
+Use verilog backend for generation of netlist:
+> lepton-netlist -g verilog -o verilog_modules/RIPPLE_COUNT.v sch/verilog_rip_test.sch
+
+Compile the test (use [Icarus Verilog compiler](http://iverilog.icarus.com/) for this):
+> iverilog -y verilog_modules/ -o dummy_test.out dummy_test.v
+
+Generate an output VCD file with the result of simulation:
+> ./dummy_test.out
+
+Open the result *vcd* file in [gtkwave](http://gtkwave.sourceforge.net/) and play with it:
+> gtkwave test.vcd
