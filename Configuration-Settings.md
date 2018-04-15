@@ -1,0 +1,395 @@
+## Introduction
+
+This document describes the *new-style* configuration system for `Lepton EDA`/`gEDA`.
+<br />
+Settings are stored in `geda.conf` ini-like files and can be accessed using
+`lepton-cli` utility invoked with `config` command. Previously `lepton-cli`
+utility was named `gaf` and its description can be found on `geda-gaf` wiki.
+
+**Note for geda-gaf users:** Most of the information presented here is perfectly
+applicable for the `geda-gaf` suite (except new configuration keys in `[schematic.XXX]` groups).
+Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
+
+
+
+## Table of contents
+* [Resources](#s1)
+* [Overview](#s2)
+* [Configuration settings for tools in the Lepton EDA suite](#s3)
+  * [lepton-schematic](#s4) (former `gschem`)
+  * [lepton-netlist](#s5) (former `gnetlist`)
+  * [lepton-cli](#s6) (former `gaf`)
+* [Deprecated config](#s7)
+
+
+
+## <a id="s1"></a>Resources
+
+* Lepton EDA [home page](https://github.com/lepton-eda/lepton-eda)
+* [Gitter](https://gitter.im/Lepton-EDA/Lobby): get in touch with Lepton EDA developers
+* gEDA [mailing lists](http://wiki.geda-project.org/geda:mailinglists)
+* gEDA [home page](http://geda-project.org)
+* `gaf` utility [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
+* [`man lepton-cli`](https://graahnul-grom.github.io/lepton-cli.html)
+* Old-style [settings](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for `lepton-schematic` (in [system-gschemrc](https://github.com/lepton-eda/lepton-eda/blob/master/schematic/lib/system-gschemrc.scm) file)
+* Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
+* Lepton EDA/gEDA Scheme [reference manual](https://graahnul-grom.github.io/geda-scheme) - chapter 2.5: [Configuration functions](https://graahnul-grom.github.io/geda-scheme/Configuration-functions.html)
+* GUI configuration utility for Lepton EDA: [`lepton-conf`](https://github.com/graahnul-grom/lepton-conf) ([screenshots](https://graahnul-grom.github.io/lepton-conf))
+
+
+
+## <a id="s2"></a>Overview
+
+Below is a simplified description of how to work with new configuration system.
+
+A configuration parameters are always evaluated within a `configuration
+context`.  Each context is associated with a configuration file
+(although the file does not necessarily need to exist).
+
+Usually you deal with four contexts:
+
+* `DEFAULT`
+  * config file: none
+  * parent context: none
+  * contains default values for configuration settings (i.e. read-only)
+
+* `SYSTEM`
+  * config file: `geda-system.conf` (typically in `$PREFIX/share/gEDA/`)
+  * parent context: `DEFAULT`
+  * contains system-wide settings
+  * `lepton-cli config` option to access context: `--system`
+
+* `USER`
+  * config file: `geda-user.conf` (typically in `$HOME/.gEDA/`)
+  * parent context: `SYSTEM`
+  * contains per-user settings
+  * `lepton-cli config` option to access context: `--user`
+
+* `PATH`
+  * config file: `geda.conf`
+  * parent context: `USER`
+  * contains settings for current directory (or for `PATH`, see item below)
+  * `lepton-cli config` option to access context: `--project[=PATH]`
+
+Context inheritance means that if particular configuration parameter
+is not found in current context, the value from the parent context will be used.
+And if parameter is set in the child context it will override one set in
+the parent context(s).
+
+Configuration file contains `groups` and `key=value` pairs, for example:
+```ini
+[group]
+key=value
+```
+
+To read and write config files `lepton-cli` (former `gaf`) utility is used:
+
+```
+lepton-cli config [OPTION] [GROUP KEY [VALUE]]
+```
+
+`OPTION` can be `--system`, `--user` or `--project[=PATH]` to access
+`SYSTEM`, `USER` or `PATH` context, respectively (see above).
+
+For example, to get value of `refdes-attribute-separator` key from
+`[gnetlist.hierarchy]` group in `USER` context, type:
+
+```
+> lepton-cli config --user "gnetlist.hierarchy" "refdes-attribute-separator"
+/
+```
+
+To set that value to, say, an empty string for current directory, type:
+
+```
+> lepton-cli config --project "gnetlist.hierarchy" "refdes-attribute-separator" ""
+```
+
+
+
+## <a id="s3"></a>Configuration settings for tools in the Lepton EDA suite
+
+### 1. <a id="s4"></a>lepton-schematic (former *gschem*)
+
+`[schematic.gui]` group:
+
+* `use-docks`
+  * type: boolean
+  * default value: `true`
+  * How to display widgets: as dialogs (`false`) or inside the dock widgets (`true`).
+
+* `use-tabs`
+  * type: boolean
+  * default value: `false`
+  * Whether to use tabbed GUI: display each schematic in its own tab
+    within GtkNotebook widget.
+
+
+`[schematic.tabs]` group:
+
+* `show-close-button`
+  * type: boolean
+  * default value: `true`
+  * Whether to show "close" button on each tab.
+
+* `show-up-button`
+  * type: boolean
+  * default value: `true`
+  * Whether to show "hierarchy up" button on each tab.
+
+
+`[schematic.undo]` group:
+
+* `modify-viewport`
+  * type: boolean
+  * default value: `false`
+  * Allow undo/redo operations to change pan and zoom.
+
+
+`[schematic.log-window]` group:
+
+* `font`
+  * type: string
+  * default value: `""` (empty string)
+  * Custom font for the log window (e.g. `"Monospace 10"`).
+
+
+`[gschem]` group:
+
+* `default-filename`
+  * type: string
+  * default value: `"untitled"`
+  * Default file name for any new schematic files.
+    It is used to create filenames of the form `untitled_N.sch` where `N` is a number.
+
+
+`[gschem.library]` group:
+
+* `component-attributes`
+  * type: string list
+  * default value: `*`
+  * List of attribute names (semicolon-separated) that are displayed in the component select dialog.
+    An empty list will disable the attribute view.
+    If the first list element is an asterisk `"*"`, all attributes will be displayed in the alphabetical order.
+
+* `sort`
+  * type: boolean
+  * default value: `false`
+  * If `true`, the component libraries are sorted alphabetically.
+    Otherwise they are sorted in the order opposite to what they were added in.
+
+
+`[gschem.printing]` group:
+
+* `layout`
+  * type: string
+  * default value: `"auto"`
+  * When using a paper size, set the orientation of the output.
+    If `"auto"` layout is used, the orientation that best fits the drawing will be used.
+    Possible values: `"portrait"`, `"landscape"`, or `"auto"`.
+
+* `monochrome`
+  * type: boolean
+  * default value: `false`
+  * Toggle monochrome (`true`) or color (`false`) output.
+
+* `paper`
+  * type: string
+  * default value: `""`
+  * Size the output for a particular paper size.
+    The default value depends on the current locale.
+
+`[*.dialog-geometry.*]` groups:
+
+These contains size/position information for various `lepton-schematic` dialogs
+and widgets.
+The settings are saved and restored automatically, so you
+do not need to work with them. `lepton-conf` utility, for example, does
+not display them at all to reduce clutter.
+
+
+### 2. <a id="s5"></a>lepton-netlist (former *gnetlist*)
+
+`[gnetlist]` group:
+
+* `default-net-name`
+  * type: string
+  * default value: `"unnamed_net"`
+  * Default name used for nets for which the user has set
+    no explicit name via the `netname=` or `net=` attributes.
+
+* `default-bus-name`
+  * type: string
+  * default value: `"unnamed_bus"`
+  * Default name used for buses for which the user has set
+    no explicit name via the `netname=` or `net=` attributes.
+
+* `net-naming-priority`
+  * type: string
+  * default value: `"net-attribute"`
+  * Specify which attribute, `net` (`"net-attribute"`) or `netname` (`"netname-attribute"`),
+    has priority if a net is found with two names. Any netname
+    conflict will be resolved using the chosen attribute.
+
+
+`[gnetlist.hierarchy]` group:
+
+* `traverse-hierarchy`
+  * type: boolean
+  * default value: `true`
+  * Turn on/off hierarchy processing.
+
+* `mangle-refdes-attribute`
+  * type: boolean
+  * default value: `true`
+  * Whether to mangle sub-schematic's `refdes` attributes.
+
+* `refdes-attribute-order`
+  * type: boolean
+  * default value: `false`
+  * While mangling `refdes` attributes, whether to append (`false`)
+    or prepend (`true`) sub-schematic's ones.
+
+* `refdes-attribute-separator`
+  * type: string
+  * default value: `"/"`
+  * Separator string used to form mangled `refdes` attribute names.
+
+* `mangle-netname-attribute`
+  * type: boolean
+  * default value: `true`
+  * Whether to mangle sub-schematic's `netname` attributes.
+
+* `netname-attribute-order`
+  * type: boolean
+  * default value: `false`
+  * While mangling `netname` attributes, whether to append (`false`)
+    or prepend (`true`) sub-schematic's ones.
+
+* `netname-attribute-separator`
+  * type: string
+  * default value: `"/"`
+  * Separator string used to form mangled `netname` attribute names.
+
+* `mangle-net-attribute`
+  * type: boolean
+  * default value: `true`
+  * Whether to mangle sub-schematic's `net` attributes.
+
+* `net-attribute-order`
+  * type: boolean
+  * default value: `false`
+  * While mangling `net` attributes, whether to append (`false`)
+    or prepend (`true`) sub-schematic's ones.
+
+* `net-attribute-separator`
+  * type: string
+  * default value: `"/"`
+  * Separator string used to form mangled `net` attribute names.
+
+
+
+### 3. <a id="s6"></a>lepton-cli (former *gaf*)
+
+The following settings controls the behaviour of `lepton-cli` utility
+when it's invoked with `export` command.
+
+`[export]` group:
+
+* `align`
+  * type: list of two doubles in the form `HALIGN;VALIGN` or string `"auto"`
+  * default value: `"auto"`
+  * Set how the drawing is aligned within the page. `HALIGN` controls the horizontal alignment, and `VALIGN` the vertical.
+    Each alignment value should be in the range 0.0 to 1.0. The `"auto"` alignment is equivalent to a value of
+    `0.5;0.5`, i.e. centered.
+
+* `dpi`
+  * type: integer
+  * default value: `96`
+  * Set the number of pixels per inch used when generating `PNG` output.
+
+* `font`
+  * type: string
+  * default value: `"Arial"`
+  * Set the font to be used for drawing text.
+
+* `layout`
+  * type: predefined string: `"portrait"`, `"landscape"`, or `"auto"`
+  * default value: `"auto"`
+  * When using a paper size, set the orientation of the output. If `"auto"` layout is used,
+    the orientation that best fits the drawing will be used.
+
+* `margins`
+  * type: list of four integers in the form `TOP;LEFT;BOTTOM;RIGHT`
+  * default value: `18;18;18;18`
+  * Set the widths of the margins to be used (the minimal distances from the sheet edges;
+    actual margins may be larger if the sizes of the chosen paper do not meet the sizes of the printed schematic).
+
+* `monochrome`
+  * type: boolean
+  * default value: `false`
+  * Toggle monochrome (`true`) or color (`false`) output.
+
+* `paper`
+  * type: string
+  * default value: `""`
+  * Size the output for a particular paper size.
+    The default value depends on the current locale.
+
+* `size`
+  * type: list of two doubles in the form `WIDTH;HEIGHT` or string `"auto"`
+  * default value:
+  * Size the output with specific dimensions. If the size is `"auto"`,
+    select the size that best fits the drawing.
+    This overrides the `paper` key (see previous entry).
+
+
+
+## <a id="s7"></a>Deprecated config
+
+When running tools from Lepton EDA (or geda-gaf) you sometimes see a warnings
+like this:
+```
+WARNING: The RC file function 'hierarchy-uref-separator' is deprecated.
+RC configuration functions will be removed in an upcoming gEDA
+release.  Please use configuration files instead.
+```
+
+It means that you are trying to use *old-style* configuration settings
+(set via `guile` source code files, e.g. `gnetlistrc`)
+for which *new-style* counterpart (stored in `geda.conf` file, set by `lepton-cli config`)
+is implemented. Old settings are still valid, but they will be
+removed in future releases, hence the warning.
+
+Deprecated settings (for which warnings are generated) can be found in
+[geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/scheme/geda-deprecated-config.scm)
+file. Now (14 April 2018) this file has the same contents for both Lepton EDA and geda-gaf,
+so this documentation section is relevant to both distributions.
+
+As can be seen on *geda-user* mailing list, the most confusing stuff is configuration
+for `gnetlist` (`lepton-netlist`). So here we list old and new netlister settings
+side-by-side to assist users with migration.
+*Old-style* settings are read from `gnetlistrc` file, *new-style* - from `geda.conf` file.
+
+**Note:** if some keys are present in both config files, those from `gnetlistrc` will be used.
+
+In the table below new settings listed in the form `[group]::key`.
+All settings are described above ([Configuration settings for tools in the Lepton EDA suite](#s3) section).
+Information on how to read and write them can be found in [Overview](#s2).
+
+`gnetlistrc`                   | `geda.conf`
+-------------------------------|---------------------------------------------------
+unnamed-netname                | [gnetlist]::default-net-name
+unnamed-busname                | [gnetlist]::default-bus-name
+net-naming-priority            | [gnetlist]::net-naming-priority
+hierarchy-traversal            | [gnetlist.hierarchy]::traverse-hierarchy
+hierarchy-uref-mangle          | [gnetlist.hierarchy]::mangle-refdes-attribute
+hierarchy-uref-order           | [gnetlist.hierarchy]::refdes-attribute-order
+hierarchy-uref-separator       | [gnetlist.hierarchy]::refdes-attribute-separator
+hierarchy-netname-mangle       | [gnetlist.hierarchy]::mangle-netname-attribute
+hierarchy-netname-order        | [gnetlist.hierarchy]::netname-attribute-order
+hierarchy-netname-separator    | [gnetlist.hierarchy]::netname-attribute-separator
+hierarchy-netattrib-mangle     | [gnetlist.hierarchy]::mangle-net-attribute
+hierarchy-netattrib-order      | [gnetlist.hierarchy]::net-attribute-order
+hierarchy-netattrib-separator  | [gnetlist.hierarchy]::net-attribute-separator
+
