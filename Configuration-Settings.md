@@ -212,19 +212,19 @@ not display them at all to reduce clutter.
 
 `[gnetlist]` group:
 
-* `default-net-name`
+* <a id="default-net-name"></a>`default-net-name`
   * type: string
   * default value: `"unnamed_net"`
   * Default name used for nets for which the user has set
     no explicit name via the `netname=` or `net=` attributes.
 
-* `default-bus-name`
+* <a id="default-bus-name"></a>`default-bus-name`
   * type: string
   * default value: `"unnamed_bus"`
   * Default name used for buses for which the user has set
     no explicit name via the `netname=` or `net=` attributes.
 
-* `net-naming-priority`
+* <a id="net-naming-priority"></a>`net-naming-priority`
   * type: string
   * default value: `"net-attribute"`
   * Specify which attribute, `net` (`"net-attribute"`) or `netname` (`"netname-attribute"`),
@@ -234,55 +234,55 @@ not display them at all to reduce clutter.
 
 `[gnetlist.hierarchy]` group:
 
-* `traverse-hierarchy`
+* <a id="traverse-hierarchy"></a>`traverse-hierarchy`
   * type: boolean
   * default value: `true`
   * Turn on/off hierarchy processing.
 
-* `mangle-refdes-attribute`
+* <a id="mangle-refdes-attribute"></a>`mangle-refdes-attribute`
   * type: boolean
   * default value: `true`
   * Whether to mangle sub-schematic's `refdes` attributes.
 
-* `refdes-attribute-order`
+* <a id="refdes-attribute-order"></a>`refdes-attribute-order`
   * type: boolean
   * default value: `false`
   * While mangling `refdes` attributes, whether to append (`false`)
     or prepend (`true`) sub-schematic's ones.
 
-* `refdes-attribute-separator`
+* <a id="refdes-attribute-separator"></a>`refdes-attribute-separator`
   * type: string
   * default value: `"/"`
   * Separator string used to form mangled `refdes` attribute names.
 
-* `mangle-netname-attribute`
+* <a id="mangle-netname-attribute"></a>`mangle-netname-attribute`
   * type: boolean
   * default value: `true`
   * Whether to mangle sub-schematic's `netname` attributes.
 
-* `netname-attribute-order`
+* <a id="netname-attribute-order"></a>`netname-attribute-order`
   * type: boolean
   * default value: `false`
   * While mangling `netname` attributes, whether to append (`false`)
     or prepend (`true`) sub-schematic's ones.
 
-* `netname-attribute-separator`
+* <a id="netname-attribute-separator"></a>`netname-attribute-separator`
   * type: string
   * default value: `"/"`
   * Separator string used to form mangled `netname` attribute names.
 
-* `mangle-net-attribute`
+* <a id="mangle-net-attribute"></a>`mangle-net-attribute`
   * type: boolean
   * default value: `true`
   * Whether to mangle sub-schematic's `net` attributes.
 
-* `net-attribute-order`
+* <a id="net-attribute-order"></a>`net-attribute-order`
   * type: boolean
   * default value: `false`
   * While mangling `net` attributes, whether to append (`false`)
     or prepend (`true`) sub-schematic's ones.
 
-* `net-attribute-separator`
+* <a id="net-attribute-separator"></a>`net-attribute-separator`
   * type: string
   * default value: `"/"`
   * Separator string used to form mangled `net` attribute names.
@@ -379,17 +379,17 @@ Information on how to read and write them can be found in [Overview](#s2).
 
 `gnetlistrc`                   | `geda.conf`
 -------------------------------|---------------------------------------------------
-unnamed-netname                | [gnetlist]::default-net-name
-unnamed-busname                | [gnetlist]::default-bus-name
-net-naming-priority            | [gnetlist]::net-naming-priority
-hierarchy-traversal            | [gnetlist.hierarchy]::traverse-hierarchy
-hierarchy-uref-mangle          | [gnetlist.hierarchy]::mangle-refdes-attribute
-hierarchy-uref-order           | [gnetlist.hierarchy]::refdes-attribute-order
-hierarchy-uref-separator       | [gnetlist.hierarchy]::refdes-attribute-separator
-hierarchy-netname-mangle       | [gnetlist.hierarchy]::mangle-netname-attribute
-hierarchy-netname-order        | [gnetlist.hierarchy]::netname-attribute-order
-hierarchy-netname-separator    | [gnetlist.hierarchy]::netname-attribute-separator
-hierarchy-netattrib-mangle     | [gnetlist.hierarchy]::mangle-net-attribute
-hierarchy-netattrib-order      | [gnetlist.hierarchy]::net-attribute-order
-hierarchy-netattrib-separator  | [gnetlist.hierarchy]::net-attribute-separator
+unnamed-netname                | [gnetlist]::[default-net-name](#default-net-name)
+unnamed-busname                | [gnetlist]::[default-bus-name](#default-bus-name)
+net-naming-priority            | [gnetlist]::[net-naming-priority](#net-naming-priority)
+hierarchy-traversal            | [gnetlist.hierarchy]::[traverse-hierarchy](#traverse-hierarchy)
+hierarchy-uref-mangle          | [gnetlist.hierarchy]::[mangle-refdes-attribute](#mangle-refdes-attribute)
+hierarchy-uref-order           | [gnetlist.hierarchy]::[refdes-attribute-order](#refdes-attribute-order)
+hierarchy-uref-separator       | [gnetlist.hierarchy]::[refdes-attribute-separator](#refdes-attribute-separator)
+hierarchy-netname-mangle       | [gnetlist.hierarchy]::[mangle-netname-attribute](#mangle-netname-attribute)
+hierarchy-netname-order        | [gnetlist.hierarchy]::[netname-attribute-order](#netname-attribute-order)
+hierarchy-netname-separator    | [gnetlist.hierarchy]::[netname-attribute-separator](#netname-attribute-separator)
+hierarchy-netattrib-mangle     | [gnetlist.hierarchy]::[mangle-net-attribute](#mangle-net-attribute)
+hierarchy-netattrib-order      | [gnetlist.hierarchy]::[net-attribute-order](#net-attribute-order)
+hierarchy-netattrib-separator  | [gnetlist.hierarchy]::[net-attribute-separator](#net-attribute-separator)
 
