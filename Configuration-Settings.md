@@ -410,6 +410,12 @@ print-paper                    | [gschem.printing]::[paper](#paper)
 
 ## <a id="s8"></a>Obsolete settings
 
+The following *old-style* configuration settings are no longer used.
+An attempt to use them will produce a warning like this:
+```
+WARNING: The RC file function 'postscript-prolog' is deprecated and does nothing.
+```
+
 * `libgeda` (`liblepton`):
   * postscript-prolog
   * world-size
