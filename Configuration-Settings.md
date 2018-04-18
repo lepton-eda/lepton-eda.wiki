@@ -156,7 +156,7 @@ To set that value to, say, an empty string for current directory, type:
 
 `[gschem]` group:
 
-* `default-filename`
+* <a id="default-filename"></a>`default-filename`
   * type: string
   * default value: `"untitled"`
   * Default file name for any new schematic files.
@@ -165,14 +165,14 @@ To set that value to, say, an empty string for current directory, type:
 
 `[gschem.library]` group:
 
-* `component-attributes`
+* <a id="component-attributes"></a>`component-attributes`
   * type: string list
   * default value: `*`
   * List of attribute names (semicolon-separated) that are displayed in the component select dialog.
     An empty list will disable the attribute view.
     If the first list element is an asterisk `"*"`, all attributes will be displayed in the alphabetical order.
 
-* `sort`
+* <a id="sort"></a>`sort`
   * type: boolean
   * default value: `false`
   * If `true`, the component libraries are sorted alphabetically.
@@ -181,19 +181,19 @@ To set that value to, say, an empty string for current directory, type:
 
 `[gschem.printing]` group:
 
-* `layout`
+* <a id="layout"></a>`layout`
   * type: string
   * default value: `"auto"`
   * When using a paper size, set the orientation of the output.
     If `"auto"` layout is used, the orientation that best fits the drawing will be used.
     Possible values: `"portrait"`, `"landscape"`, or `"auto"`.
 
-* `monochrome`
+* <a id="monochrome"></a>`monochrome`
   * type: boolean
   * default value: `false`
   * Toggle monochrome (`true`) or color (`false`) output.
 
-* `paper`
+* <a id="paper"></a>`paper`
   * type: string
   * default value: `""`
   * Size the output for a particular paper size.
@@ -373,7 +373,7 @@ side-by-side to assist users with migration.
 
 **Note:** if some keys are present in both config files, those from `gnetlistrc` will be used.
 
-In the table below new settings listed in the form `[group]::key`.
+In the table below new settings are listed in the form `[group]::key`.
 All settings are described above ([Configuration settings for tools in the Lepton EDA suite](#s3) section).
 Information on how to read and write them can be found in [Overview](#s2).
 
@@ -392,4 +392,16 @@ hierarchy-netname-separator    | [gnetlist.hierarchy]::[netname-attribute-separa
 hierarchy-netattrib-mangle     | [gnetlist.hierarchy]::[mangle-net-attribute](#mangle-net-attribute)
 hierarchy-netattrib-order      | [gnetlist.hierarchy]::[net-attribute-order](#net-attribute-order)
 hierarchy-netattrib-separator  | [gnetlist.hierarchy]::[net-attribute-separator](#net-attribute-separator)
+
+
+Other deprecated configuration settings:
+
+old                            | new
+-------------------------------|---------------------------------------------------
+untitled-name                  | [gschem]::[default-filename](#default-filename)
+sort-component-library         | [gschem.library]::[sort](#sort)
+component-dialog-attributes    | [gschem.library]::[component-attributes](#component-attributes)
+print-orientation              | [gschem.printing]::[layout](#layout)
+print-color                    | [gschem.printing]::[monochrome](#monochrome)
+print-paper                    | [gschem.printing]::[paper](#paper)
 
