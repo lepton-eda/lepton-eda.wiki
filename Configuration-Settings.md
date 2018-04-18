@@ -19,7 +19,8 @@ Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
   * [lepton-schematic](#s4) (former `gschem`)
   * [lepton-netlist](#s5) (former `gnetlist`)
   * [lepton-cli](#s6) (former `gaf`)
-* [Deprecated config](#s7)
+* [Deprecated settings](#s7)
+* [Obsolete settings](#s8)
 
 
 
@@ -345,7 +346,7 @@ when it's invoked with `export` command.
 
 
 
-## <a id="s7"></a>Deprecated config
+## <a id="s7"></a>Deprecated settings
 
 When running tools from Lepton EDA (or geda-gaf) you sometimes see a warnings
 like this:
@@ -396,7 +397,7 @@ hierarchy-netattrib-separator  | [gnetlist.hierarchy]::[net-attribute-separator]
 
 Other deprecated configuration settings:
 
-old                            | new
+`gschemrc`                     | `geda.conf`
 -------------------------------|---------------------------------------------------
 untitled-name                  | [gschem]::[default-filename](#default-filename)
 sort-component-library         | [gschem.library]::[sort](#sort)
@@ -404,4 +405,37 @@ component-dialog-attributes    | [gschem.library]::[component-attributes](#compo
 print-orientation              | [gschem.printing]::[layout](#layout)
 print-color                    | [gschem.printing]::[monochrome](#monochrome)
 print-paper                    | [gschem.printing]::[paper](#paper)
+
+
+
+## <a id="s8"></a>Obsolete settings
+
+* `libgeda` (`liblepton`):
+  * postscript-prolog
+  * world-size
+
+* `gnetlist` (`lepton-netlist`):
+  * gnetlist-version
+
+* `gschem` (`lepton-schematic`):
+  * output-capstyle
+  * output-color
+  * output-orientation
+  * output-type
+  * paper-size
+  * paper-sizes
+  * print-command
+  * setpagedevice-orientation
+  * setpagedevice-pagesize
+  * net-style
+  * bus-style
+  * pin-style
+  * line-style
+  * net-endpoint-mode
+  * net-midpoint-mode
+  * object-clipping
+  * text-origin-marker
+  * text-display-zoomfactor
+  * text-feedback
+  * scrollbar-update
 
