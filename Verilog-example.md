@@ -1,6 +1,7 @@
 # Test circuit for T-type Flip flop.
+In this example we'll make a counter using four T-type flip-flops.
 
-You can find schematic and other files of this example in the directory *gnetlist/examples/verilog/T_FF_example* of your Lepton EDA repository.
+You can find resulting schematic and relevant files for this example in the directory *gnetlist/examples/verilog/T_FF_example* of your Lepton EDA repository.
 
 ![verilog_rip_test](https://user-images.githubusercontent.com/1515901/31175179-70368b26-a91f-11e7-95ce-42bc577d5ae5.png)
 
