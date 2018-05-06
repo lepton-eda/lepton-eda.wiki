@@ -17,3 +17,5 @@ Generate an output VCD file with the result of simulation:
 
 Open the result *vcd* file in [gtkwave](http://gtkwave.sourceforge.net/) and play with it:
 > gtkwave test.vcd
+
+![verilog_rip_test_gtkwave](https://user-images.githubusercontent.com/1515901/39672860-e49fabc8-513a-11e8-8afa-db600926458e.png)
