@@ -6,7 +6,7 @@ You can find schematic and other files of this example in the directory *gnetlis
 
 In order to simulate this schematic, proceed as follows.
 
-Use verilog backend for generation of netlist:
+Use verilog backend for netlist generation:
 > lepton-netlist -g verilog -o verilog_modules/RIPPLE_COUNT.v sch/verilog_rip_test.sch
 
 Compile the test (use [Icarus Verilog compiler](http://iverilog.icarus.com/) for this):
