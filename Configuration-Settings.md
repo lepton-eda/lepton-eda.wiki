@@ -140,6 +140,36 @@ To set that value to, say, an empty string for current directory, type:
   * Whether to show "hierarchy up" button on each tab.
 
 
+`[schematic.status-bar]` group:
+
+* `show-mouse-buttons`
+  * type: boolean
+  * default value: `true`
+  * Whether to show mouse buttons assignment indicators.
+
+* `show-rubber-band`
+  * type: boolean
+  * default value: `false`
+  * Whether to show net rubber band mode indicator.
+
+* `show-magnetic-net`
+  * type: boolean
+  * default value: `false`
+  * Whether to show magnetic net mode indicator.
+
+* `status-bold-font`
+  * type: boolean
+  * default value: `false`
+  * Whether to display the status line with bolder font weight.
+
+* `status-active-color`
+  * type: string
+  * default value: `"green"`
+  * Color to use for the status line text when some mode is activated.
+    The string can be either one of a set of standard names
+    (taken from the X11 `rgb.txt` file), or a hex value in the form `#rrggbb`.
+
+
 `[schematic.undo]` group:
 
 * `modify-viewport`
