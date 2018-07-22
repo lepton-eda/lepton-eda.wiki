@@ -7,7 +7,8 @@ Settings are stored in `geda.conf` ini-like files and can be accessed using
 utility was named `gaf` and its description can be found on `geda-gaf` wiki.
 
 **Note for geda-gaf users:** Most of the information presented here is perfectly
-applicable for the `geda-gaf` suite (except new configuration keys in `[schematic.XXX]` groups).
+applicable for the `geda-gaf` suite (except new configuration keys in `[schematic.XXX]` groups,
+new `CACHE` configuration context).
 Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
 
 
@@ -72,6 +73,12 @@ Usually you deal with four contexts:
   * parent context: `USER`
   * contains settings for current directory (or for `PATH`, see item below)
   * `lepton-cli config` option to access context: `--project[=PATH]`
+
+In addition, there is new `CACHE` configuration context, introduced in commit [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418f50ed594c5bc5c74cf342d62).
+It is used to store program-specific settings (e.g. dialog geometry) and
+you normally do not have to use it directly. It has no parent context and is
+associated with `$XDG_CACHE_HOME/lepton-eda/gui.conf` configuration file.
+
 
 Context inheritance means that if particular configuration parameter
 is not found in current context, the value from the parent context will be used.
@@ -233,11 +240,12 @@ To set that value to, say, an empty string for current directory, type:
 
 `[*.dialog-geometry.*]` groups:
 
-These contains size/position information for various `lepton-schematic` dialogs
-and widgets.
+These contains size/position information for various `lepton-schematic` dialogs and widgets.
 The settings are saved and restored automatically, so you
-do not need to work with them. `lepton-conf` utility, for example, does
-not display them at all to reduce clutter.
+do not need to work with them. `lepton-conf` utility, for example,
+does not display them at all.
+As of [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418f50ed594c5bc5c74cf342d62) these settings are stored separately
+within new `CACHE` configuration context and do not clutter the user configuration file.
 
 
 ### 2. <a id="s5"></a>lepton-netlist (former *gnetlist*)
