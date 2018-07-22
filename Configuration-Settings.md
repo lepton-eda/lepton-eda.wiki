@@ -133,6 +133,12 @@ To set that value to, say, an empty string for current directory, type:
   * Whether to use tabbed GUI: display each schematic in its own tab
     within GtkNotebook widget.
 
+* `font`
+  * type: string
+  * default value: `""` (empty string)
+  * The name of the font to be used to draw text in schematics.
+    For example: `font=OpenGost Type B TT Regular`
+
 
 `[schematic.tabs]` group:
 
