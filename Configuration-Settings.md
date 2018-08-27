@@ -139,6 +139,14 @@ To set that value to, say, an empty string for current directory, type:
   * The name of the font to be used to draw text in schematics.
     For example: `font=OpenGost Type B TT Regular`
 
+* `text-sizes`
+  * type: list of strings
+  * default value: empty list
+  * If set, these values will appear in the 'size' combo box of 'add text'
+    and 'edit text' dialogs instead of the default ones
+    (set in `gschem_toplevel.c`: 8, 9, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26).
+    For example: `text-sizes=2;3;4;5;6;8`
+
 
 `[schematic.tabs]` group:
 
