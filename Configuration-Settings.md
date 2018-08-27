@@ -33,7 +33,7 @@ Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
 * gEDA [home page](http://geda-project.org)
 * `gaf` utility [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
 * gEDA [gschem User Guide](http://wiki.geda-project.org/geda:gschem_ug) - [Configuring gschem](http://wiki.geda-project.org/geda:gschem_ug:config)
-* [`man lepton-cli`](https://graahnul-grom.github.io/lepton-cli.html)
+* [`man lepton-cli`](https://graahnul-grom.github.io/man/lepton-cli.html)
 * Old-style [settings](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for `lepton-schematic` (in [system-gschemrc](https://github.com/lepton-eda/lepton-eda/blob/master/schematic/lib/system-gschemrc.scm) file)
 * Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
 * Lepton EDA/gEDA Scheme [reference manual](https://graahnul-grom.github.io/geda-scheme) - chapter 2.5: [Configuration functions](https://graahnul-grom.github.io/geda-scheme/Configuration-functions.html)
