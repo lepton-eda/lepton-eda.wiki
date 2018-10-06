@@ -147,6 +147,11 @@ To set that value to, say, an empty string for current directory, type:
     (set in `gschem_toplevel.c`: 8, 9, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26).
     For example: `text-sizes=2;3;4;5;6;8`
 
+* `max-recent-files`
+  * type: integer
+  * default value: `10`
+  * Maximum number of recent files to show in `File->Open Recent` menu.
+
 
 `[schematic.tabs]` group:
 
