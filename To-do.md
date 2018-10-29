@@ -10,11 +10,11 @@
 
 ### Stalled
 
-* Customise gschem pop-up menu(s)
+* Customise *lepton-schematic* pop-up menu(s)
 
 * Run-time menus via Scheme
 
-* **Configuration system migration.**  There is infrastructure in libgeda and the gaf tool for configuring
+* **Configuration system migration.**  There is infrastructure in *liblepton* and the *lepton-cli* tool for configuring
   the suite without relying on executing Scheme scripts.  Most, if not
   all, configuration variables should be ported over to use it.  There
   are two main benefits to doing this: 1) it avoids the necessity of
@@ -27,9 +27,9 @@
 
 Easy jobs are marked with a :gem:!
 
-* :gem: Specify a gnetlist backend by path to a `.scm` file (for PCB's "import schematic" feature)
+* :gem: Specify a *lepton-netlist* backend by path to a `.scm` file (for PCB's "import schematic" feature)
 
-* :gem: Ensure gnetlist backends, gschem plugins etc. emit log messages using `log!`
+* :gem: Ensure *lepton-netlist* backends, *lepton-schematic* plugins etc. emit log messages using `log!`
 
 * :gem: Better user experience for bill-of-materials generation
 
@@ -54,7 +54,7 @@ Easy jobs are marked with a :gem:!
 
 * Attributes which aren't text objects
 
-* Better gschem log window/interface
+* Better *lepton-schematic* log window/interface
 
 * New website
 
@@ -70,7 +70,7 @@ Easy jobs are marked with a :gem:!
 * **Typed signal support.**  For many designs, it is useful to consider several individual wires
   on the board level as a single signal for the purpose of high-level
   circuit design (for example, a differential pair, or a data and
-  address bus).  Currently, gschem etc. only support individual wires
+  address bus).  Currently, *lepton-schematic* etc. only support individual wires
   (the buses are purely graphical).  Introducing the idea of signal
   types either atomic or composite) would make it much easier to draw
   and interpret complex hierarchical designs.
@@ -85,45 +85,45 @@ Easy jobs are marked with a :gem:!
 
 * Mouse bindings via Scheme
 
-* Extensible gschem state machine
+* Extensible *lepton-schematic* state machine
 
 * Scheme netlister
 
-* Multithreaded gschem (non-blocking UI)
+* Multithreaded *lepton-schematic* (non-blocking UI)
 
-* DBUS interface for gschem
+* DBUS interface for *lepton-schematic*
 
-* Better support for multipage schematics in gschem
+* Better support for multipage schematics in *lepton-schematic*
 
-* Make gschem project-oriented
+* Make *lepton-schematic* project-oriented
 
-* Attribute editing spreadsheet in gschem (replacing gattrib)
+* Attribute editing spreadsheet in *lepton-schematic* (replacing *lepton-attrib*)
 
-* Port libgeda to GObject
+* Port *liblepton* to GObject
 
 * Arbitrarily large schematics
 
-* Configuration & settings UI in gschem
+* Configuration & settings UI in *lepton-schematic*
 
 * Strict attributes
 
 * Attribute override and inheritance
 
-* Subcircuit instance editing in gschem
+* Subcircuit instance editing in *lepton-schematic*
 
 * Symbol editing UI
 
 * Symbol auto-translation (i.e. setting the symbol origin)
 
-* Improved libgeda file loader that can detect loops
+* Improved *liblepton* file loader that can detect loops
 
 * Better handling of missing files
 
 * Run-time plugins
 
-* DRC in gschem
+* DRC in *lepton-schematic*
 
-* :gem: **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
+* :gem: **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in *libleptonrenderer*.
 
 * Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
 
