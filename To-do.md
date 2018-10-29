@@ -22,7 +22,6 @@
   by untrusted sources, and 2) it makes it much easier for other
   tools to access gEDA data and configuration.
 
-* R*-trees instead of tiles
 
 ### Not Started
 
