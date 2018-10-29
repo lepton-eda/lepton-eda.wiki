@@ -1,24 +1,3 @@
-### Done
-
-* [Update gettext version and get `desktop-i18n` working again](https://github.com/peter-b/geda-gaf/pull/31)
-
-* [Log rotation](https://github.com/peter-b/geda-gaf/pull/30) - stop thousands of log files piling up
-
-* [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
-
-* Self-contained commands in gschem
-
-* Get rid of libdmalloc stuff
-
-* [Logging from Scheme API to same mechanisms as C code](https://github.com/peter-b/geda-gaf/pull/34)
-
-* Make sure localised strings have re-orderable substitutions where possible ([#56](https://github.com/lepton-eda/lepton-eda/pull/56))
-
-* Remove trailing newlines from log messages ([#59](https://github.com/lepton-eda/lepton-eda/pull/59))
-
-* Make `contrib` directory optionally built ([#73](https://github.com/lepton-eda/lepton-eda/pull/73))
-
-
 ### In Progress
 
 * "Unzip and run" Windows builds that don't require any environment variables to be set
@@ -148,3 +127,24 @@ Easy jobs are marked with a :gem:!
 * :gem: **Easier-to-customize colour maps.** Use a static file format (probably another GKeyFile), and look for files in sensible places (i.e. some XDG subdirectory).  Since colour mapping is part of rendering, add colour map support in libgedacairo.
 
 * Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
+
+
+### Done
+
+* [Update gettext version and get `desktop-i18n` working again](https://github.com/peter-b/geda-gaf/pull/31)
+
+* [Log rotation](https://github.com/peter-b/geda-gaf/pull/30) - stop thousands of log files piling up
+
+* [Load configuration & data files from XDG directories](https://github.com/peter-b/geda-gaf/commit/8ce8ac980dbd340bda0d6794ad8912ee06cc50bd)
+
+* Self-contained commands in gschem
+
+* Get rid of libdmalloc stuff
+
+* [Logging from Scheme API to same mechanisms as C code](https://github.com/peter-b/geda-gaf/pull/34)
+
+* Make sure localised strings have re-orderable substitutions where possible ([#56](https://github.com/lepton-eda/lepton-eda/pull/56))
+
+* Remove trailing newlines from log messages ([#59](https://github.com/lepton-eda/lepton-eda/pull/59))
+
+* Make `contrib` directory optionally built ([#73](https://github.com/lepton-eda/lepton-eda/pull/73))
