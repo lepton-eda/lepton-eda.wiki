@@ -22,19 +22,19 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 ## Documentation and Examples
 
 ### Configuration
-* [Configuration Settings](Configuration Settings).md
-* [Lepton Attributes](Attributes)
+* [Configuration Settings](wiki/Configuration-Settings)
+* [Lepton Attributes](wiki/Attributes)
 
 ### Portability
-* [Lepton EDA and Cygwin](Lepton EDA and Cygwin)
+* [Lepton EDA and Cygwin](wiki/Lepton-EDA-and-Cygwin)
 
 ### Examples
-* [Verilog example](Verilog example)
+* [Verilog example](wiki/Verilog-example)
 
 ## Goals, To-Dos, and Roadmap
 
-* [Roadmap](Roadmap)
-* [To-Do list](To Do)
+* [Roadmap](wiki/Roadmap)
+* [To-Do list](wiki/To-Do)
 
 ### Blueprints
 * [Resource libraries](wiki/Resource-libraries)
