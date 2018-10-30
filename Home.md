@@ -2,9 +2,9 @@
 
 Lambda Electronics Program for Technicians, Open-minded and Novices.
 
-
 Our *λεπτόν* to FOSS EDA world.
 
+**Lepton EDA** is a fork of gEDA's *geda-gaf* project.
 
 <!---
 This wiki is for some general gEDA hacking notes.
@@ -19,9 +19,25 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 * [Shared library for schematic renderering (libgedacairo)](wiki/Shared-library-for-schematic-rendering-(libgedacairo\)) (done)
 -->
 
-## General info
+## Documentation and Examples
 
-I have a gEDA [todo list](wiki/To-Do).  There are also some comments / blueprints-in-progress about other stuff I'm working on or planning
+### Configuration
+* [Configuration Settings](Configuration Settings).md
+* [Lepton Attributes](Attributes)
 
+### Portability
+* [Lepton EDA and Cygwin](Lepton EDA and Cygwin)
+
+### Examples
+* [Verilog example](Verilog example)
+
+## Goals, To-Dos, and Roadmap
+
+* [Roadmap](Roadmap)
+* [To-Do list](To Do)
+
+### Blueprints
 * [Resource libraries](wiki/Resource-libraries)
 * [Composite signal support](wiki/Composite-signal-support)
+* [Menu and Toolbar system](wiki/Menu-and-toolbar-system)
+* [Per project libraries](wiki/Per-project-symbol-and-source-libraries)
