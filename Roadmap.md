@@ -4,8 +4,8 @@ This is a rough roadmap of objectives for lepton development.
 
 ## New stable release
 
-Before a stable release, I (@vzh) would want to have done the
-following things:
+Before a stable release, I (@vzh) would want the
+following things to have been done:
 
 - Finish renaming of the tools and main functions in the repository.
 
