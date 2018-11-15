@@ -26,6 +26,7 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 * [Lepton Attributes](wiki/Attributes)
 
 ### Portability
+* [Lepton EDA for Debian](wiki/Debian)
 * [Lepton EDA and Cygwin](wiki/Lepton-EDA-and-Cygwin)
 
 ### Examples
