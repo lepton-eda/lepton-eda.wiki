@@ -91,6 +91,11 @@ Configuration file contains `groups` and `key=value` pairs, for example:
 key=value
 ```
 
+Lines beginning with a '#' and blank lines are considered comments:
+```ini
+# This is a comment
+```
+
 To read and write config files `lepton-cli` (former `gaf`) utility is used:
 
 ```
