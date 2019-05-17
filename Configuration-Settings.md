@@ -217,6 +217,20 @@ To set that value to, say, an empty string for current directory, type:
   * Custom font for the log window (e.g. `"Monospace 10"`).
 
 
+`[schematic.macro-widget]` group:
+
+* `history-length`
+  * type: integer
+  * default value: 10
+  * Maximum number of items to keep in the macro-widget command history.
+
+* `font`
+  * type: string
+  * default value: `""` (empty string)
+  * Font to be used to draw text in the macro-widget command entry.
+    For example: `font=Monospace 12`
+
+
 `[gschem]` group:
 
 * <a id="default-filename"></a>`default-filename`
