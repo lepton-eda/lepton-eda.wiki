@@ -28,6 +28,7 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 ### Portability
 * [Lepton EDA for Debian](wiki/Debian)
 * [Lepton EDA and Cygwin](wiki/Lepton-EDA-and-Cygwin)
+* [Lepton EDA for FreeBSD](wiki/FreeBSD)
 
 ### Examples
 * [Verilog example](wiki/Verilog-example)
