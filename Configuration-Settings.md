@@ -54,25 +54,28 @@ Usually you deal with four contexts:
 * `DEFAULT`
   * config file: none
   * parent context: none
-  * contains default values for configuration settings (i.e. read-only)
+  * contains default values for configuration settings (read-only)
 
 * `SYSTEM`
-  * config file: `geda-system.conf` (typically in `$PREFIX/share/gEDA/`)
+  * config file: `geda-system.conf`: typically in `$PREFIX/share/lepton-eda/`
+    (previously `$PREFIX/share/gEDA/`). `$PREFIX` is the installation prefix,
+    e.g. `/usr` or `/usr/local`
   * parent context: `DEFAULT`
   * contains system-wide settings
-  * `lepton-cli config` option to access context: `--system`
+  * `lepton-cli config` option to access this context: `--system`
 
 * `USER`
-  * config file: `geda-user.conf` (typically in `$HOME/.gEDA/`)
+  * config file: `geda-user.conf`: typically in `$HOME/.config/lepton-eda/`
+    (previously `$HOME/.gEDA/`)
   * parent context: `SYSTEM`
   * contains per-user settings
-  * `lepton-cli config` option to access context: `--user`
+  * `lepton-cli config` option to access this context: `--user`
 
 * `PATH`
   * config file: `geda.conf`
   * parent context: `USER`
-  * contains settings for current directory (or for `PATH`, see item below)
-  * `lepton-cli config` option to access context: `--project[=PATH]`
+  * contains settings for current directory (or for `PATH`, see the item below)
+  * `lepton-cli config` option to access this context: `--project[=PATH]`
 
 In addition, there is new `CACHE` configuration context, introduced in commit [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418f50ed594c5bc5c74cf342d62).
 It is used to store program-specific settings (e.g. dialog geometry) and
