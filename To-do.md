@@ -27,8 +27,6 @@
 
 Easy jobs are marked with a :gem:!
 
-* :gem: Specify a *lepton-netlist* backend by path to a `.scm` file (for PCB's "import schematic" feature)
-
 * :gem: Ensure *lepton-netlist* backends, *lepton-schematic* plugins etc. emit log messages using `log!`
 
 * :gem: Better user experience for bill-of-materials generation
@@ -129,6 +127,8 @@ Easy jobs are marked with a :gem:!
 
 
 ### Done
+
+* [Specify a *lepton-netlist* backend by path to a `.scm` file (for PCB's "import schematic" feature)](https://github.com/lepton-eda/lepton-eda/pull/426)
 
 * [Update gettext version and get `desktop-i18n` working again](https://github.com/peter-b/geda-gaf/pull/31)
 
