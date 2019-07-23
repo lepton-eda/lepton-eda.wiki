@@ -1,0 +1,112 @@
+#+TITLE: Lepton EDA Release Engineering
+
+* Common notes
+A new release of /Lepton EDA/ can be made by any member of the
+project who wants to work on that.  The more people involved,
+the better.
+
+To start the work on it, you have to:
+- have an agreement with other members about its necessity
+- prepare the code: make the steps described [[Prepare%20the%20code][below]]
+- prepare the news: [[Prepare%20the%20NEWS][publish the changes made in the code]]
+- complete the release: [[Announce%20the%20new%20release][announce]] it in the communities we're
+  participating today.
+
+* Prepare a new release
+** Prepare the code
+The list of steps that are taken every time when creating a
+new Lepton EDA release is as follows:
+
+- In the toplevel /configure.ac/ file update the package version
+  in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
+  and update /liblepton/'s and /libleptonrenderer/'s shared
+  library versions (the libraries' *so* versions should follow
+  what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter).
+
+- Update the toplevel [[../NEWS.md][NEWS]] file with a summary of all the changes
+  in the new release.  The [[../NEWS.md][NEWS]] file forms the basis for the
+  release notes.
+
+- Update Copyright lines in [[../README.md][README]] and all changed files.  You can
+  filter files changed since the previous release, e.g., as
+  follows:
+#+BEGIN_SRC sh
+git log --numstat 1.9.5-20180820.. |
+  egrep -v "^    |^commit|^Author|^$|^Date" |
+  cut -f3|sort -u |egrep -v "\.out$|\.sch$|\.sym$|\.po$"
+#+END_SRC
+
+Info on file history of changing can be obtained with:
+#+BEGIN_SRC sh
+  git --no-pager log --follow --date=format:"%Y-%m" --pretty=format:"%ad" filename | sort -u
+#+END_SRC
+
+  There are also files that usually need no check: /unit-tests/,
+  /Makefile.am/, /POTFILES.in/.
+
+- Update [[../AUTHORS][AUTHORS]] with the names of contributors since the previous
+  release.
+
+- Run tests:
+
+#+BEGIN_SRC sh
+  make check
+#+END_SRC
+
+- Open up all schematics in *schematic/examples*,
+  *schematic/tests*, *netlist/examples* and *netlist/tests* and
+  see if anything is shown correctly.
+
+- Run ~make update-po~ in all /po/ directories.  Commit these
+  changes before continuing.
+
+- Update all the versions and dates in all man pages.
+
+#+BEGIN_COMMENT
+- Update the wiki documentation snapshot (which is shipped with
+  the release)
+#+END_COMMENT
+
+- Commit all of the above changes (preferably in between each step)
+
+- To build the distribution tarball (and verify all tests on the
+  contained files) run:
+#+BEGIN_SRC sh
+  make distcheck
+#+END_SRC
+
+and make sure it completes without any errors.  After this is
+complete you will find the distribution tarball in the toplevel
+directory (named /lepton-eda-VERSION.tar.gz/).
+
+- Make sure everything is committed and pushed and then put down
+  the correctly formatted tag, for example:
+
+#+BEGIN_SRC sh
+  git tag --annotate --sign 1.9.5-20180820 master
+#+END_SRC
+
+- Push all the commits to the main repository.
+
+- Push the tag to the main repository:
+
+#+BEGIN_SRC sh
+  git push --tags
+#+END_SRC
+
+- Upload distribution tarball, README, and your signature file to
+  the [[https://github.com/lepton-eda/lepton-eda/releases][release page]] made for the new release.
+
+** Prepare the NEWS
+*** Update NEWS in time
+The best way to collect NEWS would be just adding them to [[../NEWS.md][the NEWS]]
+in every PR the Lepton developers do.
+
+Unfortunately, it's not always so easy.
+
+*** Add missing NEWS
+If some PRs have no related changes in [[../NEWS.md][the NEWS]], the release
+engineer has to add them for every PR accepted.
+
+* Announce the new release
+- Write release announcement and send it to the *geda-user* mailing list.
