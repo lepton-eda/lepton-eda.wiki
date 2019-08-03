@@ -125,6 +125,9 @@ Easy jobs are marked with a :gem:!
 
 * Compile Scheme before installation ([Automake fragment](http://git.savannah.gnu.org/cgit/guile.git/tree/am/guilec))
 
+* Make up a default system config file with default options
+  included to avoid warnings about missing config files (discussed
+  in #319).
 
 ### Done
 
