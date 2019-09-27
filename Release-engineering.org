@@ -36,8 +36,8 @@ Info on file history of changing can be obtained with:
   git --no-pager log --follow --date=format:"%Y-%m" --pretty=format:"%ad" filename | sort -u
 #+END_SRC
 
-  There are also files that usually need no check: /unit-tests/,
-  /Makefile.am/, /POTFILES.in/.
+There are also other files that usually need no check:
+/unit-tests/, /POTFILES.in/, images, HTML pages, etc.
 
 - Update [[../AUTHORS][AUTHORS]] with the names of contributors since the previous
   release.
