@@ -27,7 +27,8 @@ new Lepton EDA release is as follows:
 #+BEGIN_SRC sh
 git log --numstat 1.9.5-20180820.. |
   egrep -v "^    |^commit|^Author|^$|^Date" |
-  cut -f3|sort -u |egrep -v "\.out$|\.sch$|\.sym$|\.po$"
+  cut -f3 | sort -u |
+  egrep -v "\.out$|\.sch$|\.sym$|\.po$|Makefile\.am$|\.gitignore$|\.xy$|\.xy-error$|\.txt$|\.txt-error$|POTFILES.in"
 #+END_SRC
 
 Info on file history of changing can be obtained with:
