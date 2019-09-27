@@ -36,6 +36,10 @@ Info on file history of changing can be obtained with:
   git --no-pager log --follow --date=format:"%Y-%m" --pretty=format:"%ad" filename | sort -u
 #+END_SRC
 
+Users of the *Emacs Magit* package can find the same information
+in a bit more convenient way: just use the =magit-log-buffer-file=
+function and set appropriate log view options.
+
 There are also other files that usually need no check:
 /unit-tests/, /POTFILES.in/, images, HTML pages, etc.
 
