@@ -61,7 +61,10 @@ Info on file history of changing can be obtained with:
 - Run ~make update-po~ in all /po/ directories.  Commit these
   changes before continuing.
 
-- Update all the versions and dates in all man pages.
+- Update all the versions and dates in all man pages (really, now
+  this is done automatically for pages containing the line
+  =Copyright \(co 2017-@YEAR@ Lepton Developers.= and generated
+  from an *.in* file).
 
 #+BEGIN_COMMENT
 - Update the wiki documentation snapshot (which is shipped with
