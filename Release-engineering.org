@@ -17,12 +17,6 @@ To start the work on it, you have to:
 The list of steps that are taken every time when creating a
 new Lepton EDA release is as follows:
 
-- In the toplevel /configure.ac/ file update the package version
-  in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
-  and update /liblepton/'s and /libleptonrenderer/'s shared
-  library versions (the libraries' *so* versions should follow
-  what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter).
-
 - Update the toplevel [[../NEWS.md][NEWS]] file with a summary of all the changes
   in the new release.  The [[../NEWS.md][NEWS]] file forms the basis for the
   release notes.
@@ -46,6 +40,12 @@ Info on file history of changing can be obtained with:
 
 - Update [[../AUTHORS][AUTHORS]] with the names of contributors since the previous
   release.
+
+- In the toplevel /configure.ac/ file update the package version
+  in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
+  and update /liblepton/'s and /libleptonrenderer/'s shared
+  library versions (the libraries' *so* versions should follow
+  what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter).
 
 - Run tests:
 
