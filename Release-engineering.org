@@ -30,7 +30,7 @@ new Lepton EDA release is as follows:
   filter files changed since the previous release, e.g., as
   follows:
 #+BEGIN_SRC sh
-git log --numstat 1.9.5-20180820.. |
+git log --numstat 1.9.8-20190928.. |
   egrep -v "^    |^commit|^Author|^$|^Date" |
   cut -f3 | sort -u |
   egrep -v "\.out$|\.sch$|\.sym$|\.po$|Makefile\.am$|\.gitignore$|\.xy$|\.xy-error$|\.txt$|\.txt-error$|POTFILES.in"
@@ -55,7 +55,7 @@ You can check the git history for commit authors as follows:
 #+BEGIN_SRC sh
   git --no-pager log previous-release-name.. | grep "Author:" | sort -u
 #+END_SRC
-where =previous-release-name= here is something like =1.9.7-20181211=.
+where =previous-release-name= here is something like =1.9.8-20190928=.
 
 Check which names have not yet been added to [[../AUTHORS][AUTHORS]], and add
 them.  If some people sent their contributions in other formats
