@@ -132,12 +132,12 @@ To set that value to, say, an empty string for current directory, type:
 
 * `use-docks`
   * type: boolean
-  * default value: `true`
+  * default value: `false`
   * How to display widgets: as dialogs (`false`) or inside the dock widgets (`true`).
 
 * `use-tabs`
   * type: boolean
-  * default value: `false`
+  * default value: `true`
   * Whether to use tabbed GUI: display each schematic in its own tab
     within GtkNotebook widget.
 
@@ -178,17 +178,17 @@ To set that value to, say, an empty string for current directory, type:
 
 * `show-mouse-buttons`
   * type: boolean
-  * default value: `true`
+  * default value: `false`
   * Whether to show mouse buttons assignment indicators.
 
 * `show-rubber-band`
   * type: boolean
-  * default value: `false`
+  * default value: `true`
   * Whether to show net rubber band mode indicator.
 
 * `show-magnetic-net`
   * type: boolean
-  * default value: `false`
+  * default value: `true`
   * Whether to show magnetic net mode indicator.
 
 * `status-bold-font`
@@ -216,7 +216,7 @@ To set that value to, say, an empty string for current directory, type:
 
 * `font`
   * type: string
-  * default value: `""` (empty string)
+  * default value: `"Monospace 11"`
   * Custom font for the log window (e.g. `"Monospace 10"`).
 
 
@@ -229,7 +229,7 @@ To set that value to, say, an empty string for current directory, type:
 
 * `font`
   * type: string
-  * default value: `""` (empty string)
+  * default value: `"Monospace 11"`
   * Font to be used to draw text in the macro-widget command entry.
     For example: `font=Monospace 12`
 
@@ -391,7 +391,7 @@ when it's invoked with `export` command.
 
 * `font`
   * type: string
-  * default value: `"Arial"`
+  * default value: `"Sans"`
   * Set the font to be used for drawing text.
 
 * `layout`
