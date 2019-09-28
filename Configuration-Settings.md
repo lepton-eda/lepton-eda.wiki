@@ -534,4 +534,11 @@ WARNING: The RC file function 'postscript-prolog' is deprecated and does nothing
   * text-display-zoomfactor
   * text-feedback
   * scrollbar-update
+  * add-attribute-offset
+  * logging-destination
+  * log-window-type
+  * raise-dialog-boxes-on-expose
+  * image-size
+  * image-color
+  * window-size
 
