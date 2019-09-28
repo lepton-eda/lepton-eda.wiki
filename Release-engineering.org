@@ -46,6 +46,18 @@ There are also other files that usually need no check:
 - Update [[../AUTHORS][AUTHORS]] with the names of contributors since the previous
   release.
 
+You can check the git history for commit authors as follows:
+#+BEGIN_SRC sh
+  git --no-pager log previous-release-name.. | grep "Author:" | sort -u
+#+END_SRC
+where =previous-release-name= here is something like =1.9.7-20181211=.
+
+Check which names have not yet been added to [[../AUTHORS][AUTHORS]], and add
+them.  If some people sent their contributions in other formats
+(say, as =diff=), and they went to the repository, please add
+their names as well.  That list of contributors will help you to
+make release notes later.
+
 - In the toplevel /configure.ac/ file update the package version
   in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
   and update /liblepton/'s and /libleptonrenderer/'s shared
