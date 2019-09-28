@@ -111,11 +111,17 @@ git tag --annotate --sign 1.9.8-20190928 master
 - Push the tag to the upstream repository:
 
 #+BEGIN_SRC sh
-git push --tags lepton 1.9.8-20190928
+git push lepton 1.9.8-20190928
 #+END_SRC
 
 =lepton= here is my =origin= branch and =1.9.8-20190928= is the
 tag I wanted to push.
+
+#+BEGIN_COMMENT
+There is also a bit more dangerous command, which pushes all the
+tags set in your repository: =git push --tags= I would not
+recommend use it in this case.
+#+END_COMMENT
 
 - Upload distribution tarball, README, and your signature file to
   the [[https://github.com/lepton-eda/lepton-eda/releases][release page]] made for the new release.
