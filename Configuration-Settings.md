@@ -160,6 +160,16 @@ To set that value to, say, an empty string for current directory, type:
   * default value: `10`
   * Maximum number of recent files to show in `File->Open Recent` menu.
 
+* `title-show-path`
+  * type: boolean
+  * default value: `false`
+  * Whether to show full file path in the main window's title.
+
+* `restore-window-geometry`
+  * type: boolean
+  * default value: `true`
+  * Whether to restore main window's size and position on startup.
+
 
 `[schematic.tabs]` group:
 
