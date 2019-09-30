@@ -123,8 +123,31 @@ tags set in your repository: =git push --tags= I would not
 recommend use it in this case.
 #+END_COMMENT
 
-- Upload distribution tarball, README, and your signature file to
-  the [[https://github.com/lepton-eda/lepton-eda/releases][release page]] made for the new release.
+- Make a new [[https://github.com/lepton-eda/lepton-eda/releases][release page]] on github.
+
+- Sign the new release:
+#+BEGIN_SRC sh
+gpg --armor --detach-sign lepton-eda-1.9.8.tar.gz
+#+END_SRC
+
+Enter passphrase... After anything is OK, upload the distribution
+tarball (=lepton-eda-1.9.8.tar.gz=) and its signature file
+(=lepton-eda-1.9.8.tar.gz.asc=) to the new release page you've
+made before.
+
+#+BEGIN_COMMENT
+Release notes on github could contain the text as follows:
+
+We are pleased to announce Lepton EDA release 1.9.8.
+
+We encourage you to test this release and provide feedback either
+to [our issue
+tracker](https://github.com/lepton-eda/lepton-eda/issues) or to
+the [geda-user mailing list](mailto:geda-user@delorie.com).
+
+For more info on this release, please read the [full
+NEWS](https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md).
+#+END_COMMENT
 
 ** Prepare the NEWS
 *** Update NEWS in time
