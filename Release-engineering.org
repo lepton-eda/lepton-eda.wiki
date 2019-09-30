@@ -162,3 +162,66 @@ engineer has to add them for every PR accepted.
 
 * Announce the new release
 - Write release announcement and send it to the *geda-user* mailing list.
+
+#+BEGIN_COMMENT
+Example title:
+
+[Announcement] Lepton EDA 1.9.8
+
+Example text:
+
+We are pleased to announce Lepton EDA release 1.9.8.
+
+Release notes
+=============
+
+We encourage you to test this release and provide
+feedback either to our issue tracker at
+
+  https://github.com/lepton-eda/lepton-eda/issues
+
+or to the mailing list geda-user AT delorie DOT com.
+
+You can also chat with us at https://gitter.im/Lepton-EDA/.
+
+Here are the compressed sources:
+  https://github.com/lepton-eda/lepton-eda/releases/download/1.9.8-20190928/lepton-eda-1.9.8.tar.gz
+
+Here is the GPG detached signature[*]:
+  https://github.com/lepton-eda/lepton-eda/releases/download/1.9.8-20190928/lepton-eda-1.9.8.tar.gz.asc
+
+[*] Use an .asc file to verify that the corresponding file (without the
+.asc suffix) is intact.  First, be sure to download both the .asc file
+and the corresponding tarball.  Then, run a command like this:
+
+  gpg --verify lepton-eda-1.9.8.tar.gz.asc
+
+Release changelog
+-----------------
+
+... little summary of how much work has been done could be here,
+e.g.:
+
+Over 100500 PR's and issues have been closed and about a zillion
+commits have been made since the previous release.
+
+Full list of changes is available at:
+
+  https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md
+
+and below.
+
+
+Contributor list
+----------------
+
+The following people have contributed code or reported bugs since
+the previous lepton-eda release 1.9.7 (as found in the commit
+history, issue tracker history, and other sources).
+
+... The list of people should follow here
+
+Thank you all!
+
+... The NEWS should follow ...
+#+END_COMMENT
