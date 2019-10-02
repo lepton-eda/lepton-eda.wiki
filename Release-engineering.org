@@ -8,8 +8,8 @@ the better.
 To start the work on it, you have to:
 - have an agreement with other members about its necessity
 - prepare the code: make the steps described [[#prepare-the-code][below]]
-- prepare the news: [[Prepare%20the%20NEWS][publish the changes made in the code]]
-- complete the release: [[Announce%20the%20new%20release][announce]] it in the communities we're
+- prepare the news: [[#prepare-the-news][publish the changes made in the code]]
+- complete the release: [[#announce-the-new-release][announce]] it in the communities we're
   participating today.
 
 * Prepare a new release
