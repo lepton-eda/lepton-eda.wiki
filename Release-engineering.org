@@ -70,7 +70,8 @@ make release notes later.
   in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
   and update /liblepton/'s and /libleptonrenderer/'s shared
   library versions (the libraries' *so* versions should follow
-  what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter).
+  what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter ([[https://autotools.io/libtool/version.html][here]]
+  is probably a bit more comprehensible description)).
 
 - Run tests:
 
