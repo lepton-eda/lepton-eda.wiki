@@ -17,8 +17,8 @@ To start the work on it, you have to:
 The list of steps that are taken every time when creating a
 new Lepton EDA release is as follows:
 
-- Update the toplevel [[../NEWS.md][NEWS]] file with a summary of all the changes
-  in the new release.  The [[../NEWS.md][NEWS]] file forms the basis for the
+- Update the toplevel [[https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md][NEWS]] file with a summary of all the changes
+  in the new release.  The [[https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md][NEWS]] file forms the basis for the
   release notes.
 
 - Update all the versions and dates in all man pages (really, now
@@ -26,7 +26,7 @@ new Lepton EDA release is as follows:
   =Copyright \(co 2017-@YEAR@ Lepton Developers.= and generated
   from an *.in* file).
 
-- Update Copyright lines in [[../README.md][README]] and all changed files.  You can
+- Update Copyright lines in [[https://github.com/lepton-eda/lepton-eda/blob/master/README.md][README]] and all changed files.  You can
   filter files changed since the previous release, e.g., as
   follows:
 #+BEGIN_SRC sh
@@ -48,7 +48,7 @@ function and set appropriate log view options.
 There are also other files that usually need no check:
 /unit-tests/, /POTFILES.in/, images, HTML pages, etc.
 
-- Update [[../AUTHORS][AUTHORS]] with the names of contributors since the previous
+- Update [[https://github.com/lepton-eda/lepton-eda/blob/master/AUTHORS][AUTHORS]] with the names of contributors since the previous
   release.
 
 You can check the git history for commit authors as follows:
@@ -57,7 +57,7 @@ You can check the git history for commit authors as follows:
 #+END_SRC
 where =previous-release-name= here is something like =1.9.8-20190928=.
 
-Check which names have not yet been added to [[../AUTHORS][AUTHORS]], and add
+Check which names have not yet been added to [[https://github.com/lepton-eda/lepton-eda/blob/master/AUTHORS][AUTHORS]], and add
 them.  If some people sent their contributions in other formats
 (say, as =diff=), and they went to the repository, please add
 their names as well.  That list of contributors will help you to
@@ -151,13 +151,13 @@ NEWS](https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md).
 
 ** Prepare the NEWS
 *** Update NEWS in time
-The best way to collect NEWS would be just adding them to [[../NEWS.md][the NEWS]]
+The best way to collect NEWS would be just adding them to the [[https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md][NEWS]]
 in every PR the Lepton developers do.
 
 Unfortunately, it's not always so easy.
 
 *** Add missing NEWS
-If some PRs have no related changes in [[../NEWS.md][the NEWS]], the release
+If some PRs have no related changes in the [[https://github.com/lepton-eda/lepton-eda/blob/master/NEWS.md][NEWS]], the release
 engineer has to add them for every PR accepted.
 
 * Announce the new release
