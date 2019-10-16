@@ -288,6 +288,9 @@ To set that value to, say, an empty string for current directory, type:
   * default value: `""`
   * Size the output for a particular paper size.
     The default value depends on the current locale.
+    Described in the PWG 5101.1 standard (Printer Working
+    Group ["Media Standardized Names"](http://www.pwg.org/standards.html#s5101)).
+    Examples: `iso_a4`, `iso_a5`, `na_letter`.
 
 `[*.dialog-geometry.*]` groups:
 
@@ -426,6 +429,9 @@ when it's invoked with `export` command.
   * default value: `""`
   * Size the output for a particular paper size.
     The default value depends on the current locale.
+    Described in the PWG 5101.1 standard (Printer Working
+    Group ["Media Standardized Names"](http://www.pwg.org/standards.html#s5101)).
+    Examples: `iso_a4`, `iso_a5`, `na_letter`.
 
 * `size`
   * type: list of two doubles in the form `WIDTH;HEIGHT` or string `"auto"`
