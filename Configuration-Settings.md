@@ -285,7 +285,7 @@ To set that value to, say, an empty string for current directory, type:
 
 * <a id="paper"></a>`paper`
   * type: string
-  * default value: `""`
+  * default value: `"iso_a4"`
   * Size the output for a particular paper size.
     The default value depends on the current locale.
     Described in the PWG 5101.1 standard (Printer Working
@@ -426,7 +426,7 @@ when it's invoked with `export` command.
 
 * `paper`
   * type: string
-  * default value: `""`
+  * default value: `"iso_a4"`
   * Size the output for a particular paper size.
     The default value depends on the current locale.
     Described in the PWG 5101.1 standard (Printer Working
