@@ -1,0 +1,1 @@
+![Screenshot by dmn](screenshots/lepton_cygwin_sep2019.png)
