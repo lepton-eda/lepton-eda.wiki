@@ -14,18 +14,18 @@ Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
 
 
 ## Table of contents
-* [Resources](#s1)
-* [Overview](#s2)
-* [Configuration settings for tools in the Lepton EDA suite](#s3)
-  * [lepton-schematic](#s4) (former `gschem`)
-  * [lepton-netlist](#s5) (former `gnetlist`)
-  * [lepton-cli](#s6) (former `gaf`)
-* [Deprecated settings](#s7)
-* [Obsolete settings](#s8)
+* [Resources](#user-content-resources)
+* [Overview](#user-content-overview)
+* [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
+  * [lepton-schematic](#user-content-1-lepton-schematic-former-gschem) (former `gschem`)
+  * [lepton-netlist](#user-content-2-lepton-netlist-former-gnetlist) (former `gnetlist`)
+  * [lepton-cli](#user-content-3-lepton-cli-former-gaf) (former `gaf`)
+* [Deprecated settings](#user-content-deprecated-settings)
+* [Obsolete settings](#user-content-obsolete-settings)
 
 
 
-## <a id="s1"></a>Resources
+## Resources
 
 * Lepton EDA [home page](https://github.com/lepton-eda/lepton-eda)
 * [Gitter](https://gitter.im/Lepton-EDA/Lobby): get in touch with Lepton EDA developers
@@ -41,7 +41,7 @@ Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
 
 
 
-## <a id="s2"></a>Overview
+## Overview
 
 Below is a simplified description of how to work with new configuration system.
 
@@ -124,9 +124,9 @@ To set that value to, say, an empty string for current directory, type:
 
 
 
-## <a id="s3"></a>Configuration settings for tools in the Lepton EDA suite
+## Configuration settings for tools in the Lepton EDA suite
 
-### 1. <a id="s4"></a>lepton-schematic (former *gschem*)
+### 1. lepton-schematic (former *gschem*)
 
 `[schematic.gui]` group:
 
@@ -302,7 +302,7 @@ As of [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418
 within new `CACHE` configuration context and do not clutter the user configuration file.
 
 
-### 2. <a id="s5"></a>lepton-netlist (former *gnetlist*)
+### 2. lepton-netlist (former *gnetlist*)
 
 `[gnetlist]` group:
 
@@ -383,7 +383,7 @@ within new `CACHE` configuration context and do not clutter the user configurati
 
 
 
-### 3. <a id="s6"></a>lepton-cli (former *gaf*)
+### 3. lepton-cli (former *gaf*)
 
 The following settings controls the behaviour of `lepton-cli` utility
 when it's invoked with `export` command.
@@ -442,7 +442,7 @@ when it's invoked with `export` command.
 
 
 
-## <a id="s7"></a>Deprecated settings
+## Deprecated settings
 
 When running tools from Lepton EDA (or geda-gaf) you sometimes see a warnings
 like this:
@@ -504,7 +504,7 @@ print-paper                    | [gschem.printing]::[paper](#paper)
 
 
 
-## <a id="s8"></a>Obsolete settings
+## Obsolete settings
 
 The following *old-style* configuration settings are no longer used.
 An attempt to use them will produce a warning like this:
