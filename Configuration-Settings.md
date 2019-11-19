@@ -75,7 +75,8 @@ There are five configuration contexts:
 * `USER`
   * contains per-user settings
   * configuration file: `geda-user.conf`
-  * configuration file location: `$HOME/.config/lepton-eda/`
+  * configuration file location: `$XDG_CONFIG_HOME/lepton-eda/`
+    (`$XDG_CONFIG_HOME` usually expands to `$HOME/.config`)
   * parent context: `SYSTEM`
   * `lepton-cli config` option to access this context: `--user`
 
