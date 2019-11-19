@@ -1,15 +1,16 @@
 ## Introduction
 
-This document describes the *new-style* configuration system for `Lepton EDA`/`gEDA`.
+This document describes the `Lepton EDA` suite configuration system.
 <br />
-Settings are stored in `geda.conf` ini-like files and can be accessed using
-`lepton-cli` utility invoked with `config` command. Previously `lepton-cli`
-utility was named `gaf` and its description can be found on `geda-gaf` wiki.
-
-**Note for geda-gaf users:** Most of the information presented here is perfectly
-applicable for the `geda-gaf` suite (except new configuration keys in `[schematic.XXX]` groups,
-new `CACHE` configuration context).
-Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
+The information on this page is relevant to the latest version released ([1.9.9](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.9-20191003)).
+<br />
+<br />
+Currently, there are two types of configuration files.
+  1. Traditionally, gEDA and Lepton EDA settings were stored as Scheme source code
+files, and some of them are still in use: `gafrc` and `gschemrc`.
+The work is underway to convert these to the new configuration system.
+  2. New settings are stored in `*.conf` ini-like text files and can be accessed
+using the `lepton-cli config` command.
 
 
 
@@ -17,9 +18,9 @@ Just use old names for the tools (e.g. `gaf` instead of `lepton-cli`).
 * [Resources](#user-content-resources)
 * [Overview](#user-content-overview)
 * [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
-  * [lepton-schematic](#user-content-1-lepton-schematic-former-gschem) (former `gschem`)
-  * [lepton-netlist](#user-content-2-lepton-netlist-former-gnetlist) (former `gnetlist`)
-  * [lepton-cli](#user-content-3-lepton-cli-former-gaf) (former `gaf`)
+  * [lepton-schematic](#user-content-1-lepton-schematic-former-gschem)
+  * [lepton-netlist](#user-content-2-lepton-netlist-former-gnetlist)
+  * [lepton-cli](#user-content-3-lepton-cli-former-gaf)
 * [Deprecated settings](#user-content-deprecated-settings)
 * [Obsolete settings](#user-content-obsolete-settings)
 
@@ -126,7 +127,7 @@ To set that value to, say, an empty string for current directory, type:
 
 ## Configuration settings for tools in the Lepton EDA suite
 
-### 1. lepton-schematic (former *gschem*)
+### 1. lepton-schematic
 
 `[schematic.gui]` group:
 
@@ -302,7 +303,7 @@ As of [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418
 within new `CACHE` configuration context and do not clutter the user configuration file.
 
 
-### 2. lepton-netlist (former *gnetlist*)
+### 2. lepton-netlist
 
 `[gnetlist]` group:
 
@@ -383,7 +384,7 @@ within new `CACHE` configuration context and do not clutter the user configurati
 
 
 
-### 3. lepton-cli (former *gaf*)
+### 3. lepton-cli
 
 The following settings controls the behaviour of `lepton-cli` utility
 when it's invoked with `export` command.
