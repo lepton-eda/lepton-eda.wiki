@@ -1,12 +1,12 @@
 ## Introduction
 
-This document describes the `Lepton EDA` suite configuration system.
+This document describes the [Lepton EDA](https://github.com/lepton-eda/lepton-eda) suite configuration system.
 <br />
 The information on this page is relevant to the latest version released ([1.9.9](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.9-20191003)).
 <br />
 <br />
-Currently, there are two types of configuration files.
-  1. Traditionally, gEDA and Lepton EDA settings were stored as Scheme source code
+Currently, there are two types of configuration files:
+  1. Traditionally, Lepton EDA and gEDA settings were stored as Scheme source code
 files, and some of them are still in use: `gafrc` and `gschemrc`.
 The work is underway to convert these to the new configuration system.
   2. New settings are stored in `*.conf` ini-like text files and can be accessed
