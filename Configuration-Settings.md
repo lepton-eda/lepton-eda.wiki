@@ -66,7 +66,7 @@ There are five configuration contexts:
 
 * `SYSTEM`
   * contains system-wide settings
-  * configuration file: `geda-system.conf`
+  * configuration file: [`geda-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/1.9.9-20191003/liblepton/lib/geda-system.conf)
   * configuration file location: `$PREFIX/share/lepton-eda/`
     (`$PREFIX` is the installation prefix, e.g. `/usr` or `/usr/local`)
   * parent context: `DEFAULT`
