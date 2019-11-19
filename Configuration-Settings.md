@@ -120,21 +120,27 @@ read and write configuration settings:
 lepton-cli config [OPTION] [GROUP KEY [VALUE]]
 ```
 
-`OPTION` can be `--system`, `--user`, `--project[=PATH]` or `--cache` to
-access the `SYSTEM`, `USER`, `PATH` or `CACHE` context, respectively.
+`OPTION` can be either `--system`, `--user`, `--project[=PATH]`, or `--cache`
+to access the `SYSTEM`, `USER`, `PATH` or `CACHE` context, respectively.
 
-For example, to get value of the `use-docks` key from the `schematic.gui`
+For example, to get value of the `font` key from the `schematic.gui`
 group in the `USER` configuration context, issue the following command:
 
 ```sh
-$ lepton-cli config --user "schematic.gui" "use-docks"
-false
+$ lepton-cli config --user "schematic.gui" "font"
 ```
 
-To set that value to `true` for configuration in the current directory, type:
+It will print the result to standard output:
+
+```
+OpenGost Type B TT Regular
+```
+
+To set that value to `Monospace Regular` for configuration in the current
+directory, type:
 
 ```sh
-$ lepton-cli config --project "schematic.gui" "use-docks" "true"
+$ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 ```
 
 
