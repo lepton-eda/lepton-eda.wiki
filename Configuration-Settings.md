@@ -53,45 +53,50 @@ using the `lepton-cli config` command.
 
 Below is a simplified description of how to work with new configuration system.
 
-Configuration parameters are always evaluated within a `configuration
-context`.  Each context is associated with a configuration file
+Configuration parameters are always evaluated within a *configuration
+context*.  Each context is associated with a configuration file
 (although the file does not necessarily need to exist).
 
-Usually you deal with four contexts:
+There are five configuration contexts:
 
 * `DEFAULT`
-  * config file: none
-  * parent context: none
   * contains default values for configuration settings (read-only)
+  * configuration file: none
+  * parent context: none
 
 * `SYSTEM`
-  * config file: `geda-system.conf`: typically in `$PREFIX/share/lepton-eda/`
-    (previously `$PREFIX/share/gEDA/`). `$PREFIX` is the installation prefix,
-    e.g. `/usr` or `/usr/local`
-  * parent context: `DEFAULT`
   * contains system-wide settings
+  * configuration file: `geda-system.conf`
+  * configuration file location: `$PREFIX/share/lepton-eda/`
+    (`$PREFIX` is the installation prefix, e.g. `/usr` or `/usr/local`)
+  * parent context: `DEFAULT`
   * `lepton-cli config` option to access this context: `--system`
 
 * `USER`
-  * config file: `geda-user.conf`: typically in `$HOME/.config/lepton-eda/`
-    (previously `$HOME/.gEDA/`)
-  * parent context: `SYSTEM`
   * contains per-user settings
+  * configuration file: `geda-user.conf`
+  * configuration file location: `$HOME/.config/lepton-eda/`
+  * parent context: `SYSTEM`
   * `lepton-cli config` option to access this context: `--user`
 
 * `PATH`
-  * config file: `geda.conf`
+  * contains settings for a directory
+  * configuration file: `geda.conf`
+  * configuration file location: current directory (or directory specified by `PATH`)
   * parent context: `USER`
-  * contains settings for current directory (or for `PATH`, see the item below)
   * `lepton-cli config` option to access this context: `--project[=PATH]`
 
-In addition, there is new `CACHE` configuration context, introduced in commit [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418f50ed594c5bc5c74cf342d62).
-It is used to store program-specific settings (e.g. dialog geometry) and
-you normally do not have to use it directly. It has no parent context and is
-associated with `$XDG_CACHE_HOME/lepton-eda/gui.conf` configuration file.
+* `CACHE`
+  * contains program-specific settings (dialog geometry, command history, etc.;
+    normally, you do not use it directly)
+  * configuration file: `gui.conf`
+  * configuration file location: `$XDG_CACHE_HOME/lepton-eda/`
+    (`$XDG_CACHE_HOME` usually expands to `$HOME/.cache`)
+  * parent context: none
+  * `lepton-cli config` option to access this context: `--cache`
 
 
-Context inheritance means that if particular configuration parameter
+*Context inheritance* means that if particular configuration parameter
 is not found in current context, the value from the parent context will be used.
 And if parameter is set in the child context it will override one set in
 the parent context(s).
@@ -102,12 +107,13 @@ Configuration file contains `groups` and `key=value` pairs, for example:
 key=value
 ```
 
-Lines beginning with a '#' and blank lines are considered comments:
+Lines beginning with a `#` and blank lines are considered comments:
 ```ini
 # This is a comment
 ```
 
-To read and write config files `lepton-cli` (former `gaf`) utility is used:
+`lepton-cli` utility with the `config` command is used to
+read and write configuration settings:
 
 ```
 lepton-cli config [OPTION] [GROUP KEY [VALUE]]
