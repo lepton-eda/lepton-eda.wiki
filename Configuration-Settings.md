@@ -18,9 +18,9 @@ using the `lepton-cli config` command.
 * [Resources](#user-content-resources)
 * [Overview](#user-content-overview)
 * [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
-  * [lepton-schematic](#user-content-1-lepton-schematic-former-gschem)
-  * [lepton-netlist](#user-content-2-lepton-netlist-former-gnetlist)
-  * [lepton-cli](#user-content-3-lepton-cli-former-gaf)
+  * [lepton-schematic](#user-content-1-lepton-schematic)
+  * [lepton-netlist](#user-content-2-lepton-netlist)
+  * [lepton-cli](#user-content-3-lepton-cli)
 * [Deprecated settings](#user-content-deprecated-settings)
 * [Obsolete settings](#user-content-obsolete-settings)
 
@@ -485,28 +485,28 @@ column are shown in the form `[group_name]::key_name`):
 
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
-1  | unnamed-netname               | [gnetlist]::[default-net-name](#default-net-name)
-2  | unnamed-busname               | [gnetlist]::[default-bus-name](#default-bus-name)
-3  | net-naming-priority           | [gnetlist]::[net-naming-priority](#net-naming-priority)
-4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](#traverse-hierarchy)
-5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](#mangle-refdes-attribute)
-6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](#refdes-attribute-order)
-7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](#refdes-attribute-separator)
-8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](#mangle-netname-attribute)
-9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](#netname-attribute-order)
-10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](#netname-attribute-separator)
-11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#mangle-net-attribute)
-12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#net-attribute-order)
-13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#net-attribute-separator)
+1  | unnamed-netname               | [gnetlist]::[default-net-name](#user-content-default-net-name)
+2  | unnamed-busname               | [gnetlist]::[default-bus-name](#user-content-default-bus-name)
+3  | net-naming-priority           | [gnetlist]::[net-naming-priority](#user-content-net-naming-priority)
+4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](#user-content-traverse-hierarchy)
+5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](#user-content-mangle-refdes-attribute)
+6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](#user-content-refdes-attribute-order)
+7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](#user-content-refdes-attribute-separator)
+8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](#user-content-mangle-netname-attribute)
+9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](#user-content-netname-attribute-order)
+10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](#user-content-netname-attribute-separator)
+11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#user-content-mangle-net-attribute)
+12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#user-content-net-attribute-order)
+13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#user-content-net-attribute-separator)
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
-14 | untitled-name                | [gschem]::[default-filename](#default-filename)
-15 | sort-component-library       | [gschem.library]::[sort](#sort)
-16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#component-attributes)
-17 | print-orientation            | [gschem.printing]::[layout](#layout)
-18 | print-color                  | [gschem.printing]::[monochrome](#monochrome)
-19 | print-paper                  | [gschem.printing]::[paper](#paper)
+14 | untitled-name                | [gschem]::[default-filename](#user-content-default-filename)
+15 | sort-component-library       | [gschem.library]::[sort](#user-content-sort)
+16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#user-content-component-attributes)
+17 | print-orientation            | [gschem.printing]::[layout](#user-content-layout)
+18 | print-color                  | [gschem.printing]::[monochrome](#user-content-monochrome)
+19 | print-paper                  | [gschem.printing]::[paper](#user-content-paper)
 
 
 
