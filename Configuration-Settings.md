@@ -515,42 +515,46 @@ column are shown in the form `[group_name]::key_name`):
 The following *old-style* configuration settings are no longer used.
 An attempt to use them will produce a warning like this:
 ```
-WARNING: The RC file function 'postscript-prolog' is deprecated and does nothing.
+WARNING: The RC file function 'window-size' is deprecated
+and does nothing.
+RC configuration functions will be removed in an upcoming Lepton EDA
+release. Please use .conf configuration files instead:
+https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
 ```
 
-* `libgeda` (`liblepton`):
-  * postscript-prolog
-  * world-size
+#### Obsolete *gafrc* file options:
+  1. postscript-prolog
+  2. world-size
 
-* `gnetlist` (`lepton-netlist`):
-  * gnetlist-version
+#### Obsolete *gnetlistrc* file options:
+  1. gnetlist-version
 
-* `gschem` (`lepton-schematic`):
-  * output-capstyle
-  * output-color
-  * output-orientation
-  * output-type
-  * paper-size
-  * paper-sizes
-  * print-command
-  * setpagedevice-orientation
-  * setpagedevice-pagesize
-  * net-style
-  * bus-style
-  * pin-style
-  * line-style
-  * net-endpoint-mode
-  * net-midpoint-mode
-  * object-clipping
-  * text-origin-marker
-  * text-display-zoomfactor
-  * text-feedback
-  * scrollbar-update
-  * add-attribute-offset
-  * logging-destination
-  * log-window-type
-  * raise-dialog-boxes-on-expose
-  * image-size
-  * image-color
-  * window-size
+#### Obsolete *gschemrc* file options:
+  1.  output-capstyle
+  2.  output-color
+  3.  output-orientation
+  4.  output-type
+  5.  paper-size
+  6.  paper-sizes
+  7.  print-command
+  8.  setpagedevice-orientation
+  9.  setpagedevice-pagesize
+  10. net-style
+  11. bus-style
+  12. pin-style
+  13. line-style
+  14. net-endpoint-mode
+  15. net-midpoint-mode
+  16. object-clipping
+  17. text-origin-marker
+  18. text-display-zoomfactor
+  19. text-feedback
+  20. scrollbar-update
+  21. add-attribute-offset
+  22. logging-destination
+  23. log-window-type
+  24. raise-dialog-boxes-on-expose
+  25. image-size
+  26. image-color
+  27. window-size
 
