@@ -28,17 +28,24 @@ using the `lepton-cli config` command.
 
 ## Resources
 
-* Lepton EDA [home page](https://github.com/lepton-eda/lepton-eda)
-* [Gitter](https://gitter.im/Lepton-EDA/Lobby): get in touch with Lepton EDA developers
-* gEDA [mailing lists](http://wiki.geda-project.org/geda:mailinglists)
-* gEDA [home page](http://geda-project.org)
-* `gaf` utility [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
-* gEDA [gschem User Guide](http://wiki.geda-project.org/geda:gschem_ug) - [Configuring gschem](http://wiki.geda-project.org/geda:gschem_ug:config)
-* [`man lepton-cli`](https://graahnul-grom.github.io/man/lepton-cli.html)
-* Old-style [settings](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for `lepton-schematic` (in [conf/schematic/options.scm](https://github.com/lepton-eda/lepton-eda/blob/master/schematic/scheme/conf/schematic/options.scm) file)
+#### Documentation
+* lepton-cli [man page](https://graahnul-grom.github.io/ref-man/lepton-cli.html)
+* gschemrc [options](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for lepton-schematic (defined in the [conf/schematic/options.scm](https://github.com/lepton-eda/lepton-eda/blob/master/schematic/scheme/conf/schematic/options.scm) file)
 * Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
-* Lepton EDA/gEDA Scheme [reference manual](https://graahnul-grom.github.io/lepton-scheme.html/) - chapter 2.5: [Configuration functions](https://graahnul-grom.github.io/lepton-scheme.html/Configuration-functions.html)
-* GUI configuration utility for Lepton EDA: [`lepton-conf`](https://github.com/graahnul-grom/lepton-conf) ([screenshots](https://graahnul-grom.github.io/lepton-conf))
+* Lepton EDA Scheme [reference manual](https://graahnul-grom.github.io/ref-scheme-api/index.html) - chapter 2.5: [configuration functions](https://graahnul-grom.github.io/ref-scheme-api/Configuration-functions.html)
+
+#### Web pages
+* Lepton EDA [home page](https://github.com/lepton-eda/lepton-eda)
+* gitter.im [chat room](https://gitter.im/Lepton-EDA/Lobby): get in touch with Lepton EDA users and developers
+* gEDA [mailing lists](http://wiki.geda-project.org/geda:mailinglists)
+* [dmn](https://github.com/graahnul-grom)'s lepton [page](https://graahnul-grom.github.io/)
+
+#### Utilities
+* GUI configuration utility: [lepton-conf](https://github.com/graahnul-grom/lepton-conf) ([screenshots](https://graahnul-grom.github.io/lepton-conf))
+
+#### Other resources (outdated, by may be useful)
+* gaf (lepton-cli's old name) [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
+* gschem [user guide](http://wiki.geda-project.org/geda:gschem_ug) - [configuring gschem](http://wiki.geda-project.org/geda:gschem_ug:config)
 
 
 
@@ -46,7 +53,7 @@ using the `lepton-cli config` command.
 
 Below is a simplified description of how to work with new configuration system.
 
-A configuration parameters are always evaluated within a `configuration
+Configuration parameters are always evaluated within a `configuration
 context`.  Each context is associated with a configuration file
 (although the file does not necessarily need to exist).
 
