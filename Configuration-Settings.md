@@ -451,63 +451,62 @@ when it's invoked with the `export` command.
 
 ## Deprecated settings
 
-When running tools from Lepton EDA (or geda-gaf) you sometimes see a warnings
-like this:
+When running tools from the Lepton EDA suite, you sometimes may see
+a warning like this:
+
 ```
 WARNING: The RC file function 'hierarchy-uref-separator' is deprecated.
-RC configuration functions will be removed in an upcoming gEDA
-release.  Please use configuration files instead.
+RC configuration functions will be removed in an upcoming Lepton EDA
+release. Please use .conf configuration files instead:
+https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
+
+Put the following lines into the geda.conf file (in current directory)
+or geda-user.conf (in user's configuration directory, typically
+$HOME/.config/lepton-eda/), replacing MYVALUE with the desired
+option's value:
+
+[gnetlist.hierarchy]
+refdes-attribute-separator=MYVALUE
 ```
 
-It means that you are trying to use *old-style* configuration settings
-(set via `guile` source code files, e.g. `gnetlistrc`)
-for which *new-style* counterpart (stored in `geda.conf` file, set by `lepton-cli config`)
-is implemented. Old settings are still valid, but they will be
-removed in future releases, hence the warning.
+It means that the option you are trying to set in the *old-style*
+configuration file (e.g. in `gnetlistrc`, `gschemrc`) has been replaced
+by the new one, and it should be defined in one of the `*.conf`
+configuration files, as described [above](#user-content-overview).
+Old settings are still valid, but they will be removed in future
+releases, hence the warning.
 
-Deprecated settings (for which warnings are generated) can be found in
-[geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/scheme/geda-deprecated-config.scm)
-file. Now (14 April 2018) this file has the same contents for both Lepton EDA and geda-gaf,
-so this documentation section is relevant to both distributions.
+**Note:** if some option is present in both (new and old) configuration files,
+then the value from the old configuration file will take precedence.
 
-As can be seen on *geda-user* mailing list, the most confusing stuff is configuration
-for `gnetlist` (`lepton-netlist`). So here we list old and new netlister settings
-side-by-side to assist users with migration.
-*Old-style* settings are read from `gnetlistrc` file, *new-style* - from `geda.conf` file.
+Deprecated settings can be found in the [geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/1.9.9-20191003/liblepton/scheme/geda-deprecated-config.scm) file (look for `define-rc-deprecated-config` entries there).
+Also, they are listed in the following tables (the new settings in the right
+column are shown in the form `[group_name]::key_name`):
 
-**Note:** if some keys are present in both config files, those from `gnetlistrc` will be used.
+\# | Old *gnetlistrc* file options | New options
+---|-------------------------------|----------------------------------------------------------------------------------
+1  | unnamed-netname               | [gnetlist]::[default-net-name](#default-net-name)
+2  | unnamed-busname               | [gnetlist]::[default-bus-name](#default-bus-name)
+3  | net-naming-priority           | [gnetlist]::[net-naming-priority](#net-naming-priority)
+4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](#traverse-hierarchy)
+5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](#mangle-refdes-attribute)
+6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](#refdes-attribute-order)
+7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](#refdes-attribute-separator)
+8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](#mangle-netname-attribute)
+9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](#netname-attribute-order)
+10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](#netname-attribute-separator)
+11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#mangle-net-attribute)
+12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#net-attribute-order)
+13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#net-attribute-separator)
 
-In the table below new settings are listed in the form `[group]::key`.
-All settings are described above ([Configuration settings for tools in the Lepton EDA suite](#s3) section).
-Information on how to read and write them can be found in [Overview](#s2).
-
-`gnetlistrc`                   | `geda.conf`
--------------------------------|---------------------------------------------------
-unnamed-netname                | [gnetlist]::[default-net-name](#default-net-name)
-unnamed-busname                | [gnetlist]::[default-bus-name](#default-bus-name)
-net-naming-priority            | [gnetlist]::[net-naming-priority](#net-naming-priority)
-hierarchy-traversal            | [gnetlist.hierarchy]::[traverse-hierarchy](#traverse-hierarchy)
-hierarchy-uref-mangle          | [gnetlist.hierarchy]::[mangle-refdes-attribute](#mangle-refdes-attribute)
-hierarchy-uref-order           | [gnetlist.hierarchy]::[refdes-attribute-order](#refdes-attribute-order)
-hierarchy-uref-separator       | [gnetlist.hierarchy]::[refdes-attribute-separator](#refdes-attribute-separator)
-hierarchy-netname-mangle       | [gnetlist.hierarchy]::[mangle-netname-attribute](#mangle-netname-attribute)
-hierarchy-netname-order        | [gnetlist.hierarchy]::[netname-attribute-order](#netname-attribute-order)
-hierarchy-netname-separator    | [gnetlist.hierarchy]::[netname-attribute-separator](#netname-attribute-separator)
-hierarchy-netattrib-mangle     | [gnetlist.hierarchy]::[mangle-net-attribute](#mangle-net-attribute)
-hierarchy-netattrib-order      | [gnetlist.hierarchy]::[net-attribute-order](#net-attribute-order)
-hierarchy-netattrib-separator  | [gnetlist.hierarchy]::[net-attribute-separator](#net-attribute-separator)
-
-
-Other deprecated configuration settings:
-
-`gschemrc`                     | `geda.conf`
--------------------------------|---------------------------------------------------
-untitled-name                  | [gschem]::[default-filename](#default-filename)
-sort-component-library         | [gschem.library]::[sort](#sort)
-component-dialog-attributes    | [gschem.library]::[component-attributes](#component-attributes)
-print-orientation              | [gschem.printing]::[layout](#layout)
-print-color                    | [gschem.printing]::[monochrome](#monochrome)
-print-paper                    | [gschem.printing]::[paper](#paper)
+\# |  Old *gschemrc* file options | New options
+---|------------------------------|----------------------------------------------------------------
+14 | untitled-name                | [gschem]::[default-filename](#default-filename)
+15 | sort-component-library       | [gschem.library]::[sort](#sort)
+16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#component-attributes)
+17 | print-orientation            | [gschem.printing]::[layout](#layout)
+18 | print-color                  | [gschem.printing]::[monochrome](#monochrome)
+19 | print-paper                  | [gschem.printing]::[paper](#paper)
 
 
 
