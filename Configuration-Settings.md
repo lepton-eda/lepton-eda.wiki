@@ -43,7 +43,7 @@ using the `lepton-cli config` command.
 #### Utilities
 * GUI configuration utility: [lepton-conf](https://github.com/graahnul-grom/lepton-conf) ([screenshots](https://graahnul-grom.github.io/lepton-conf))
 
-#### Other resources (outdated, by may be useful)
+#### Other resources (outdated, but may be useful)
 * gaf (lepton-cli's old name) [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
 * gschem [user guide](http://wiki.geda-project.org/geda:gschem_ug) - [configuring gschem](http://wiki.geda-project.org/geda:gschem_ug:config)
 
@@ -120,21 +120,21 @@ read and write configuration settings:
 lepton-cli config [OPTION] [GROUP KEY [VALUE]]
 ```
 
-`OPTION` can be `--system`, `--user` or `--project[=PATH]` to access
-`SYSTEM`, `USER` or `PATH` context, respectively (see above).
+`OPTION` can be `--system`, `--user`, `--project[=PATH]` or `--cache` to
+access the `SYSTEM`, `USER`, `PATH` or `CACHE` context, respectively.
 
-For example, to get value of `refdes-attribute-separator` key from
-`[gnetlist.hierarchy]` group in `USER` context, type:
+For example, to get value of the `use-docks` key from the `schematic.gui`
+group in the `USER` configuration context, issue the following command:
 
+```sh
+$ lepton-cli config --user "schematic.gui" "use-docks"
+false
 ```
-> lepton-cli config --user "gnetlist.hierarchy" "refdes-attribute-separator"
-/
-```
 
-To set that value to, say, an empty string for current directory, type:
+To set that value to `true` for configuration in the current directory, type:
 
-```
-> lepton-cli config --project "gnetlist.hierarchy" "refdes-attribute-separator" ""
+```sh
+$ lepton-cli config --project "schematic.gui" "use-docks" "true"
 ```
 
 
