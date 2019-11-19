@@ -307,14 +307,6 @@ $ lepton-cli config --project "schematic.gui" "use-docks" "true"
     Group ["Media Standardized Names"](http://www.pwg.org/standards.html#s5101)).
     Examples: `iso_a4`, `iso_a5`, `na_letter`.
 
-`[*.dialog-geometry.*]` groups:
-
-These contains size/position information for various `lepton-schematic` dialogs and widgets.
-The settings are saved and restored automatically, so you
-do not need to work with them. `lepton-conf` utility, for example,
-does not display them at all.
-As of [566ad78](https://github.com/lepton-eda/lepton-eda/commit/566ad78c4585b418f50ed594c5bc5c74cf342d62) these settings are stored separately
-within new `CACHE` configuration context and do not clutter the user configuration file.
 
 
 ### 2. lepton-netlist
@@ -401,7 +393,7 @@ within new `CACHE` configuration context and do not clutter the user configurati
 ### 3. lepton-cli
 
 The following settings controls the behaviour of `lepton-cli` utility
-when it's invoked with `export` command.
+when it's invoked with the `export` command.
 
 `[export]` group:
 
@@ -453,7 +445,7 @@ when it's invoked with `export` command.
   * default value:
   * Size the output with specific dimensions. If the size is `"auto"`,
     select the size that best fits the drawing.
-    This overrides the `paper` key (see previous entry).
+    This overrides the `paper` key (see the previous entry).
 
 
 
