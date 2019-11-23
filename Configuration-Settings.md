@@ -227,7 +227,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Whether to display the status line with bolder font weight.
 
-* `status-active-color`
+* <a id="schematic.gui-status-active-color"></a>`status-active-color`
   * type: string
   * default value: `"green"`
   * Color to use for the status line text when some mode is activated.
