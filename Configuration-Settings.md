@@ -162,7 +162,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Whether to use tabbed GUI: display each schematic in its own tab
     within GtkNotebook widget.
 
-* `font`
+* <a id="schematic.gui-font"></a>`font`
   * type: string
   * default value: `""` (empty string)
   * The name of the font to be used to draw text in schematics.
@@ -304,7 +304,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Toggle monochrome (`true`) or color (`false`) output.
 
-* <a id="paper"></a>`paper`
+* <a id="gschem.printing-paper"></a>`paper`
   * type: string
   * default value: `"iso_a4"`
   * Size the output for a particular paper size.
@@ -415,7 +415,7 @@ when it's invoked with the `export` command.
   * default value: `96`
   * Set the number of pixels per inch used when generating `PNG` output.
 
-* `font`
+* <a id="export-font"></a>`font`
   * type: string
   * default value: `"Sans"`
   * Set the font to be used for drawing text.
@@ -437,7 +437,7 @@ when it's invoked with the `export` command.
   * default value: `false`
   * Toggle monochrome (`true`) or color (`false`) output.
 
-* `paper`
+* <a id="export-paper"></a>`paper`
   * type: string
   * default value: `"iso_a4"`
   * Size the output for a particular paper size.
@@ -512,7 +512,7 @@ column are shown in the form `[group_name]::key_name`):
 16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#user-content-component-attributes)
 17 | print-orientation            | [gschem.printing]::[layout](#user-content-layout)
 18 | print-color                  | [gschem.printing]::[monochrome](#user-content-monochrome)
-19 | print-paper                  | [gschem.printing]::[paper](#user-content-paper)
+19 | print-paper                  | [gschem.printing]::[paper](#user-content-gschem.printing-paper)
 
 
 
