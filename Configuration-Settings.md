@@ -333,8 +333,9 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 * <a id="net-naming-priority"></a>`net-naming-priority`
   * type: string
-  * default value: `"net-attribute"`
-  * Specify which attribute, `net` (`"net-attribute"`) or `netname` (`"netname-attribute"`),
+  * default value: `net-attribute`
+  * values: `net-attribute`, `netname-attribute`
+  * Specify which attribute, `net` or `netname`,
     has priority if a net is found with two names. Any netname
     conflict will be resolved using the chosen attribute.
 
