@@ -421,8 +421,9 @@ when it's invoked with the `export` command.
   * Set the font to be used for drawing text.
 
 * `layout`
-  * type: predefined string: `"portrait"`, `"landscape"`, or `"auto"`
-  * default value: `"auto"`
+  * type: string
+  * default value: `auto`
+  * values: `auto`, `portrait`, `landscape`
   * When using a paper size, set the orientation of the output. If `"auto"` layout is used,
     the orientation that best fits the drawing will be used.
 
