@@ -294,10 +294,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 * <a id="layout"></a>`layout`
   * type: string
-  * default value: `"auto"`
+  * default value: `auto`
+  * values: `auto`, `portrait`, `landscape`
   * When using a paper size, set the orientation of the output.
     If `"auto"` layout is used, the orientation that best fits the drawing will be used.
-    Possible values: `"portrait"`, `"landscape"`, or `"auto"`.
 
 * <a id="monochrome"></a>`monochrome`
   * type: boolean
