@@ -262,6 +262,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     which end of the pin is considered the active port.
     This option is for backward compatibility with old schematic file format.
 
+* `net-direction-mode`
+  * type: boolean
+  * default value: `true`
+  * Guess the best continuation direction of an L-shape net when adding a net.
+
 
 
 
