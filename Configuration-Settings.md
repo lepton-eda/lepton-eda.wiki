@@ -326,6 +326,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     are required to pan across the viewed area and giving finer
     control over positioning.
 
+* `dots-grid-dot-size`
+  * type: int
+  * default value: 1
+  * Controls the size of the grid dots (in pixels) in the dots grid display.
+
 
 
 
