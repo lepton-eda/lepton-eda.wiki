@@ -191,6 +191,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Whether to restore main window's size and position on startup.
 
+* `draw-grips`
+  * type: boolean
+  * default value: `true`
+  * Controls if the editing grips are drawn when selecting objects.
+
+
+
+
 
 `[schematic.tabs]` group:
 
