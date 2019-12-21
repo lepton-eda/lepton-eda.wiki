@@ -603,6 +603,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Determines if the logging mechanism is enabled.
 
+* `log-window`
+  * type: string
+  * default value: `later`
+  * values: `later`, `startup`
+  * Controls if the log window is shown when lepton-schematic is started up
+    (`startup`), or not (`later`).
+
 * `auto-save-interval`
   * type: int
   * default value: 120
@@ -610,13 +617,6 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     The backup copy is made when you make some change to the schematic,
     and there were more than "interval" seconds from the last autosave.
     Autosaving will not be allowed if setting it to zero.
-
-
-
-
-
-
-
 
 
 
