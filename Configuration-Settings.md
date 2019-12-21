@@ -390,6 +390,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `gtk`: vertical scroll,
      with `Shift` - horizontal scroll, with `Ctrl` - zoom in/out
 
+* `grid-mode`
+  * type: string
+  * default value: `mesh`
+  * values: `mesh`, `dots`, `none`
+  * Sets the type of the grid.
 
 
 
