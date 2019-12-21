@@ -396,6 +396,15 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * values: `mesh`, `dots`, `none`
   * Sets the type of the grid.
 
+* `dots-grid-mode`
+  * type: string
+  * default value: `variable`
+  * values: `variable`, `fixed`
+  * Controls the mode of the dotted grid.
+    In the `variable` mode, the grid spacing changes
+    depending on the zoom factor. In the `fixed` mode, the grid always
+    represents the same number of units as the snap-spacing. You can
+    control the density of the grid using the `dots-grid-fixed-threshold` option.
 
 
 
