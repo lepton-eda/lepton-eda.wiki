@@ -366,20 +366,29 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `mousepan`
   * values: `mousepan`, `popup`, `action`, `stroke`, `repeat`
   * Controls what the middle mouse button does:
-    * mousepan: mouse panning
-    * popup: display the popup menu
-    * action: perform an action on a single object
-    * stroke: draw strokes
-    * repeat: repeat the last command
+    * `mousepan`: mouse panning
+    * `popup`: display the popup menu
+    * `action`: perform an action on a single object
+    * `stroke`: draw strokes
+    * `repeat`: repeat the last command
 
 * `third-button`
   * type: string
   * default value: `popup`
   * values: `popup`, `mousepan`
   * Controls what the third mouse button does:
-    * popup: display the popup menu
-    * mousepan: mouse panning
+    * `popup`: display the popup menu
+    * `mousepan`: mouse panning
 
+* `scroll-wheel`
+  * type: string
+  * default value: `classic`
+  * values: `classic`, `gtk`
+  * Controls the binding of the mouse scroll wheel:
+    * `classic`: zoom in/out,
+     with `Ctrl` - horizontal scroll, with `Shift` - vertical scroll
+    * `gtk`: vertical scroll,
+     with `Shift` - horizontal scroll, with `Ctrl` - zoom in/out
 
 
 
