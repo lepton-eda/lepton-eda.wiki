@@ -295,6 +295,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Controls how much the display pans when using mouse. A larger value
     provides greater pan distance when moving the mouse.
 
+* `keyboardpan-gain`
+  * type: int
+  * default value: 20
+  * Controls how much the display pans when using the keyboard keys.
+    A larger value provides greater pan distance.
 
 
 
