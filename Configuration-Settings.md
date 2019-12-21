@@ -491,9 +491,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: 20
   * Determines the number of levels of undo.
 
-
-
-
+* `undo-panzoom`
+  * type: boolean
+  * default value: `false`
+  * Controls if pan or zoom commands are saved in the undo list.
+    If this is enabled, then a pan or zoom will be considered
+    a command and can be undone.
 
 
 `[schematic.log-window]` group:
