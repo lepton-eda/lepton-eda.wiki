@@ -318,6 +318,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: 10
   * Sets the default grid spacing.
 
+* `scrollpan-steps`
+  * type: int
+  * default value: 8
+  * Controls the number of scroll pan events required to traverse
+    the viewed schematic area. Larger numbers mean more scroll steps
+    are required to pan across the viewed area and giving finer
+    control over positioning.
 
 
 
