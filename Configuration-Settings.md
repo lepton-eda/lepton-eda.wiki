@@ -289,6 +289,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * The percentage size increase/decrease when zooming in/out with the
     mouse wheel. Negative values reverses the direction.
 
+* `mousepan-gain`
+  * type: int
+  * default value: 1
+  * Controls how much the display pans when using mouse. A larger value
+    provides greater pan distance when moving the mouse.
 
 
 
