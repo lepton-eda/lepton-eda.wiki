@@ -255,6 +255,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Controls if the cursor is warped (moved) when you zoom in and out.
 
+* `force-boundingbox`
+  * type: boolean
+  * default value: `false`
+  * Controls if the entire bounding box of a symbol is used when figuring out
+    which end of the pin is considered the active port.
+    This option is for backward compatibility with old schematic file format.
 
 
 
