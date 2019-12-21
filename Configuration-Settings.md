@@ -216,6 +216,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Sets the zoom functions to pan the display and then zoom.
 
+* `fast-mousepan`
+  * type: boolean
+  * default value: `false`
+  * Controls if text is drawn properly or if a simplified version (a line which
+    represents the text string) is drawn during mouse pan. Drawing a simple
+    line speeds up mousepan a lot for big schematics.
+
 
 
 
