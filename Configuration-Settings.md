@@ -346,6 +346,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Controls the maximum density of the displayed grid before the
     minor, then the major grid lines are switched off.
 
+* `action-feedback-mode`
+  * type: string
+  * default value: `outline`
+  * values: `outline`, `boundingbox`
+  * Sets the default action feedback mode for copy, move, and component place
+    operations.
+    When set to "boundingbox", just a box surrounding objects
+    is drawn, which is much faster. It may help with slow hardware.
 
 
 
