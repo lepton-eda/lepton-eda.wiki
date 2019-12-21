@@ -277,6 +277,17 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Maintain net connections when you move a connected component or net.
 
+* `magnetic-net-mode`
+  * type: boolean
+  * default value: `true`
+  * Whether to mark a possible connection that is close to the current
+    cursor position when drawing a net.
+
+
+
+
+
+
 
 
 `[schematic.tabs]` group:
