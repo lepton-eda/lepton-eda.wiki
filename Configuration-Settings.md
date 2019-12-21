@@ -583,6 +583,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * values: `component`, `net`
   * Sets the bus ripper type, either a symbol (`component`) or plain net.
 
+* `bus-ripper-rotation`
+  * type: string
+  * default value: `non-symmetric`
+  * values: `non-symmetric`, `symmetric`
+  * This deals with how the
+    bus ripper symbol is rotated when it is auto added to a schematic.
 
 
 
