@@ -196,6 +196,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Controls if the editing grips are drawn when selecting objects.
 
+* `toolbars`
+  * type: boolean
+  * default value: `true`
+  * Controls if the toolbars are visible or not.
+
 
 
 
