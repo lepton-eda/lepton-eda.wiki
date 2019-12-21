@@ -477,6 +477,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Controls if the undo is enabled or not.
 
+* `undo-type`
+  * type: string
+  * default value: `disk`
+  * values: `disk`, `memory`
+  * Controls what kind of medium is used for storing undo data.
+    The `disk` mechanism is nice because you get undo-level number of
+    backups of the schematic written to disk as backups so you
+    should never lose a schematic due to a crash.
 
 
 
