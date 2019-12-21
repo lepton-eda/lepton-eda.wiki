@@ -355,6 +355,15 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     When set to "boundingbox", just a box surrounding objects
     is drawn, which is much faster. It may help with slow hardware.
 
+* `text-caps-style`
+  * type: string
+  * default value: `both`
+  * values: `both`, `lower`, `upper`
+  * Sets the default caps style used for the input of text.
+
+
+
+
 
 
 
