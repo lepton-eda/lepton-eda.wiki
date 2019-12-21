@@ -331,6 +331,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: 1
   * Controls the size of the grid dots (in pixels) in the dots grid display.
 
+* `dots-grid-fixed-threshold`
+  * type: int
+  * default value: 10
+  * Specifies the minimum number of pixels for the grid to be displayed.
+    Controls the density of the displayed grid (smaller numbers will
+    cause the grid to be drawn denser). This option is only effective
+    when the dots-grid-mode is set to "fixed".
 
 
 
