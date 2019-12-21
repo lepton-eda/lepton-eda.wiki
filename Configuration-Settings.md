@@ -235,6 +235,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Controls if the preview area in the File Open/Save As dialog boxes is enabled.
 
+* `enforce-hierarchy`
+  * type: boolean
+  * default value: `true`
+  * Controls if the movement between hierarchy levels of the same
+    underlying schematics is allowed or not.
+    If this is enabled, then the user cannot (without using the page manager)
+    move between hierarchy levels.
+    Otherwise, the user sees all the hierarchy levels as being flat.
 
 
 
