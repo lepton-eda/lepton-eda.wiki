@@ -570,6 +570,17 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Examples: `iso_a4`, `iso_a5`, `na_letter`.
 
 
+`[schematic]` group:
+
+* `bus-ripper-size`
+  * type: int
+  * default value: 200
+  * Sets the size of the auto bus rippers.
+
+
+
+
+
 
 ### 2. lepton-netlist
 
