@@ -283,6 +283,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Whether to mark a possible connection that is close to the current
     cursor position when drawing a net.
 
+* `zoom-gain`
+  * type: int
+  * default value: 20
+  * The percentage size increase/decrease when zooming in/out with the
+    mouse wheel. Negative values reverses the direction.
 
 
 
