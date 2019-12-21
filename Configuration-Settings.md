@@ -577,6 +577,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: 200
   * Sets the size of the auto bus rippers.
 
+* `bus-ripper-type`
+  * type: string
+  * default value: `component`
+  * values: `component`, `net`
+  * Sets the bus ripper type, either a symbol (`component`) or plain net.
 
 
 
