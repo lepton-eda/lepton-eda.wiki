@@ -372,6 +372,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * stroke: draw strokes
     * repeat: repeat the last command
 
+* `third-button`
+  * type: string
+  * default value: `popup`
+  * values: `popup`, `mousepan`
+  * Controls what the third mouse button does:
+    * popup: display the popup menu
+    * mousepan: mouse panning
 
 
 
