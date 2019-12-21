@@ -211,6 +211,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Controls if the handleboxes for the menu and toolbars are visible or not.
 
+* `zoom-with-pan`
+  * type: boolean
+  * default value: `true`
+  * Sets the zoom functions to pan the display and then zoom.
+
 
 
 
