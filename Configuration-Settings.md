@@ -598,6 +598,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     when things are being copied or moved yet). Net consolidation is the
     connection of nets which can be combined into one.
 
+* `logging`
+  * type: boolean
+  * default value: `true`
+  * Determines if the logging mechanism is enabled.
 
 
 
