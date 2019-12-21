@@ -472,6 +472,17 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Allow undo/redo operations to change pan and zoom.
 
+* `undo-control`
+  * type: boolean
+  * default value: `true`
+  * Controls if the undo is enabled or not.
+
+
+
+
+
+
+
 
 `[schematic.log-window]` group:
 
