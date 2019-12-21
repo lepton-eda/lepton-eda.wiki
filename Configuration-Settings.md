@@ -308,6 +308,15 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     as part of that object. A larger value gives greater ease in
     selecting small, or narrow objects.
 
+* `text-size`
+  * type: int
+  * default value: 10
+  * Sets the default text size.
+
+
+
+
+
 
 
 
