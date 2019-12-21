@@ -244,6 +244,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     move between hierarchy levels.
     Otherwise, the user sees all the hierarchy levels as being flat.
 
+* `third-button-cancel`
+  * type: boolean
+  * default value: `true`
+  * Controls if the third mouse button cancels draw actions
+    such as placing of a component or drawing of a primitive.
 
 
 
