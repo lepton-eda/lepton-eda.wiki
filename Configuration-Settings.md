@@ -301,6 +301,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Controls how much the display pans when using the keyboard keys.
     A larger value provides greater pan distance.
 
+* `select-slack-pixels`
+  * type: int
+  * default value: 10
+  * Controls how many pixels around an object can still be clicked
+    as part of that object. A larger value gives greater ease in
+    selecting small, or narrow objects.
 
 
 
