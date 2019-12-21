@@ -339,6 +339,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     cause the grid to be drawn denser). This option is only effective
     when the dots-grid-mode is set to "fixed".
 
+* `mesh-grid-display-threshold`
+  * type: int
+  * default value: 3
+  * Specifies the minimum line pitch for the grid to be displayed.
+    Controls the maximum density of the displayed grid before the
+    minor, then the major grid lines are switched off.
 
 
 
