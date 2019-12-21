@@ -361,6 +361,16 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * values: `both`, `lower`, `upper`
   * Sets the default caps style used for the input of text.
 
+* `middle-button`
+  * type: string
+  * default value: `mousepan`
+  * values: `mousepan`, `popup`, `action`, `stroke`, `repeat`
+  * Controls what the middle mouse button does:
+    * mousepan: mouse panning
+    * popup: display the popup menu
+    * action: perform an action on a single object
+    * stroke: draw strokes
+    * repeat: repeat the last command
 
 
 
