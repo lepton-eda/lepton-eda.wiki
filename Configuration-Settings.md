@@ -206,6 +206,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Controls if the scrollbars are visible or not.
 
+* `handleboxes`
+  * type: boolean
+  * default value: `true`
+  * Controls if the handleboxes for the menu and toolbars are visible or not.
 
 
 
