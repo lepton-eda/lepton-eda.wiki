@@ -223,6 +223,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     represents the text string) is drawn during mouse pan. Drawing a simple
     line speeds up mousepan a lot for big schematics.
 
+* `continue-component-place`
+  * type: boolean
+  * default value: `true`
+  * Controls the behavior of the "Select Component..." dialog.
+    Allows to place multiple instances of a component
+    without having to press the "Apply" button each time.
 
 
 
