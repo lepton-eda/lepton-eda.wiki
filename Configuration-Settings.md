@@ -267,6 +267,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Guess the best continuation direction of an L-shape net when adding a net.
 
+* `embed-components`
+  * type: boolean
+  * default value: `false`
+  * Determines if the newly placed components are embedded in the schematic.
 
 
 
