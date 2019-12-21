@@ -272,6 +272,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Determines if the newly placed components are embedded in the schematic.
 
+* `netconn-rubberband`
+  * type: boolean
+  * default value: `true`
+  * Maintain net connections when you move a connected component or net.
 
 
 
