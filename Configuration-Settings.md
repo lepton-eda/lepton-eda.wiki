@@ -313,6 +313,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: 10
   * Sets the default text size.
 
+* `snap-size`
+  * type: int
+  * default value: 10
+  * Sets the default grid spacing.
+
+
 
 
 
