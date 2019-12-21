@@ -250,6 +250,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Controls if the third mouse button cancels draw actions
     such as placing of a component or drawing of a primitive.
 
+* `warp-cursor`
+  * type: boolean
+  * default value: `false`
+  * Controls if the cursor is warped (moved) when you zoom in and out.
+
+
+
+
 
 
 `[schematic.tabs]` group:
