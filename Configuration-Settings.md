@@ -230,6 +230,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Allows to place multiple instances of a component
     without having to press the "Apply" button each time.
 
+* `file-preview`
+  * type: boolean
+  * default value: `true`
+  * Controls if the preview area in the File Open/Save As dialog boxes is enabled.
+
+
+
 
 
 `[schematic.tabs]` group:
