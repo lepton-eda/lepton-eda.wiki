@@ -486,6 +486,10 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     backups of the schematic written to disk as backups so you
     should never lose a schematic due to a crash.
 
+* `undo-levels`
+  * type: int
+  * default value: 20
+  * Determines the number of levels of undo.
 
 
 
