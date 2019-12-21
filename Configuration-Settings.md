@@ -406,6 +406,20 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     represents the same number of units as the snap-spacing. You can
     control the density of the grid using the `dots-grid-fixed-threshold` option.
 
+* `net-selection-mode`
+  * type: string
+  * default value: `enabled_net`
+  * values: `enabled_net`, `enabled_all`, `disabled`
+  * Controls how many net segments are selected when you click at a net:
+    * `enabled_all`:
+      * first click selects the net itself
+      * second click selects all nets directly connected to the selected one
+      * third click in addition selects all nets with equal `netname` attributes
+    * `enabled_net`:
+      * first click selects the net itself
+      * second click selects all nets directly connected to the selected one
+    * `disabled`:
+      * mouse clicks just selects the clicked net
 
 
 `[schematic.tabs]` group:
