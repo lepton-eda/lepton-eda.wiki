@@ -19,6 +19,8 @@ using the `lepton-cli config` command.
 * [Overview](#user-content-overview)
 * [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
   * [lepton-schematic](#user-content-1-lepton-schematic)
+    * [[schematic.gui]](#user-content-schematic.gui)
+    * [[schematic.tabs]](#user-content-schematic.tabs)
   * [lepton-netlist](#user-content-2-lepton-netlist)
   * [lepton-cli](#user-content-3-lepton-cli)
 * [Deprecated settings](#user-content-deprecated-settings)
@@ -149,7 +151,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 ### 1. lepton-schematic
 
-`[schematic.gui]` group:
+<a id="schematic.gui"></a>`[schematic.gui]` group:
 
 * `use-docks`
   * type: boolean
@@ -422,7 +424,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
       * mouse clicks just selects the clicked net
 
 
-`[schematic.tabs]` group:
+<a id="schematic.tabs"></a>`[schematic.tabs]` group:
 
 * `show-close-button`
   * type: boolean
