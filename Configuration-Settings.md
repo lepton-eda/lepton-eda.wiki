@@ -30,6 +30,8 @@ using the `lepton-cli config` command.
     * [[gschem.printing]](#user-content-gschem.printing)
     * [[schematic]](#user-content-schematic)
   * [lepton-netlist](#user-content-2-lepton-netlist)
+    * [[gnetlist]](#user-content-gnetlist)
+    * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
   * [lepton-cli](#user-content-3-lepton-cli)
 * [Deprecated settings](#user-content-deprecated-settings)
 * [Obsolete settings](#user-content-obsolete-settings)
@@ -632,7 +634,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 ### 2. lepton-netlist
 
-`[gnetlist]` group:
+<a id="gnetlist"></a>`[gnetlist]` group:
 
 * <a id="default-net-name"></a>`default-net-name`
   * type: string
@@ -655,7 +657,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     conflict will be resolved using the chosen attribute.
 
 
-`[gnetlist.hierarchy]` group:
+<a id="gnetlist.hierarchy"></a>`[gnetlist.hierarchy]` group:
 
 * <a id="traverse-hierarchy"></a>`traverse-hierarchy`
   * type: boolean
