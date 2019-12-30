@@ -35,6 +35,8 @@ using the `lepton-cli config` command.
   * [lepton-cli](#user-content-3-lepton-cli)
     * [[export]](#user-content-export)
 * [Deprecated settings](#user-content-deprecated-settings)
+    * [gnetlistrc](#user-content-deprecated-gnetlistrc)
+    * [gschemrc](#user-content-deprecated-gschemrc)
 * [Obsolete settings](#user-content-obsolete-settings)
 
 
@@ -809,6 +811,8 @@ Deprecated settings can be found in the [geda-deprecated-config.scm](https://git
 Also, they are listed in the following tables (the new settings in the right
 column are shown in the form `[group_name]::key_name`):
 
+<a id="deprecated-gnetlistrc"></a>
+
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
 1  | unnamed-netname               | [gnetlist]::[default-net-name](#user-content-default-net-name)
@@ -824,6 +828,8 @@ column are shown in the form `[group_name]::key_name`):
 11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#user-content-mangle-net-attribute)
 12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#user-content-net-attribute-order)
 13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#user-content-net-attribute-separator)
+
+<a id="deprecated-gschemrc"></a>
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
