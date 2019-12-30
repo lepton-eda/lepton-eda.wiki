@@ -30,7 +30,7 @@ using the `lepton-cli config` command.
 
 #### Documentation
 * lepton-cli [man page](https://graahnul-grom.github.io/ref-man/lepton-cli.html)
-* gschemrc [options](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for lepton-schematic (defined in the [conf/schematic/options.scm](https://github.com/lepton-eda/lepton-eda/blob/master/schematic/scheme/conf/schematic/options.scm) file)
+* gschemrc [options](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for lepton-schematic (deprecated in **[ 1.9.10 ]**)
 * Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
 * Lepton EDA Scheme [reference manual](https://graahnul-grom.github.io/ref-scheme-api/index.html) - chapter 2.5: [configuration functions](https://graahnul-grom.github.io/ref-scheme-api/Configuration-functions.html)
 
