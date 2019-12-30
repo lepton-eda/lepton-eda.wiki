@@ -219,9 +219,9 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 * `fast-mousepan` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
-  * Controls if text is drawn properly or if a simplified version (a line which
-    represents the text string) is drawn during mouse pan. Drawing a simple
-    line speeds up mousepan a lot for big schematics.
+  * Controls if text is drawn properly or if a simplified version (a text
+    string bounding box) is drawn during mouse pan. Drawing a simple
+    box speeds up mousepan a lot for big schematics.
 
 * `continue-component-place` **[ 1.9.10 ]**
   * type: boolean
