@@ -33,6 +33,7 @@ using the `lepton-cli config` command.
     * [[gnetlist]](#user-content-gnetlist)
     * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
   * [lepton-cli](#user-content-3-lepton-cli)
+    * [[export]](#user-content-export)
 * [Deprecated settings](#user-content-deprecated-settings)
 * [Obsolete settings](#user-content-obsolete-settings)
 
@@ -719,7 +720,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 The following settings controls the behaviour of `lepton-cli` utility
 when it's invoked with the `export` command.
 
-`[export]` group:
+<a id="export"></a>`[export]` group:
 
 * `align`
   * type: list of two doubles in the form `HALIGN;VALIGN` or string `"auto"`
