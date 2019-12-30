@@ -12,6 +12,10 @@ The work is underway to convert these to the new configuration system.
   2. New settings are stored in `*.conf` ini-like text files and can be accessed
 using the `lepton-cli config` command.
 
+**NOTE:** In an upcoming Lepton EDA release (1.9.10) all the *gschemrc*
+options will be deprecated. New options are included in this document,
+they are marked with **[ 1.9.10 ]**.
+
 
 
 ## Table of contents
