@@ -39,8 +39,8 @@ using the `lepton-cli config` command.
     * [gschemrc](#user-content-deprecated-gschemrc)
 * [Obsolete settings](#user-content-obsolete-settings)
     * [gafrc](#user-content-obsolete-gafrc-file-options)
-    * [gnetlistrc](#user-content-obsolete-gnetlistrc)
-    * [gschemrc](#user-content-obsolete-gschemrc)
+    * [gnetlistrc](#user-content-obsolete-gnetlistrc-file-options)
+    * [gschemrc](#user-content-obsolete-gschemrc-file-options)
 
 
 
@@ -861,10 +861,10 @@ https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
   1. postscript-prolog
   2. world-size
 
-<a id="obsolete-gnetlistrc"></a>#### Obsolete *gnetlistrc* file options
+#### Obsolete *gnetlistrc* file options
   1. gnetlist-version
 
-<a id="obsolete-gschemrc"></a>#### Obsolete *gschemrc* file options
+#### Obsolete *gschemrc* file options
   1.  output-capstyle
   2.  output-color
   3.  output-orientation
