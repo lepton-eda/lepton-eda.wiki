@@ -21,6 +21,14 @@ using the `lepton-cli config` command.
   * [lepton-schematic](#user-content-1-lepton-schematic)
     * [[schematic.gui]](#user-content-schematic.gui)
     * [[schematic.tabs]](#user-content-schematic.tabs)
+    * [[schematic.status-bar]](#user-content-schematic.status-bar)
+    * [[schematic.undo]](#user-content-schematic.undo)
+    * [[schematic.log-window]](#user-content-schematic.log-window)
+    * [[schematic.macro-widget]](#user-content-schematic.macro-widget)
+    * [[gschem]](#user-content-gschem)
+    * [[gschem.library]](#user-content-gschem.library)
+    * [[gschem.printing]](#user-content-gschem.printing)
+    * [[schematic]](#user-content-schematic)
   * [lepton-netlist](#user-content-2-lepton-netlist)
   * [lepton-cli](#user-content-3-lepton-cli)
 * [Deprecated settings](#user-content-deprecated-settings)
@@ -437,7 +445,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Whether to show "hierarchy up" button on each tab.
 
 
-`[schematic.status-bar]` group:
+<a id="schematic.status-bar"></a>`[schematic.status-bar]` group:
 
 * `show-mouse-buttons`
   * type: boolean
@@ -467,7 +475,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     (taken from the X11 `rgb.txt` file), or a hex value in the form `#rrggbb`.
 
 
-`[schematic.undo]` group:
+<a id="schematic.undo"></a>`[schematic.undo]` group:
 
 * `modify-viewport`
   * type: boolean
@@ -501,7 +509,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     a command and can be undone.
 
 
-`[schematic.log-window]` group:
+<a id="schematic.log-window"></a>`[schematic.log-window]` group:
 
 * `font`
   * type: string
@@ -509,7 +517,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Custom font for the log window (e.g. `"Monospace 10"`).
 
 
-`[schematic.macro-widget]` group:
+<a id="schematic.macro-widget"></a>`[schematic.macro-widget]` group:
 
 * `history-length`
   * type: integer
@@ -523,7 +531,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     For example: `font=Monospace 12`
 
 
-`[gschem]` group:
+<a id="gschem"></a>`[gschem]` group:
 
 * <a id="default-filename"></a>`default-filename`
   * type: string
@@ -532,7 +540,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     It is used to create filenames of the form `untitled_N.sch` where `N` is a number.
 
 
-`[gschem.library]` group:
+<a id="gschem.library"></a>`[gschem.library]` group:
 
 * <a id="component-attributes"></a>`component-attributes`
   * type: string list
@@ -548,7 +556,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Otherwise they are sorted in the order opposite to what they were added in.
 
 
-`[gschem.printing]` group:
+<a id="gschem.printing"></a>`[gschem.printing]` group:
 
 * <a id="layout"></a>`layout`
   * type: string
@@ -572,7 +580,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Examples: `iso_a4`, `iso_a5`, `na_letter`.
 
 
-`[schematic]` group **[ 1.9.10 ]**:
+<a id="schematic"></a>`[schematic]` group **[ 1.9.10 ]**:
 
 * `bus-ripper-size` **[ 1.9.10 ]**
   * type: int
