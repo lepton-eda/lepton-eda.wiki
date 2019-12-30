@@ -83,7 +83,7 @@ There are five configuration contexts:
 * `PATH`
   * contains per-project (per-directory) settings
   * configuration file: `geda.conf`
-  * configuration file location: current directory (or directory specified by `PATH`)
+  * configuration file location: current directory (or directory specified by `--project`)
   * parent context: `USER`
   * `lepton-cli config` option to access this context: `--project[=PATH]`
 
