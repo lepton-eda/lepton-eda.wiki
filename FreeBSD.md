@@ -1,6 +1,6 @@
 # Lepton EDA for FreeBSD
 
-The latest release of Lepton EDA (1.9.7) can be found in<br />
+The latest release of Lepton EDA (1.9.9) can be found in<br />
 the FreeBSD Ports Collection (`cad/lepton-eda`).<br />
 You can build it from the ports tree or install from packages.<br />
 Packages are available for FreeBSD 11, 12 and 13.0-CURRENT.
