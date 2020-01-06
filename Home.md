@@ -22,24 +22,17 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 ## Documentation and Examples
 
 ### Configuration
-* [Configuration Settings](wiki/Configuration-Settings)
-* [Lepton Attributes](wiki/Attributes)
+* [`Configuration Settings`](wiki/Configuration-Settings) [`Lepton Attributes`](wiki/Attributes)
 
 ### Portability
-* [Lepton EDA for Debian](wiki/Debian)
-* [Lepton EDA and Cygwin](wiki/Lepton-EDA-and-Cygwin)
-* [Lepton EDA for FreeBSD](wiki/FreeBSD)
+* [`Debian`](wiki/Debian) [`Cygwin`](wiki/Lepton-EDA-and-Cygwin) [`FreeBSD`](wiki/FreeBSD)
 
 ### Examples
-* [Verilog example](wiki/Verilog-example)
+* [`Verilog example`](wiki/Verilog-example)
 
 ## Goals, To-Dos, and Roadmap
 
-* [Roadmap](wiki/Roadmap)
-* [To-Do list](wiki/To-Do)
+* [`Roadmap`](wiki/Roadmap) [`To-Do list`](wiki/To-Do)
 
 ### Blueprints
-* [Resource libraries](wiki/Resource-libraries)
-* [Composite signal support](wiki/Composite-signal-support)
-* [Menu and Toolbar system](wiki/Menu-and-toolbar-system)
-* [Per project libraries](wiki/Per-project-symbol-and-source-libraries)
+* [`Resource libraries`](wiki/Resource-libraries) [`Composite signal support`](wiki/Composite-signal-support) [`Menu and Toolbar system`](wiki/Menu-and-toolbar-system) [`Per project libraries`](wiki/Per-project-symbol-and-source-libraries)
