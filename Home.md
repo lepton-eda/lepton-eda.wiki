@@ -6,11 +6,6 @@ Our *λεπτόν* to FOSS EDA world.
 
 **Lepton EDA** is a fork of gEDA's *geda-gaf* project.
 
-<!---
-## Blueprints
-I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda) on gEDA's Launchpad page:
--->
-
 ## Documentation and Examples
 
 ### Configuration
@@ -28,3 +23,4 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 
 ### Blueprints
 * [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
+* [`Blueprints on gEDA's Launchpad page`](https://blueprints.launchpad.net/geda)
