@@ -27,8 +27,8 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 ### Portability
 * [`Debian`](wiki/Debian) [`Cygwin`](wiki/Lepton-EDA-and-Cygwin) [`FreeBSD`](wiki/FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
 
-### Examples
-* [`Verilog example`](wiki/Verilog-example)
+### Examples and Screenshots
+* [`Verilog example`](wiki/Verilog-example) [`Screenshots`](Screenshots)
 
 ## Goals, To-Dos, and Roadmap
 
