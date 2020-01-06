@@ -14,25 +14,25 @@ For more information on my work on gEDA, please see <http://peter-b.co.uk/softwa
 ## Blueprints
 I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda) on gEDA's Launchpad page:
 
-* [Per-project symbol and source libraries](wiki/Per-project-symbol-and-source-libraries)
-* [Port geda-gaf config to new config system](wiki/Port-geda-gaf-config-to-new-config-system)
-* [Shared library for schematic renderering (libgedacairo)](wiki/Shared-library-for-schematic-rendering-(libgedacairo\)) (done)
+* [Per-project symbol and source libraries](Per-project-symbol-and-source-libraries)
+* [Port geda-gaf config to new config system](Port-geda-gaf-config-to-new-config-system)
+* [Shared library for schematic renderering (libgedacairo)](Shared-library-for-schematic-rendering-(libgedacairo\)) (done)
 -->
 
 ## Documentation and Examples
 
 ### Configuration
-* [`Configuration Settings`](wiki/Configuration-Settings) [`Lepton Attributes`](wiki/Attributes)
+* [`Configuration Settings`](Configuration-Settings) [`Lepton Attributes`](Attributes)
 
 ### Portability
-* [`Debian`](wiki/Debian) [`Cygwin`](wiki/Lepton-EDA-and-Cygwin) [`FreeBSD`](wiki/FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
+* [`Debian`](Debian) [`Cygwin`](Lepton-EDA-and-Cygwin) [`FreeBSD`](FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
 
 ### Examples and Screenshots
-* [`Verilog example`](wiki/Verilog-example) [`Screenshots`](Screenshots)
+* [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots)
 
 ## Development
 
-* [`Roadmap`](wiki/Roadmap) [`To-Do list`](wiki/To-Do)
+* [`Roadmap`](Roadmap) [`To-Do list`](To-Do)
 
 ### Blueprints
-* [`Resource libraries`](wiki/Resource-libraries) [`Composite signal support`](wiki/Composite-signal-support) [`Menu and Toolbar system`](wiki/Menu-and-toolbar-system) [`Per project libraries`](wiki/Per-project-symbol-and-source-libraries)
+* [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
