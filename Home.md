@@ -9,10 +9,6 @@ Our *λεπτόν* to FOSS EDA world.
 <!---
 ## Blueprints
 I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda) on gEDA's Launchpad page:
-
-* [Per-project symbol and source libraries](Per-project-symbol-and-source-libraries)
-* [Port geda-gaf config to new config system](Port-geda-gaf-config-to-new-config-system)
-* [Shared library for schematic renderering (libgedacairo)](Shared-library-for-schematic-rendering-(libgedacairo\)) (done)
 -->
 
 ## Documentation and Examples
