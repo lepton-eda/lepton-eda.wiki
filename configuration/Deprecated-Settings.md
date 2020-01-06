@@ -21,7 +21,7 @@ refdes-attribute-separator=MYVALUE
 It means that the option you are trying to set in the *old-style*
 configuration file (e.g. in `gnetlistrc`, `gschemrc`) has been replaced
 by the new one, and it should be defined in one of the `*.conf`
-configuration files, as described [above](#user-content-overview).
+configuration files, as described [above](Configuration-Settings#user-content-overview).
 Old settings are still valid, but they will be removed in future
 releases, hence the warning.
 
@@ -36,27 +36,27 @@ column are shown in the form `[group_name]::key_name`):
 
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
-1  | unnamed-netname               | [gnetlist]::[default-net-name](#user-content-default-net-name)
-2  | unnamed-busname               | [gnetlist]::[default-bus-name](#user-content-default-bus-name)
-3  | net-naming-priority           | [gnetlist]::[net-naming-priority](#user-content-net-naming-priority)
-4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](#user-content-traverse-hierarchy)
-5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](#user-content-mangle-refdes-attribute)
-6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](#user-content-refdes-attribute-order)
-7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](#user-content-refdes-attribute-separator)
-8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](#user-content-mangle-netname-attribute)
-9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](#user-content-netname-attribute-order)
-10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](#user-content-netname-attribute-separator)
-11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#user-content-mangle-net-attribute)
-12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#user-content-net-attribute-order)
-13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#user-content-net-attribute-separator)
+1  | unnamed-netname               | [gnetlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
+2  | unnamed-busname               | [gnetlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
+3  | net-naming-priority           | [gnetlist]::[net-naming-priority](Configuration-Settings#user-content-net-naming-priority)
+4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](Configuration-Settings#user-content-traverse-hierarchy)
+5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](Configuration-Settings#user-content-mangle-refdes-attribute)
+6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](Configuration-Settings#user-content-refdes-attribute-order)
+7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](Configuration-Settings#user-content-refdes-attribute-separator)
+8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](Configuration-Settings#user-content-mangle-netname-attribute)
+9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](Configuration-Settings#user-content-netname-attribute-order)
+10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](Configuration-Settings#user-content-netname-attribute-separator)
+11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
+12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](Configuration-Settings#user-content-net-attribute-order)
+13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](Configuration-Settings#user-content-net-attribute-separator)
 
 <a id="deprecated-gschemrc"></a>
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
-14 | untitled-name                | [gschem]::[default-filename](#user-content-default-filename)
-15 | sort-component-library       | [gschem.library]::[sort](#user-content-sort)
-16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#user-content-component-attributes)
-17 | print-orientation            | [gschem.printing]::[layout](#user-content-layout)
-18 | print-color                  | [gschem.printing]::[monochrome](#user-content-monochrome)
-19 | print-paper                  | [gschem.printing]::[paper](#user-content-gschem.printing-paper)
+14 | untitled-name                | [gschem]::[default-filename](Configuration-Settings#user-content-default-filename)
+15 | sort-component-library       | [gschem.library]::[sort](Configuration-Settings#user-content-sort)
+16 | component-dialog-attributes  | [gschem.library]::[component-attributes](Configuration-Settings#user-content-component-attributes)
+17 | print-orientation            | [gschem.printing]::[layout](Configuration-Settings#user-content-layout)
+18 | print-color                  | [gschem.printing]::[monochrome](Configuration-Settings#user-content-monochrome)
+19 | print-paper                  | [gschem.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
