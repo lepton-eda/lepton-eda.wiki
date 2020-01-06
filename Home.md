@@ -28,11 +28,11 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 * [`Debian`](Debian) [`Cygwin`](Cygwin) [`FreeBSD`](FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
 
 ### Examples and Screenshots
-* [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots)
+* [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots) [`Scheme scripting examples`](Scripting-examples)
 
 ## Development
 
-* [`Roadmap`](Roadmap) [`To-Do list`](To-Do)
+* [`Roadmap`](Roadmap) [`To-Do list`](To-Do) [`Release Engineering`](Release-engineering)
 
 ### Blueprints
 * [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
