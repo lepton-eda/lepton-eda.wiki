@@ -1,0 +1,8 @@
+* Slackware
+
+Lepton EDA has been added to the SlackBuilds.org repository
+(development/lepton-eda).
+
+- [[https://slackbuilds.org/repository/14.2/development/lepton-eda/][Slackbuilds.org page]]
+- [[https://github.com/graahnul-grom/slackware-lepton-eda][Github repository (SlackBuild)]]
+

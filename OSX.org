@@ -1,0 +1,7 @@
+* OSX
+
+=geda-gaf= and =lepton-eda= used to work OK on OSX.  However, it
+was reported that several issues exist with building/working of
+=lepton-eda= on OSX these days (e.g. #76 or #446).  Any help in
+checking if the issues still exist or solving them is much
+appreciated.

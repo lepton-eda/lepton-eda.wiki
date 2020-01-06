@@ -1,0 +1,8 @@
+* Lepton EDA portability
+
+- [[Debian][Debian]]
+- [[Lepton-EDA-and-Cygwin][Cygwin]]
+- [[FreeBSD][FreeBSD]]
+- [[Slackware][Slackware]]
+- [[Gentoo][Gentoo]]
+- [[OSX][OSX]]

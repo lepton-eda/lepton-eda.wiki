@@ -1,0 +1,4 @@
+* Gentoo
+
+It has been reported in #358 that Lepton EDA successfully builds
+and works on Gentoo systems.
