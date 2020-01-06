@@ -7,10 +7,6 @@ Our *λεπτόν* to FOSS EDA world.
 **Lepton EDA** is a fork of gEDA's *geda-gaf* project.
 
 <!---
-This wiki is for some general gEDA hacking notes.
-
-For more information on my work on gEDA, please see <http://peter-b.co.uk/software/geda.html>.
-
 ## Blueprints
 I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda) on gEDA's Launchpad page:
 
