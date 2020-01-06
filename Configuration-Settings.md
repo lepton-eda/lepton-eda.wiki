@@ -38,9 +38,9 @@ they are marked with **[ 1.9.10 ]**.
     * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
   * [lepton-cli](#user-content-3-lepton-cli)
     * [[export]](#user-content-export)
-* [Deprecated settings](#user-content-deprecated-settings)
-    * [gnetlistrc](#user-content-deprecated-gnetlistrc)
-    * [gschemrc](#user-content-deprecated-gschemrc)
+* [Deprecated settings](Deprecated-Settings#user-content-deprecated-settings)
+    * [gnetlistrc](Deprecated-Settings#user-content-deprecated-gnetlistrc)
+    * [gschemrc](Deprecated-Settings#user-content-deprecated-gschemrc)
 * [Obsolete settings](Obsolete-Settings)
     * [gafrc](Obsolete-Settings#user-content-obsolete-gafrc-file-options)
     * [gnetlistrc](Obsolete-Settings#user-content-obsolete-gnetlistrc-file-options)
@@ -781,68 +781,3 @@ when it's invoked with the `export` command.
   * Size the output with specific dimensions. If the size is `"auto"`,
     select the size that best fits the drawing.
     This overrides the `paper` key (see the previous entry).
-
-
-
-## Deprecated settings
-
-When running tools from the Lepton EDA suite, you sometimes may see
-a warning like this:
-
-```
-WARNING: The RC file function 'hierarchy-uref-separator' is deprecated.
-RC configuration functions will be removed in an upcoming Lepton EDA
-release. Please use .conf configuration files instead:
-https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
-
-Put the following lines into the geda.conf file (in current directory)
-or geda-user.conf (in user's configuration directory, typically
-$HOME/.config/lepton-eda/), replacing MYVALUE with the desired
-option's value:
-
-[gnetlist.hierarchy]
-refdes-attribute-separator=MYVALUE
-```
-
-It means that the option you are trying to set in the *old-style*
-configuration file (e.g. in `gnetlistrc`, `gschemrc`) has been replaced
-by the new one, and it should be defined in one of the `*.conf`
-configuration files, as described [above](#user-content-overview).
-Old settings are still valid, but they will be removed in future
-releases, hence the warning.
-
-**Note:** if some option is present in both (new and old) configuration files,
-then the value from the old configuration file will take precedence.
-
-Deprecated settings can be found in the [geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/1.9.9-20191003/liblepton/scheme/geda-deprecated-config.scm) file (look for `define-rc-deprecated-config` entries there).
-Also, they are listed in the following tables (the new settings in the right
-column are shown in the form `[group_name]::key_name`):
-
-<a id="deprecated-gnetlistrc"></a>
-
-\# | Old *gnetlistrc* file options | New options
----|-------------------------------|----------------------------------------------------------------------------------
-1  | unnamed-netname               | [gnetlist]::[default-net-name](#user-content-default-net-name)
-2  | unnamed-busname               | [gnetlist]::[default-bus-name](#user-content-default-bus-name)
-3  | net-naming-priority           | [gnetlist]::[net-naming-priority](#user-content-net-naming-priority)
-4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](#user-content-traverse-hierarchy)
-5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](#user-content-mangle-refdes-attribute)
-6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](#user-content-refdes-attribute-order)
-7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](#user-content-refdes-attribute-separator)
-8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](#user-content-mangle-netname-attribute)
-9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](#user-content-netname-attribute-order)
-10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](#user-content-netname-attribute-separator)
-11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](#user-content-mangle-net-attribute)
-12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](#user-content-net-attribute-order)
-13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](#user-content-net-attribute-separator)
-
-<a id="deprecated-gschemrc"></a>
-
-\# |  Old *gschemrc* file options | New options
----|------------------------------|----------------------------------------------------------------
-14 | untitled-name                | [gschem]::[default-filename](#user-content-default-filename)
-15 | sort-component-library       | [gschem.library]::[sort](#user-content-sort)
-16 | component-dialog-attributes  | [gschem.library]::[component-attributes](#user-content-component-attributes)
-17 | print-orientation            | [gschem.printing]::[layout](#user-content-layout)
-18 | print-color                  | [gschem.printing]::[monochrome](#user-content-monochrome)
-19 | print-paper                  | [gschem.printing]::[paper](#user-content-gschem.printing-paper)
