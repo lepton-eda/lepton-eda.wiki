@@ -25,7 +25,7 @@ I have some notes relating to [blueprints](https://blueprints.launchpad.net/geda
 * [`Configuration Settings`](wiki/Configuration-Settings) [`Lepton Attributes`](wiki/Attributes)
 
 ### Portability
-* [`Debian`](wiki/Debian) [`Cygwin`](wiki/Lepton-EDA-and-Cygwin) [`FreeBSD`](wiki/FreeBSD)
+* [`Debian`](wiki/Debian) [`Cygwin`](wiki/Lepton-EDA-and-Cygwin) [`FreeBSD`](wiki/FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`OSX`](OSX)
 
 ### Examples
 * [`Verilog example`](wiki/Verilog-example)
