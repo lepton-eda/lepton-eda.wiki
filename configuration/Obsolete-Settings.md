@@ -13,6 +13,7 @@ https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
 ## Obsolete *gafrc* file options
   1. postscript-prolog
   2. world-size
+  3. bitmap-directory
 
 ## Obsolete *gnetlistrc* file options
   1. gnetlist-version
