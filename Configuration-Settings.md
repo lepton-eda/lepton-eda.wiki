@@ -456,6 +456,11 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Whether to show "hierarchy up" button on each tab.
 
+* `show-tooltips` **[ 1.9.10 ]**
+  * type: boolean
+  * default value: `true`
+  * Whether to show tabs tooltips in tabbed GUI.
+
 
 <a id="schematic.status-bar"></a>`[schematic.status-bar]` group:
 
