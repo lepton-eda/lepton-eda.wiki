@@ -443,6 +443,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `disabled`:
       * mouse clicks just selects the clicked net
 
+* `default-titleblock` **[ 1.9.10 ]**
+  * type: string
+  * default value: `title-B.sym`
+  * Symbol (usually, a title block) to be automatically added
+    when a new page is created. If you do not want to use a
+    title block, set this option to an empty string.
+
 
 <a id="schematic.tabs"></a>`[schematic.tabs]` group:
 
