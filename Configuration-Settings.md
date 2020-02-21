@@ -33,6 +33,7 @@ they are marked with **[ 1.9.10 ]**.
     * [[gschem.library]](#user-content-gschem.library)
     * [[gschem.printing]](#user-content-gschem.printing)
     * [[schematic]](#user-content-schematic)
+    * [[schematic.backup]](#user-content-schematic.backup)
   * [lepton-netlist](#user-content-2-lepton-netlist)
     * [[gnetlist]](#user-content-gnetlist)
     * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
@@ -658,6 +659,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     The backup copy is made when you make some change to the schematic,
     and there were more than "interval" seconds from the last autosave.
     Autosaving will not be allowed if setting it to zero.
+
+
+<a id="schematic.backup"></a>`[schematic.backup]` group **[ 1.9.10 ]**:
+
+* `create-files` **[ 1.9.10 ]**
+  * type: boolean
+  * default value: `true`
+  * Enable the creation of backup files (`NAME.sch~`) when saving a schematic.
 
 
 
