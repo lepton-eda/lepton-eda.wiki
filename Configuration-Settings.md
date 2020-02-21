@@ -617,6 +617,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * values: `component`, `net`
   * Sets the bus ripper type, either a symbol (`component`) or plain net.
 
+* `bus-ripper-symname` **[ 1.9.10 ]**
+  * type: string
+  * default value: `busripper-1.sym`
+  * The default bus ripper symbol, used when the `schematic::bus-ripper-type`
+    configuration key is set to "component". The symbol must exist in a
+    component library.
+
 * `bus-ripper-rotation` **[ 1.9.10 ]**
   * type: string
   * default value: `non-symmetric`
