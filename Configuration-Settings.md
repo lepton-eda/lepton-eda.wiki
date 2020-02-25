@@ -620,7 +620,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * values: `component`, `net`
   * Sets the bus ripper type, either a symbol (`component`) or plain net.
 
-* `bus-ripper-symname` **[ 1.9.10 ]**
+* <a id="bus-ripper-symname"></a>`bus-ripper-symname` **[ 1.9.10 ]**
   * type: string
   * default value: `busripper-1.sym`
   * The default bus ripper symbol, used when the `schematic::bus-ripper-type`
@@ -665,7 +665,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 <a id="schematic.backup"></a>`[schematic.backup]` group **[ 1.9.10 ]**:
 
-* `create-files` **[ 1.9.10 ]**
+* <a id="create-files"></a>`create-files` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Enable the creation of backup files (`NAME.sch~`) when saving a schematic.
@@ -676,7 +676,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 The parameters in this group replaces the deprecated options used
 to be set in `gafrc` files.
 
-* `promote` **[ 1.9.10 ]**
+* <a id="promote"></a>`promote` **[ 1.9.10 ]**
   * former `gafrc` option: `attribute-promotion`
   * type: boolean
   * default value: `true`
@@ -685,21 +685,21 @@ to be set in `gafrc` files.
     which is inside a symbol gets attached to the newly inserted
     component when it is instantiated.
 
-* `always-promote` **[ 1.9.10 ]**
+* <a id="always-promote"></a>`always-promote` **[ 1.9.10 ]**
   * former `gafrc` option: `always-promote-attributes`
   * type: string list
   * default value: `footprint;device;value;model-name`
   * The list of attributes that are always promoted
     regardless of their visibility.
 
-* `promote-invisible` **[ 1.9.10 ]**
+* <a id="promote-invisible"></a>`promote-invisible` **[ 1.9.10 ]**
   * former `gafrc` option: `promote-invisible`
   * type: boolean
   * default value: `false`
   * Set if invisible floating attributes are promoted
     when a component is instantiated.
 
-* `keep-invisible` **[ 1.9.10 ]**
+* <a id="keep-invisible"></a>`keep-invisible` **[ 1.9.10 ]**
   * former `gafrc` option: `keep-invisible`
   * type: boolean
   * default value: `true`

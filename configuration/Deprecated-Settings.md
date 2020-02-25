@@ -38,12 +38,12 @@ file (look for `define-rc-deprecated-config` entries there).
 
 \# | Old *gafrc* file options  | New options
 ---|---------------------------|--------------------------------------
-1  | attribute-promotion       | [schematic.attrib]::promote
-2  | always-promote-attributes | [schematic.attrib]::always-promote
-3  | promote-invisible         | [schematic.attrib]::promote-invisible
-4  | keep-invisible            | [schematic.attrib]::keep-invisible
-5  | bus-ripper-symname        | [schematic]::bus-ripper-symname
-6  | make-backup-files         | [schematic.backup]::create-files
+1  | attribute-promotion       | [schematic.attrib]::[promote](Configuration-Settings#user-content-promote)
+2  | always-promote-attributes | [schematic.attrib]::[always-promote](Configuration-Settings#user-content-always-promote)
+3  | promote-invisible         | [schematic.attrib]::[promote-invisible](Configuration-Settings#user-content-promote-invisible)
+4  | keep-invisible            | [schematic.attrib]::[keep-invisible](Configuration-Settings#user-content-keep-invisible)
+5  | bus-ripper-symname        | [schematic]::[bus-ripper-symname](Configuration-Settings#user-content-bus-ripper-symname)
+6  | make-backup-files         | [schematic.backup]::[create-files](Configuration-Settings#user-content-create-files)
 
 <a id="deprecated-gnetlistrc"></a>
 
