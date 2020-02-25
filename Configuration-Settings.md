@@ -41,6 +41,7 @@ New options are included in this document, they are marked with
   * [lepton-cli](#user-content-3-lepton-cli)
     * [[export]](#user-content-export)
 * [Deprecated settings](Deprecated-Settings#user-content-deprecated-settings)
+    * [gafrc](Deprecated-Settings#user-content-deprecated-gafrc)
     * [gnetlistrc](Deprecated-Settings#user-content-deprecated-gnetlistrc)
     * [gschemrc](Deprecated-Settings#user-content-deprecated-gschemrc)
 * [Obsolete settings](Obsolete-Settings)

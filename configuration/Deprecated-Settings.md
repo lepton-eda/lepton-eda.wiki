@@ -34,6 +34,17 @@ column are shown in the form `[group_name]::key_name`).
 Also, they can be found in the [geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/scheme/geda-deprecated-config.scm)
 file (look for `define-rc-deprecated-config` entries there).
 
+<a id="deprecated-gafrc"></a>
+
+\# | Old *gafrc* file options  | New options
+---|---------------------------|--------------------------------------
+1  | attribute-promotion       | [schematic.attrib]::promote
+2  | always-promote-attributes | [schematic.attrib]::always-promote
+3  | promote-invisible         | [schematic.attrib]::promote-invisible
+4  | keep-invisible            | [schematic.attrib]::keep-invisible
+5  | bus-ripper-symname        | [schematic]::bus-ripper-symname
+6  | make-backup-files         | [schematic.backup]::create-files
+
 <a id="deprecated-gnetlistrc"></a>
 
 \# | Old *gnetlistrc* file options | New options
