@@ -49,19 +49,21 @@ file (look for `define-rc-deprecated-config` entries there).
 
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
-1  | unnamed-netname               | [gnetlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
-2  | unnamed-busname               | [gnetlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
-3  | net-naming-priority           | [gnetlist]::[net-naming-priority](Configuration-Settings#user-content-net-naming-priority)
-4  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](Configuration-Settings#user-content-traverse-hierarchy)
-5  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](Configuration-Settings#user-content-mangle-refdes-attribute)
-6  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](Configuration-Settings#user-content-refdes-attribute-order)
-7  | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](Configuration-Settings#user-content-refdes-attribute-separator)
-8  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](Configuration-Settings#user-content-mangle-netname-attribute)
-9  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](Configuration-Settings#user-content-netname-attribute-order)
-10 | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](Configuration-Settings#user-content-netname-attribute-separator)
-11 | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
-12 | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](Configuration-Settings#user-content-net-attribute-order)
-13 | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](Configuration-Settings#user-content-net-attribute-separator)
+1  | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
+2  | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](Configuration-Settings#user-content-net-attribute-order)
+3  | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](Configuration-Settings#user-content-net-attribute-separator)
+4  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](Configuration-Settings#user-content-mangle-netname-attribute)
+5  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](Configuration-Settings#user-content-netname-attribute-order)
+6  | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](Configuration-Settings#user-content-netname-attribute-separator)
+7  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](Configuration-Settings#user-content-traverse-hierarchy)
+8  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](Configuration-Settings#user-content-mangle-refdes-attribute)
+9  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](Configuration-Settings#user-content-refdes-attribute-order)
+10 | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](Configuration-Settings#user-content-refdes-attribute-separator)
+11 | net-naming-priority           | [gnetlist]::[net-naming-priority](Configuration-Settings#user-content-net-naming-priority)
+12 | unnamed-busname               | [gnetlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
+13 | unnamed-netname               | [gnetlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
+
+
 
 <a id="deprecated-gschemrc"></a>
 
