@@ -34,6 +34,7 @@ they are marked with **[ 1.9.10 ]**.
     * [[gschem.printing]](#user-content-gschem.printing)
     * [[schematic]](#user-content-schematic)
     * [[schematic.backup]](#user-content-schematic.backup)
+    * [[schematic.attrib]](#user-content-schematic.attrib) (former `gafrc` options)
   * [lepton-netlist](#user-content-2-lepton-netlist)
     * [[gnetlist]](#user-content-gnetlist)
     * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
@@ -669,6 +670,49 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * Enable the creation of backup files (`NAME.sch~`) when saving a schematic.
 
 
+<a id="schematic.attrib"></a>`[schematic.attrib]` group **[ 1.9.10 ]**:
+
+The parameters in this group replaces the deprecated options used
+to be set in `gafrc` files.
+
+* `promote` **[ 1.9.10 ]**
+  * former `gafrc` option: `attribute-promotion`
+  * type: boolean
+  * default value: `true`
+  * Set if attribute promotion occurs when you instantiate a component.
+    Attribute promotion means that any floating (unattached) attribute
+    which is inside a symbol gets attached to the newly inserted
+    component when it is instantiated.
+
+* `always-promote` **[ 1.9.10 ]**
+  * former `gafrc` option: `always-promote-attributes`
+  * type: string list
+  * default value: `footprint;device;value;model-name`
+  * The list of attributes that are always promoted
+    regardless of their visibility.
+
+* `promote-invisible` **[ 1.9.10 ]**
+  * former `gafrc` option: `promote-invisible`
+  * type: boolean
+  * default value: `false`
+  * Set if invisible floating attributes are promoted
+    when a component is instantiated.
+
+* `keep-invisible` **[ 1.9.10 ]**
+  * former `gafrc` option: `keep-invisible`
+  * type: boolean
+  * default value: `true`
+  * Do not change this option. Here's the original description from
+    the `system-gafrc` file:
+    *"If both `attribute-promotion` and `promote-invisible` are enabled,
+    then this controls if invisible floating attributes are kept around
+    in memory and NOT deleted. Having this enabled will keeps component
+    slotting working. If `attribute-promotion` and `promote-invisible`
+    are enabled and this keyword is disabled, then component slotting
+    will NOT work (and maybe other functions which depend on hidden
+    attributes, since those attributes are deleted from memory)."*
+
+
 
 ### 2. lepton-netlist
 
@@ -809,3 +853,7 @@ when it's invoked with the `export` command.
   * Size the output with specific dimensions. If the size is `"auto"`,
     select the size that best fits the drawing.
     This overrides the `paper` key (see the previous entry).
+
+
+
+
