@@ -36,6 +36,9 @@ file (look for `define-rc-deprecated-config` entries there).
 
 <a id="deprecated-gafrc"></a>
 
+The following *gafrc* options will be deprecated
+in an upcoming Lepton EDA release (1.9.10):
+
 \# | Old *gafrc* file options  | New options
 ---|---------------------------|--------------------------------------
 1  | attribute-promotion       | [schematic.attrib]::[promote](Configuration-Settings#user-content-promote)
@@ -79,52 +82,52 @@ in an upcoming Lepton EDA release (1.9.10):
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|---------------------------------------------
-1  | action-feedback-mode         | [schematic.gui]::action-feedback-mode
-2  | auto-save-interval           | [schematic]::auto-save-interval
-3  | bus-ripper-rotation          | [schematic]::bus-ripper-rotation
-4  | bus-ripper-size              | [schematic]::bus-ripper-size
-5  | bus-ripper-type              | [schematic]::bus-ripper-type
-6  | continue-component-place     | [schematic.gui]::continue-component-place
-7  | default-titleblock           | [schematic.gui]::default-titleblock
-8  | dots-grid-dot-size           | [schematic.gui]::dots-grid-dot-size
-9  | dots-grid-fixed-threshold    | [schematic.gui]::dots-grid-fixed-threshold
-10 | dots-grid-mode               | [schematic.gui]::dots-grid-mode
-11 | draw-grips                   | [schematic.gui]::draw-grips
-12 | embed-components             | [schematic.gui]::embed-components
-13 | enforce-hierarchy            | [schematic.gui]::enforce-hierarchy
-14 | fast-mousepan                | [schematic.gui]::fast-mousepan
-15 | file-preview                 | [schematic.gui]::file-preview
-16 | force-boundingbox            | [schematic.gui]::force-boundingbox
-17 | grid-mode                    | [schematic.gui]::grid-mode
-18 | handleboxes                  | [schematic.gui]::handleboxes
-19 | keyboardpan-gain             | [schematic.gui]::keyboardpan-gain
-20 | log-window                   | [schematic]::log-window
-21 | logging                      | [schematic]::logging
-22 | magnetic-net-mode            | [schematic.gui]::magnetic-net-mode
-23 | mesh-grid-display-threshold  | [schematic.gui]::mesh-grid-display-threshold
-24 | middle-button                | [schematic.gui]::middle-button
-25 | mousepan-gain                | [schematic.gui]::mousepan-gain
-26 | net-consolidate              | [schematic]::net-consolidate
-27 | net-direction-mode           | [schematic.gui]::net-direction-mode
-28 | net-selection-mode           | [schematic.gui]::net-selection-mode
-29 | netconn-rubberband           | [schematic.gui]::netconn-rubberband
-30 | scroll-wheel                 | [schematic.gui]::scroll-wheel
-31 | scrollbars                   | [schematic.gui]::scrollbars
-32 | scrollpan-steps              | [schematic.gui]::scrollpan-steps
-33 | select-slack-pixels          | [schematic.gui]::select-slack-pixels
-34 | snap-size                    | [schematic.gui]::snap-size
-35 | text-caps-style              | [schematic.gui]::text-caps-style
-36 | text-size                    | [schematic.gui]::text-size
-37 | third-button                 | [schematic.gui]::third-button
-38 | third-button-cancel          | [schematic.gui]::third-button-cancel
-39 | toolbars                     | [schematic.gui]::toolbars
-40 | undo-control                 | [schematic.undo]::undo-control
-41 | undo-levels                  | [schematic.undo]::undo-levels
-42 | undo-panzoom                 | [schematic.undo]::undo-panzoom
-43 | undo-type                    | [schematic.undo]::undo-type
-44 | warp-cursor                  | [schematic.gui]::warp-cursor
-45 | zoom-gain                    | [schematic.gui]::zoom-gain
-46 | zoom-with-pan                | [schematic.gui]::zoom-with-pan
+1  | action-feedback-mode         | [schematic.gui]::[action-feedback-mode](Configuration-Settings#user-content-action-feedback-mode)
+2  | auto-save-interval           | [schematic]::[auto-save-interval](Configuration-Settings#user-content-auto-save-interval)
+3  | bus-ripper-rotation          | [schematic]::[bus-ripper-rotation](Configuration-Settings#user-content-bus-ripper-rotation)
+4  | bus-ripper-size              | [schematic]::[bus-ripper-size](Configuration-Settings#user-content-bus-ripper-size)
+5  | bus-ripper-type              | [schematic]::[bus-ripper-type](Configuration-Settings#user-content-bus-ripper-type)
+6  | continue-component-place     | [schematic.gui]::[continue-component-place](Configuration-Settings#user-content-continue-component-place)
+7  | default-titleblock           | [schematic.gui]::[default-titleblock](Configuration-Settings#user-content-default-titleblock)
+8  | dots-grid-dot-size           | [schematic.gui]::[dots-grid-dot-size](Configuration-Settings#user-content-dots-grid-dot-size)
+9  | dots-grid-fixed-threshold    | [schematic.gui]::[dots-grid-fixed-threshold](Configuration-Settings#user-content-dots-grid-fixed-threshold)
+10 | dots-grid-mode               | [schematic.gui]::[dots-grid-mode](Configuration-Settings#user-content-dots-grid-mode)
+11 | draw-grips                   | [schematic.gui]::[draw-grips](Configuration-Settings#user-content-draw-grips)
+12 | embed-components             | [schematic.gui]::[embed-components](Configuration-Settings#user-content-embed-components)
+13 | enforce-hierarchy            | [schematic.gui]::[enforce-hierarchy](Configuration-Settings#user-content-enforce-hierarchy)
+14 | fast-mousepan                | [schematic.gui]::[fast-mousepan](Configuration-Settings#user-content-fast-mousepan)
+15 | file-preview                 | [schematic.gui]::[file-preview](Configuration-Settings#user-content-file-preview)
+16 | force-boundingbox            | [schematic.gui]::[force-boundingbox](Configuration-Settings#user-content-force-boundingbox)
+17 | grid-mode                    | [schematic.gui]::[grid-mode](Configuration-Settings#user-content-grid-mode)
+18 | handleboxes                  | [schematic.gui]::[handleboxes](Configuration-Settings#user-content-handleboxes)
+19 | keyboardpan-gain             | [schematic.gui]::[keyboardpan-gain](Configuration-Settings#user-content-keyboardpan-gain)
+20 | log-window                   | [schematic]::[log-window](Configuration-Settings#user-content-log-window)
+21 | logging                      | [schematic]::[logging](Configuration-Settings#user-content-logging)
+22 | magnetic-net-mode            | [schematic.gui]::[magnetic-net-mode](Configuration-Settings#user-content-magnetic-net-mode)
+23 | mesh-grid-display-threshold  | [schematic.gui]::[mesh-grid-display-threshold](Configuration-Settings#user-content-mesh-grid-display-threshold)
+24 | middle-button                | [schematic.gui]::[middle-button](Configuration-Settings#user-content-middle-button)
+25 | mousepan-gain                | [schematic.gui]::[mousepan-gain](Configuration-Settings#user-content-mousepan-gain)
+26 | net-consolidate              | [schematic]::[net-consolidate](Configuration-Settings#user-content-net-consolidate)
+27 | net-direction-mode           | [schematic.gui]::[net-direction-mode](Configuration-Settings#user-content-net-direction-mode)
+28 | net-selection-mode           | [schematic.gui]::[net-selection-mode](Configuration-Settings#user-content-net-selection-mode)
+29 | netconn-rubberband           | [schematic.gui]::[netconn-rubberband](Configuration-Settings#user-content-netconn-rubberband)
+30 | scroll-wheel                 | [schematic.gui]::[scroll-wheel](Configuration-Settings#user-content-scroll-wheel)
+31 | scrollbars                   | [schematic.gui]::[scrollbars](Configuration-Settings#user-content-scrollbars)
+32 | scrollpan-steps              | [schematic.gui]::[scrollpan-steps](Configuration-Settings#user-content-scrollpan-steps)
+33 | select-slack-pixels          | [schematic.gui]::[select-slack-pixels](Configuration-Settings#user-content-select-slack-pixels)
+34 | snap-size                    | [schematic.gui]::[snap-size](Configuration-Settings#user-content-snap-size)
+35 | text-caps-style              | [schematic.gui]::[text-caps-style](Configuration-Settings#user-content-text-caps-style)
+36 | text-size                    | [schematic.gui]::[text-size](Configuration-Settings#user-content-text-size)
+37 | third-button                 | [schematic.gui]::[third-button](Configuration-Settings#user-content-third-button)
+38 | third-button-cancel          | [schematic.gui]::[third-button-cancel](Configuration-Settings#user-content-third-button-cancel)
+39 | toolbars                     | [schematic.gui]::[toolbars](Configuration-Settings#user-content-toolbars)
+40 | undo-control                 | [schematic.undo]::[undo-control](Configuration-Settings#user-content-undo-control)
+41 | undo-levels                  | [schematic.undo]::[undo-levels](Configuration-Settings#user-content-undo-levels)
+42 | undo-panzoom                 | [schematic.undo]::[undo-panzoom](Configuration-Settings#user-content-undo-panzoom)
+43 | undo-type                    | [schematic.undo]::[undo-type](Configuration-Settings#user-content-undo-type)
+44 | warp-cursor                  | [schematic.gui]::[warp-cursor](Configuration-Settings#user-content-warp-cursor)
+45 | zoom-gain                    | [schematic.gui]::[zoom-gain](Configuration-Settings#user-content-zoom-gain)
+46 | zoom-with-pan                | [schematic.gui]::[zoom-with-pan](Configuration-Settings#user-content-zoom-with-pan)
 
 
 

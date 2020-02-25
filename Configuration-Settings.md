@@ -216,51 +216,51 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `true`
   * Whether to restore main window's size and position on startup.
 
-* `draw-grips` **[ 1.9.10 ]**
+* <a id="draw-grips"></a>`draw-grips` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the editing grips are drawn when selecting objects.
 
-* `toolbars` **[ 1.9.10 ]**
+* <a id="toolbars"></a>`toolbars` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the toolbars are visible or not.
 
-* `scrollbars` **[ 1.9.10 ]**
+* <a id="scrollbars"></a>`scrollbars` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the scrollbars are visible or not.
 
-* `handleboxes` **[ 1.9.10 ]**
+* <a id="handleboxes"></a>`handleboxes` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the handleboxes for the menu and toolbars are visible or not.
 
-* `zoom-with-pan` **[ 1.9.10 ]**
+* <a id="zoom-with-pan"></a>`zoom-with-pan` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Sets the zoom functions to pan the display and then zoom.
 
-* `fast-mousepan` **[ 1.9.10 ]**
+* <a id="fast-mousepan"></a>`fast-mousepan` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
   * Controls if text is drawn properly or if a simplified version (a text
     string bounding box) is drawn during mouse pan. Drawing a simple
     box speeds up mousepan a lot for big schematics.
 
-* `continue-component-place` **[ 1.9.10 ]**
+* <a id="continue-component-place"></a>`continue-component-place` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls the behavior of the "Select Component..." dialog.
     Allows to place multiple instances of a component
     without having to press the "Apply" button each time.
 
-* `file-preview` **[ 1.9.10 ]**
+* <a id="file-preview"></a>`file-preview` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the preview area in the File Open/Save As dialog boxes is enabled.
 
-* `enforce-hierarchy` **[ 1.9.10 ]**
+* <a id="enforce-hierarchy"></a>`enforce-hierarchy` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the movement between hierarchy levels of the same
@@ -269,81 +269,81 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     move between hierarchy levels.
     Otherwise, the user sees all the hierarchy levels as being flat.
 
-* `third-button-cancel` **[ 1.9.10 ]**
+* <a id="third-button-cancel"></a>`third-button-cancel` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the third mouse button cancels draw actions
     such as placing of a component or drawing of a primitive.
 
-* `warp-cursor` **[ 1.9.10 ]**
+* <a id="warp-cursor"></a>`warp-cursor` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
   * Controls if the cursor is warped (moved) when you zoom in and out.
 
-* `force-boundingbox` **[ 1.9.10 ]**
+* <a id="force-boundingbox"></a>`force-boundingbox` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
   * Controls if the entire bounding box of a symbol is used when figuring out
     which end of the pin is considered the active port.
     This option is for backward compatibility with old schematic file format.
 
-* `net-direction-mode` **[ 1.9.10 ]**
+* <a id="net-direction-mode"></a>`net-direction-mode` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Guess the best continuation direction of an L-shape net when adding a net.
 
-* `embed-components` **[ 1.9.10 ]**
+* <a id="embed-components"></a>`embed-components` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
   * Determines if the newly placed components are embedded in the schematic.
 
-* `netconn-rubberband` **[ 1.9.10 ]**
+* <a id="netconn-rubberband"></a>`netconn-rubberband` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Maintain net connections when you move a connected component or net.
 
-* `magnetic-net-mode` **[ 1.9.10 ]**
+* <a id="magnetic-net-mode"></a>`magnetic-net-mode` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Whether to mark a possible connection that is close to the current
     cursor position when drawing a net.
 
-* `zoom-gain` **[ 1.9.10 ]**
+* <a id="zoom-gain"></a>`zoom-gain` **[ 1.9.10 ]**
   * type: int
   * default value: 20
   * The percentage size increase/decrease when zooming in/out with the
     mouse wheel. Negative values reverses the direction.
 
-* `mousepan-gain` **[ 1.9.10 ]**
+* <a id="mousepan-gain"></a>`mousepan-gain` **[ 1.9.10 ]**
   * type: int
   * default value: 1
   * Controls how much the display pans when using mouse. A larger value
     provides greater pan distance when moving the mouse.
 
-* `keyboardpan-gain` **[ 1.9.10 ]**
+* <a id="keyboardpan-gain"></a>`keyboardpan-gain` **[ 1.9.10 ]**
   * type: int
   * default value: 20
   * Controls how much the display pans when using the keyboard keys.
     A larger value provides greater pan distance.
 
-* `select-slack-pixels` **[ 1.9.10 ]**
+* <a id="select-slack-pixels"></a>`select-slack-pixels` **[ 1.9.10 ]**
   * type: int
   * default value: 10
   * Controls how many pixels around an object can still be clicked
     as part of that object. A larger value gives greater ease in
     selecting small, or narrow objects.
 
-* `text-size` **[ 1.9.10 ]**
+* <a id="text-size"></a>`text-size` **[ 1.9.10 ]**
   * type: int
   * default value: 10
   * Sets the default text size.
 
-* `snap-size` **[ 1.9.10 ]**
+* <a id="snap-size"></a>`snap-size` **[ 2.9.10 ]**
   * type: int
   * default value: 10
   * Sets the default grid spacing.
 
-* `scrollpan-steps` **[ 1.9.10 ]**
+* <a id="scrollpan-steps"></a>`scrollpan-steps` **[ 1.9.10 ]**
   * type: int
   * default value: 8
   * Controls the number of scroll pan events required to traverse
@@ -351,12 +351,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     are required to pan across the viewed area and giving finer
     control over positioning.
 
-* `dots-grid-dot-size` **[ 1.9.10 ]**
+* <a id="dots-grid-dot-size"></a>`dots-grid-dot-size` **[ 1.9.10 ]**
   * type: int
   * default value: 1
   * Controls the size of the grid dots (in pixels) in the dots grid display.
 
-* `dots-grid-fixed-threshold` **[ 1.9.10 ]**
+* <a id="dots-grid-fixed-threshold"></a>`dots-grid-fixed-threshold` **[ 1.9.10 ]**
   * type: int
   * default value: 10
   * Specifies the minimum number of pixels for the grid to be displayed.
@@ -364,14 +364,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     cause the grid to be drawn denser). This option is only effective
     when the dots-grid-mode is set to "fixed".
 
-* `mesh-grid-display-threshold` **[ 1.9.10 ]**
+* <a id="mesh-grid-display-threshold"></a>`mesh-grid-display-threshold` **[ 1.9.10 ]**
   * type: int
   * default value: 3
   * Specifies the minimum line pitch for the grid to be displayed.
     Controls the maximum density of the displayed grid before the
     minor, then the major grid lines are switched off.
 
-* `action-feedback-mode` **[ 1.9.10 ]**
+* <a id="action-feedback-mode"></a>`action-feedback-mode` **[ 1.9.10 ]**
   * type: string
   * default value: `outline`
   * values: `outline`, `boundingbox`
@@ -380,13 +380,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     When set to "boundingbox", just a box surrounding objects
     is drawn, which is much faster. It may help with slow hardware.
 
-* `text-caps-style` **[ 1.9.10 ]**
+* <a id="text-caps-style"></a>`text-caps-style` **[ 1.9.10 ]**
   * type: string
   * default value: `both`
   * values: `both`, `lower`, `upper`
   * Sets the default caps style used for the input of text.
 
-* `middle-button` **[ 1.9.10 ]**
+* <a id="middle-button"></a>`middle-button` **[ 1.9.10 ]**
   * type: string
   * default value: `mousepan`
   * values: `mousepan`, `popup`, `action`, `stroke`, `repeat`
@@ -397,7 +397,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `stroke`: draw strokes
     * `repeat`: repeat the last command
 
-* `third-button` **[ 1.9.10 ]**
+* <a id="third-button"></a>`third-button` **[ 1.9.10 ]**
   * type: string
   * default value: `popup`
   * values: `popup`, `mousepan`
@@ -405,7 +405,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `popup`: display the popup menu
     * `mousepan`: mouse panning
 
-* `scroll-wheel` **[ 1.9.10 ]**
+* <a id="scroll-wheel"></a>`scroll-wheel` **[ 1.9.10 ]**
   * type: string
   * default value: `classic`
   * values: `classic`, `gtk`
@@ -415,13 +415,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `gtk`: vertical scroll,
      with `Shift` - horizontal scroll, with `Ctrl` - zoom in/out
 
-* `grid-mode` **[ 1.9.10 ]**
+* <a id="grid-mode"></a>`grid-mode` **[ 1.9.10 ]**
   * type: string
   * default value: `mesh`
   * values: `mesh`, `dots`, `none`
   * Sets the type of the grid.
 
-* `dots-grid-mode` **[ 1.9.10 ]**
+* <a id="dots-grid-mode"></a>`dots-grid-mode` **[ 1.9.10 ]**
   * type: string
   * default value: `variable`
   * values: `variable`, `fixed`
@@ -431,7 +431,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     represents the same number of units as the snap-spacing. You can
     control the density of the grid using the `dots-grid-fixed-threshold` option.
 
-* `net-selection-mode` **[ 1.9.10 ]**
+* <a id="net-selection-mode"></a>`net-selection-mode` **[ 1.9.10 ]**
   * type: string
   * default value: `enabled_net`
   * values: `enabled_net`, `enabled_all`, `disabled`
@@ -446,7 +446,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     * `disabled`:
       * mouse clicks just selects the clicked net
 
-* `default-titleblock` **[ 1.9.10 ]**
+* <a id="default-titleblock"></a>`default-titleblock` **[ 1.9.10 ]**
   * type: string
   * default value: `title-B.sym`
   * Symbol (usually, a title block) to be automatically added
@@ -509,12 +509,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
   * default value: `false`
   * Allow undo/redo operations to change pan and zoom.
 
-* `undo-control` **[ 1.9.10 ]**
+* <a id="undo-control"></a>`undo-control` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the undo is enabled or not.
 
-* `undo-type` **[ 1.9.10 ]**
+* <a id="undo-type"></a>`undo-type` **[ 1.9.10 ]**
   * type: string
   * default value: `disk`
   * values: `disk`, `memory`
@@ -523,12 +523,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     backups of the schematic written to disk as backups so you
     should never lose a schematic due to a crash.
 
-* `undo-levels` **[ 1.9.10 ]**
+* <a id="undo-levels"></a>`undo-levels` **[ 1.9.10 ]**
   * type: int
   * default value: 20
   * Determines the number of levels of undo.
 
-* `undo-panzoom` **[ 1.9.10 ]**
+* <a id="undo-panzoom"></a>`undo-panzoom` **[ 1.9.10 ]**
   * type: boolean
   * default value: `false`
   * Controls if pan or zoom commands are saved in the undo list.
@@ -609,12 +609,12 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 <a id="schematic"></a>`[schematic]` group **[ 1.9.10 ]**:
 
-* `bus-ripper-size` **[ 1.9.10 ]**
+* <a id="bus-ripper-size"></a>`bus-ripper-size` **[ 1.9.10 ]**
   * type: int
   * default value: 200
   * Sets the size of the auto bus rippers.
 
-* `bus-ripper-type` **[ 1.9.10 ]**
+* <a id="bus-ripper-type"></a>`bus-ripper-type` **[ 1.9.10 ]**
   * type: string
   * default value: `component`
   * values: `component`, `net`
@@ -627,14 +627,14 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     configuration key is set to "component". The symbol must exist in a
     component library.
 
-* `bus-ripper-rotation` **[ 1.9.10 ]**
+* <a id="bus-ripper-rotation"></a>`bus-ripper-rotation` **[ 1.9.10 ]**
   * type: string
   * default value: `non-symmetric`
   * values: `non-symmetric`, `symmetric`
   * This deals with how the
     bus ripper symbol is rotated when it is auto added to a schematic.
 
-* `net-consolidate` **[ 1.9.10 ]**
+* <a id="net-consolidate"></a>`net-consolidate` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Controls if the net consolidation code is used when schematics are read
@@ -642,19 +642,19 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     when things are being copied or moved yet). Net consolidation is the
     connection of nets which can be combined into one.
 
-* `logging` **[ 1.9.10 ]**
+* <a id="logging"></a>`logging` **[ 1.9.10 ]**
   * type: boolean
   * default value: `true`
   * Determines if the logging mechanism is enabled.
 
-* `log-window` **[ 1.9.10 ]**
+* <a id="log-window"></a>`log-window` **[ 1.9.10 ]**
   * type: string
   * default value: `later`
   * values: `later`, `startup`
   * Controls if the log window is shown when lepton-schematic is started up
     (`startup`), or not (`later`).
 
-* `auto-save-interval` **[ 1.9.10 ]**
+* <a id="auto-save-interval"></a>`auto-save-interval` **[ 1.9.10 ]**
   * type: int
   * default value: 120
   * Controls how often a backup copy is made, in seconds.
@@ -854,7 +854,4 @@ when it's invoked with the `export` command.
   * Size the output with specific dimensions. If the size is `"auto"`,
     select the size that best fits the drawing.
     This overrides the `paper` key (see the previous entry).
-
-
-
 
