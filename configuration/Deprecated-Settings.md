@@ -67,9 +67,9 @@ file (look for `define-rc-deprecated-config` entries there).
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
-14 | untitled-name                | [gschem]::[default-filename](Configuration-Settings#user-content-default-filename)
-15 | sort-component-library       | [gschem.library]::[sort](Configuration-Settings#user-content-sort)
-16 | component-dialog-attributes  | [gschem.library]::[component-attributes](Configuration-Settings#user-content-component-attributes)
-17 | print-orientation            | [gschem.printing]::[layout](Configuration-Settings#user-content-layout)
-18 | print-color                  | [gschem.printing]::[monochrome](Configuration-Settings#user-content-monochrome)
-19 | print-paper                  | [gschem.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
+1  | untitled-name                | [gschem]::[default-filename](Configuration-Settings#user-content-default-filename)
+2  | sort-component-library       | [gschem.library]::[sort](Configuration-Settings#user-content-sort)
+3  | component-dialog-attributes  | [gschem.library]::[component-attributes](Configuration-Settings#user-content-component-attributes)
+4  | print-orientation            | [gschem.printing]::[layout](Configuration-Settings#user-content-layout)
+5  | print-color                  | [gschem.printing]::[monochrome](Configuration-Settings#user-content-monochrome)
+6  | print-paper                  | [gschem.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
