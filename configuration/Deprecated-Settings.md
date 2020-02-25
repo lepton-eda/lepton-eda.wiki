@@ -63,8 +63,6 @@ file (look for `define-rc-deprecated-config` entries there).
 12 | unnamed-busname               | [gnetlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
 13 | unnamed-netname               | [gnetlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
 
-
-
 <a id="deprecated-gschemrc"></a>
 
 \# |  Old *gschemrc* file options | New options
@@ -75,3 +73,61 @@ file (look for `define-rc-deprecated-config` entries there).
 4  | print-paper                  | [gschem.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
 5  | sort-component-library       | [gschem.library]::[sort](Configuration-Settings#user-content-sort)
 6  | untitled-name                | [gschem]::[default-filename](Configuration-Settings#user-content-default-filename)
+
+The following *gschemrc* options will be deprecated
+in an upcoming Lepton EDA release (1.9.10):
+
+\# |  Old *gschemrc* file options | New options
+---|------------------------------|---------------------------------------------
+1  | action-feedback-mode         | [schematic.gui]::action-feedback-mode
+2  | auto-save-interval           | [schematic]::auto-save-interval
+3  | bus-ripper-rotation          | [schematic]::bus-ripper-rotation
+4  | bus-ripper-size              | [schematic]::bus-ripper-size
+5  | bus-ripper-type              | [schematic]::bus-ripper-type
+6  | continue-component-place     | [schematic.gui]::continue-component-place
+7  | default-titleblock           | [schematic.gui]::default-titleblock
+8  | dots-grid-dot-size           | [schematic.gui]::dots-grid-dot-size
+9  | dots-grid-fixed-threshold    | [schematic.gui]::dots-grid-fixed-threshold
+10 | dots-grid-mode               | [schematic.gui]::dots-grid-mode
+11 | draw-grips                   | [schematic.gui]::draw-grips
+12 | embed-components             | [schematic.gui]::embed-components
+13 | enforce-hierarchy            | [schematic.gui]::enforce-hierarchy
+14 | fast-mousepan                | [schematic.gui]::fast-mousepan
+15 | file-preview                 | [schematic.gui]::file-preview
+16 | force-boundingbox            | [schematic.gui]::force-boundingbox
+17 | grid-mode                    | [schematic.gui]::grid-mode
+18 | handleboxes                  | [schematic.gui]::handleboxes
+19 | keyboardpan-gain             | [schematic.gui]::keyboardpan-gain
+20 | log-window                   | [schematic]::log-window
+21 | logging                      | [schematic]::logging
+22 | magnetic-net-mode            | [schematic.gui]::magnetic-net-mode
+23 | mesh-grid-display-threshold  | [schematic.gui]::mesh-grid-display-threshold
+24 | middle-button                | [schematic.gui]::middle-button
+25 | mousepan-gain                | [schematic.gui]::mousepan-gain
+26 | net-consolidate              | [schematic]::net-consolidate
+27 | net-direction-mode           | [schematic.gui]::net-direction-mode
+28 | net-selection-mode           | [schematic.gui]::net-selection-mode
+29 | netconn-rubberband           | [schematic.gui]::netconn-rubberband
+30 | scroll-wheel                 | [schematic.gui]::scroll-wheel
+31 | scrollbars                   | [schematic.gui]::scrollbars
+32 | scrollpan-steps              | [schematic.gui]::scrollpan-steps
+33 | select-slack-pixels          | [schematic.gui]::select-slack-pixels
+34 | snap-size                    | [schematic.gui]::snap-size
+35 | text-caps-style              | [schematic.gui]::text-caps-style
+36 | text-size                    | [schematic.gui]::text-size
+37 | third-button                 | [schematic.gui]::third-button
+38 | third-button-cancel          | [schematic.gui]::third-button-cancel
+39 | toolbars                     | [schematic.gui]::toolbars
+40 | undo-control                 | [schematic.undo]::undo-control
+41 | undo-levels                  | [schematic.undo]::undo-levels
+42 | undo-panzoom                 | [schematic.undo]::undo-panzoom
+43 | undo-type                    | [schematic.undo]::undo-type
+44 | warp-cursor                  | [schematic.gui]::warp-cursor
+45 | zoom-gain                    | [schematic.gui]::zoom-gain
+46 | zoom-with-pan                | [schematic.gui]::zoom-with-pan
+
+
+
+
+
+
