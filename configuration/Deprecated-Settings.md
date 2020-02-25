@@ -21,16 +21,18 @@ refdes-attribute-separator=MYVALUE
 It means that the option you are trying to set in the *old-style*
 configuration file (e.g. in `gnetlistrc`, `gschemrc`) has been replaced
 by the new one, and it should be defined in one of the `*.conf`
-configuration files, as described [above](Configuration-Settings#user-content-overview).
+configuration files, as described in the
+[Overview](Configuration-Settings#user-content-overview) section.
 Old settings are still valid, but they will be removed in future
 releases, hence the warning.
 
 **Note:** if some option is present in both (new and old) configuration files,
 then the value from the old configuration file will take precedence.
 
-Deprecated settings can be found in the [geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/1.9.9-20191003/liblepton/scheme/geda-deprecated-config.scm) file (look for `define-rc-deprecated-config` entries there).
-Also, they are listed in the following tables (the new settings in the right
-column are shown in the form `[group_name]::key_name`):
+Deprecated settings are listed in the tables below (the new settings in the right
+column are shown in the form `[group_name]::key_name`).
+Also, they can be found in the [geda-deprecated-config.scm](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/scheme/geda-deprecated-config.scm)
+file (look for `define-rc-deprecated-config` entries there).
 
 <a id="deprecated-gnetlistrc"></a>
 
