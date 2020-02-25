@@ -11,39 +11,39 @@ https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
 ```
 
 ## Obsolete *gafrc* file options
-  1. postscript-prolog
-  2. world-size
-  3. bitmap-directory
+  1. bitmap-directory
+  2. postscript-prolog
+  3. world-size
 
 ## Obsolete *gnetlistrc* file options
   1. gnetlist-version
 
 ## Obsolete *gschemrc* file options
-  1.  output-capstyle
-  2.  output-color
-  3.  output-orientation
-  4.  output-type
-  5.  paper-size
-  6.  paper-sizes
-  7.  print-command
-  8.  setpagedevice-orientation
-  9.  setpagedevice-pagesize
+  1.  add-attribute-offset
+  2.  bus-style
+  3.  image-color
+  4.  image-size
+  5.  line-style
+  6.  log-window-type
+  7.  logging-destination
+  8.  net-endpoint-mode
+  9.  net-midpoint-mode
   10. net-style
-  11. bus-style
-  12. pin-style
-  13. line-style
-  14. net-endpoint-mode
-  15. net-midpoint-mode
-  16. object-clipping
-  17. text-origin-marker
-  18. text-display-zoomfactor
-  19. text-feedback
-  20. scrollbar-update
-  21. add-attribute-offset
-  22. logging-destination
-  23. log-window-type
-  24. raise-dialog-boxes-on-expose
-  25. image-size
-  26. image-color
+  11. object-clipping
+  12. output-capstyle
+  13. output-color
+  14. output-orientation
+  15. output-type
+  16. paper-size
+  17. paper-sizes
+  18. pin-style
+  19. print-command
+  20. raise-dialog-boxes-on-expose
+  21. scrollbar-update
+  22. setpagedevice-orientation
+  23. setpagedevice-pagesize
+  24. text-display-zoomfactor
+  25. text-feedback
+  26. text-origin-marker
   27. window-size
 
