@@ -1,8 +1,7 @@
 ## Introduction
 
-This document describes the [Lepton EDA](https://github.com/lepton-eda/lepton-eda) suite configuration system.
-<br />
-The information on this page is relevant to the latest version released ([1.9.9](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.9-20191003)).
+This document describes the [Lepton EDA](https://github.com/lepton-eda/lepton-eda)
+suite configuration system.
 <br />
 <br />
 Currently, there are two types of configuration files:
@@ -13,8 +12,9 @@ The work is underway to convert these to the new configuration system.
 using the `lepton-cli config` command.
 
 **NOTE:** In an upcoming Lepton EDA release (1.9.10) all the *gschemrc*
-options will be deprecated. New options are included in this document,
-they are marked with **[ 1.9.10 ]**.
+and many *gafrc* options will be deprecated.
+New options are included in this document, they are marked with
+<nobr>**[ 1.9.10 ]**</nobr>.
 
 
 
