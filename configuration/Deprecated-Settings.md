@@ -9,8 +9,8 @@ RC configuration functions will be removed in an upcoming Lepton EDA
 release. Please use .conf configuration files instead:
 https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings
 
-Put the following lines into the geda.conf file (in current directory)
-or geda-user.conf (in user's configuration directory, typically
+Put the following lines into the lepton.conf file (in current directory)
+or lepton-user.conf (in user's configuration directory, typically
 $HOME/.config/lepton-eda/), replacing MYVALUE with the desired
 option's value:
 
