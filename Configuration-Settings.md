@@ -71,7 +71,10 @@ Use the `lepton-upcfg` utility to upgrade your settings.
 * [dmn](https://github.com/graahnul-grom)'s lepton [page](https://graahnul-grom.github.io/)
 
 #### Utilities
-* GUI configuration utility: [lepton-conf](https://github.com/graahnul-grom/lepton-conf) ([screenshots](https://graahnul-grom.github.io/lepton-conf))
+* GUI configuration utility: [lepton-conf](https://github.com/graahnul-grom/lepton-conf) ([home page](https://graahnul-grom.github.io/lepton-conf)).
+`lepton-conf` now has the ability to work with both legacy (`geda*.conf`)
+and new (`lepton*.conf`) configuration files, which could be helpful in
+settings upgrade process.
 
 #### Other resources (outdated, but may be useful)
 * gaf (lepton-cli's old name) [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
