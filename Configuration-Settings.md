@@ -29,15 +29,15 @@ New options are included in this document, they are marked with
     * [[schematic.undo]](#user-content-schematic.undo)
     * [[schematic.log-window]](#user-content-schematic.log-window)
     * [[schematic.macro-widget]](#user-content-schematic.macro-widget)
-    * [[gschem]](#user-content-gschem)
-    * [[gschem.library]](#user-content-gschem.library)
-    * [[gschem.printing]](#user-content-gschem.printing)
+    * [[gschem]](#user-content-gschem) ([schematic] **[ 1.9.10 ]**)
+    * [[gschem.library]](#user-content-gschem.library) ([schematic.library] **[ 1.9.10 ]**)
+    * [[gschem.printing]](#user-content-gschem.printing) ([schematic.printing] **[ 1.9.10 ]**)
     * [[schematic]](#user-content-schematic)
     * [[schematic.backup]](#user-content-schematic.backup)
     * [[schematic.attrib]](#user-content-schematic.attrib) (former `gafrc` options)
   * [lepton-netlist](#user-content-2-lepton-netlist)
-    * [[gnetlist]](#user-content-gnetlist)
-    * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy)
+    * [[gnetlist]](#user-content-gnetlist) ([netlist] **[ 1.9.10 ]**)
+    * [[gnetlist.hierarchy]](#user-content-gnetlist.hierarchy) ([netlist.hierarchy] **[ 1.9.10 ]**)
   * [lepton-cli](#user-content-3-lepton-cli)
     * [[export]](#user-content-export)
 * [Deprecated settings](Deprecated-Settings#user-content-deprecated-settings)
@@ -559,7 +559,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     For example: `font=Monospace 12`
 
 
-<a id="gschem"></a>`[gschem]` group:
+<a id="gschem"></a>`[gschem]` (`[schematic]` **[ 1.9.10 ]**) group:
 
 * <a id="default-filename"></a>`default-filename`
   * type: string
@@ -568,7 +568,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     It is used to create filenames of the form `untitled_N.sch` where `N` is a number.
 
 
-<a id="gschem.library"></a>`[gschem.library]` group:
+<a id="gschem.library"></a>`[gschem.library]` (`[schematic.library]` **[ 1.9.10 ]**) group:
 
 * <a id="component-attributes"></a>`component-attributes`
   * type: string list
@@ -584,7 +584,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     Otherwise they are sorted in the order opposite to what they were added in.
 
 
-<a id="gschem.printing"></a>`[gschem.printing]` group:
+<a id="gschem.printing"></a>`[gschem.printing]` (`[schematic.printing]` **[ 1.9.10 ]**) group:
 
 * <a id="layout"></a>`layout`
   * type: string
@@ -718,7 +718,7 @@ to be set in `gafrc` files.
 
 ### 2. lepton-netlist
 
-<a id="gnetlist"></a>`[gnetlist]` group:
+<a id="gnetlist"></a>`[gnetlist]` (`[netlist]` **[ 1.9.10 ]**) group:
 
 * <a id="default-net-name"></a>`default-net-name`
   * type: string
@@ -741,7 +741,7 @@ to be set in `gafrc` files.
     conflict will be resolved using the chosen attribute.
 
 
-<a id="gnetlist.hierarchy"></a>`[gnetlist.hierarchy]` group:
+<a id="gnetlist.hierarchy"></a>`[gnetlist.hierarchy]` (`[netlist.hierarchy]` **[ 1.9.10 ]**) group:
 
 * <a id="traverse-hierarchy"></a>`traverse-hierarchy`
   * type: boolean
