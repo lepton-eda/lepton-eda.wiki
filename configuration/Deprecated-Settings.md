@@ -50,6 +50,8 @@ in an upcoming Lepton EDA release (1.9.10):
 
 <a id="deprecated-gnetlistrc"></a>
 
+The following *gnetlistrc* and *gschemrc* options are deprecated:
+
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
 1  | hierarchy-netattrib-mangle    | [netlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
