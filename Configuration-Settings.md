@@ -92,6 +92,7 @@ There are five configuration contexts:
 * `SYSTEM`
   * contains system-wide settings
   * configuration file: [`geda-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/geda-system.conf)
+    ([`lepton-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/lepton-system.conf) **[ 1.9.10 ]**)
   * configuration file location: `$PREFIX/share/lepton-eda/`
     (`$PREFIX` is the installation prefix, e.g. `/usr` or `/usr/local`)
   * parent context: `DEFAULT`
@@ -99,7 +100,7 @@ There are five configuration contexts:
 
 * `USER`
   * contains per-user settings
-  * configuration file: `geda-user.conf`
+  * configuration file: `geda-user.conf` (`lepton-user.conf` **[ 1.9.10 ]**)
   * configuration file location: `$XDG_CONFIG_HOME/lepton-eda/`
     (`$XDG_CONFIG_HOME` usually expands to `$HOME/.config`)
   * parent context: `SYSTEM`
@@ -107,7 +108,7 @@ There are five configuration contexts:
 
 * `PATH`
   * contains per-project (per-directory) settings
-  * configuration file: `geda.conf`
+  * configuration file: `geda.conf` (`lepton.conf` **[ 1.9.10 ]**)
   * configuration file location: current directory (or directory specified by `--project`)
   * parent context: `USER`
   * `lepton-cli config` option to access this context: `--project[=PATH]`
