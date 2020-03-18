@@ -14,7 +14,7 @@ or lepton-user.conf (in user's configuration directory, typically
 $HOME/.config/lepton-eda/), replacing MYVALUE with the desired
 option's value:
 
-[gnetlist.hierarchy]
+[netlist.hierarchy]
 refdes-attribute-separator=MYVALUE
 ```
 
@@ -52,30 +52,30 @@ in an upcoming Lepton EDA release (1.9.10):
 
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
-1  | hierarchy-netattrib-mangle    | [gnetlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
-2  | hierarchy-netattrib-order     | [gnetlist.hierarchy]::[net-attribute-order](Configuration-Settings#user-content-net-attribute-order)
-3  | hierarchy-netattrib-separator | [gnetlist.hierarchy]::[net-attribute-separator](Configuration-Settings#user-content-net-attribute-separator)
-4  | hierarchy-netname-mangle      | [gnetlist.hierarchy]::[mangle-netname-attribute](Configuration-Settings#user-content-mangle-netname-attribute)
-5  | hierarchy-netname-order       | [gnetlist.hierarchy]::[netname-attribute-order](Configuration-Settings#user-content-netname-attribute-order)
-6  | hierarchy-netname-separator   | [gnetlist.hierarchy]::[netname-attribute-separator](Configuration-Settings#user-content-netname-attribute-separator)
-7  | hierarchy-traversal           | [gnetlist.hierarchy]::[traverse-hierarchy](Configuration-Settings#user-content-traverse-hierarchy)
-8  | hierarchy-uref-mangle         | [gnetlist.hierarchy]::[mangle-refdes-attribute](Configuration-Settings#user-content-mangle-refdes-attribute)
-9  | hierarchy-uref-order          | [gnetlist.hierarchy]::[refdes-attribute-order](Configuration-Settings#user-content-refdes-attribute-order)
-10 | hierarchy-uref-separator      | [gnetlist.hierarchy]::[refdes-attribute-separator](Configuration-Settings#user-content-refdes-attribute-separator)
-11 | net-naming-priority           | [gnetlist]::[net-naming-priority](Configuration-Settings#user-content-net-naming-priority)
-12 | unnamed-busname               | [gnetlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
-13 | unnamed-netname               | [gnetlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
+1  | hierarchy-netattrib-mangle    | [netlist.hierarchy]::[mangle-net-attribute](Configuration-Settings#user-content-mangle-net-attribute)
+2  | hierarchy-netattrib-order     | [netlist.hierarchy]::[net-attribute-order](Configuration-Settings#user-content-net-attribute-order)
+3  | hierarchy-netattrib-separator | [netlist.hierarchy]::[net-attribute-separator](Configuration-Settings#user-content-net-attribute-separator)
+4  | hierarchy-netname-mangle      | [netlist.hierarchy]::[mangle-netname-attribute](Configuration-Settings#user-content-mangle-netname-attribute)
+5  | hierarchy-netname-order       | [netlist.hierarchy]::[netname-attribute-order](Configuration-Settings#user-content-netname-attribute-order)
+6  | hierarchy-netname-separator   | [netlist.hierarchy]::[netname-attribute-separator](Configuration-Settings#user-content-netname-attribute-separator)
+7  | hierarchy-traversal           | [netlist.hierarchy]::[traverse-hierarchy](Configuration-Settings#user-content-traverse-hierarchy)
+8  | hierarchy-uref-mangle         | [netlist.hierarchy]::[mangle-refdes-attribute](Configuration-Settings#user-content-mangle-refdes-attribute)
+9  | hierarchy-uref-order          | [netlist.hierarchy]::[refdes-attribute-order](Configuration-Settings#user-content-refdes-attribute-order)
+10 | hierarchy-uref-separator      | [netlist.hierarchy]::[refdes-attribute-separator](Configuration-Settings#user-content-refdes-attribute-separator)
+11 | net-naming-priority           | [netlist]::[net-naming-priority](Configuration-Settings#user-content-net-naming-priority)
+12 | unnamed-busname               | [netlist]::[default-bus-name](Configuration-Settings#user-content-default-bus-name)
+13 | unnamed-netname               | [netlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
 
 <a id="deprecated-gschemrc"></a>
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
-1  | component-dialog-attributes  | [gschem.library]::[component-attributes](Configuration-Settings#user-content-component-attributes)
-2  | print-color                  | [gschem.printing]::[monochrome](Configuration-Settings#user-content-monochrome)
-3  | print-orientation            | [gschem.printing]::[layout](Configuration-Settings#user-content-layout)
-4  | print-paper                  | [gschem.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
-5  | sort-component-library       | [gschem.library]::[sort](Configuration-Settings#user-content-sort)
-6  | untitled-name                | [gschem]::[default-filename](Configuration-Settings#user-content-default-filename)
+1  | component-dialog-attributes  | [schematic.library]::[component-attributes](Configuration-Settings#user-content-component-attributes)
+2  | print-color                  | [schematic.printing]::[monochrome](Configuration-Settings#user-content-monochrome)
+3  | print-orientation            | [schematic.printing]::[layout](Configuration-Settings#user-content-layout)
+4  | print-paper                  | [schematic.printing]::[paper](Configuration-Settings#user-content-gschem.printing-paper)
+5  | sort-component-library       | [schematic.library]::[sort](Configuration-Settings#user-content-sort)
+6  | untitled-name                | [schematic]::[default-filename](Configuration-Settings#user-content-default-filename)
 
 The following *gschemrc* options will be deprecated
 in an upcoming Lepton EDA release (1.9.10):
