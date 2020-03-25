@@ -7,6 +7,6 @@ These attributes have a value associated with them. An example of this would be 
 * [`View`](Gaw) the plot(s) in ngspice or gaw or some other viewer.
 * [`Refine`](Repeat) and repeat.
 
-The netlister is at the heart of this process. It reads the schematic and examines how the various components are connected and the value(s) of those components. The netlister than transforms those schematics into a form spice understands, a (netlist). I will proceed threw each of the above steps detailing the procedure. Please refer to the voltage doubler example in the repository. 
- 
+The netlister is at the heart of this process. It reads the schematic and examines how the various components are connected and the value(s) of those components. The netlister than transforms those schematics into a form spice understands, a (netlist). I will proceed threw each of the above steps detailing the procedure. Please refer to the voltage doubler example in the repository.
+
 * [`Go on to Create Schematic`](Schematics)
