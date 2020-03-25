@@ -17,6 +17,10 @@ Our *λεπτόν* to FOSS EDA world.
 ### Examples and Screenshots
 * [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots) [`Scheme scripting examples`](Scripting-examples)
 
+### User Guides and How-To's
+
+* [Lepton SPICE HowTo for beginners](spicehowto)
+
 ## Development
 
 * [`Roadmap`](Roadmap) [`Release Engineering`](Release-engineering)
@@ -25,7 +29,3 @@ Our *λεπτόν* to FOSS EDA world.
 * [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
 * [`Blueprints on gEDA's Launchpad page`](https://blueprints.launchpad.net/geda)
 
-
-## Spice HOwto
-
-* [Spice howto](spicehowto)
