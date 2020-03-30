@@ -12,6 +12,8 @@ To start the work on it, you have to:
 - complete the release: [[#announce-the-new-release][announce]] it in the communities we're
   participating today.
 
+After all, [[Coverity-Scan][update the coverity_scan branch]].
+
 * Prepare a new release
 ** Prepare the code
 The list of steps that are taken every time when creating a
