@@ -60,6 +60,7 @@ Use the `lepton-upcfg` utility to upgrade your settings.
 
 #### Documentation
 * lepton-cli [man page](https://graahnul-grom.github.io/ref-man/lepton-cli.html)
+* lepton-upcfg [man page](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
 * gschemrc [options](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for lepton-schematic (deprecated in **[ 1.9.10 ]**)
 * Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
 * Lepton EDA Scheme [reference manual](https://graahnul-grom.github.io/ref-scheme-api/index.html) - chapter 2.5: [configuration functions](https://graahnul-grom.github.io/ref-scheme-api/Configuration-functions.html)
