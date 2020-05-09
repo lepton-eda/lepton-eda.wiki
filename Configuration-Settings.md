@@ -477,6 +477,13 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     - Font selector
     - Color scheme editor
 
+* <a id="small-placeholders"></a>`small-placeholders` **[ 1.9.11 ]**
+  * type: boolean
+  * default value: `true`
+  * Draw either new (smaller) placeholders for missing schematic symbols
+    (`true`), or classic ones (giant red triangles with an exclamation mark
+    and two lines of text) if this option is set to `false`.
+
 
 <a id="schematic.tabs"></a>`[schematic.tabs]` group:
 
