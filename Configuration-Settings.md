@@ -463,6 +463,20 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
     when a new page is created. If you do not want to use a
     title block, set this option to an empty string.
 
+* <a id="use-toplevel-windows"></a>`use-toplevel-windows` **[ 1.9.11 ]**
+  * type: boolean
+  * default value: `false`
+  * When docking windows GUI is off, allow the following widgets to act
+    as top-level windows (do not stay on top of the main window):
+    - Object properties
+    - Text properties
+    - Options
+    - Log
+    - Find text results
+    - Page manager
+    - Font selector
+    - Color scheme editor
+
 
 <a id="schematic.tabs"></a>`[schematic.tabs]` group:
 
