@@ -5,4 +5,5 @@
 - [[FreeBSD][FreeBSD]]
 - [[Slackware][Slackware]]
 - [[Gentoo][Gentoo]]
+- [[Fedora][Fedora]]
 - [[OSX][OSX]]
