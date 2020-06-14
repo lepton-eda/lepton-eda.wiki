@@ -29,6 +29,7 @@ The directory for user configuration files is `$XDG_CONFIG_HOME/lepton-eda/`
 
 ## Table of contents
 * [Resources](#user-content-resources)
+* [Legacy configuration files still in use](#user-content-legacy-configuration-files-still-in-use)
 * [Overview of the new configuration system](#user-content-overview-of-the-new-configuration-system)
 * [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
   * [lepton-schematic](#user-content-1-lepton-schematic)
@@ -84,6 +85,69 @@ settings upgrade process.
 #### Other resources (outdated, but may be useful)
 * gaf (lepton-cli's old name) [wiki page](http://wiki.geda-project.org/geda:gaf_utility)
 * gschem [user guide](http://wiki.geda-project.org/geda:gschem_ug) - [configuring gschem](http://wiki.geda-project.org/geda:gschem_ug:config)
+
+
+
+## Legacy configuration files still in use
+
+### `gafrc`
+
+Configuration file used by various tools in the Lepton EDA suite.<br />
+Files named `gafrc` are read from `~/.config/lepton-eda/`
+(user configuration) and from a directory where you run the lepton-eda
+tools (configuration for current directory). Expressions in this file
+controls the following settings:
+
+- Component and source libraries. *Component libraries* is a list of
+  directories where Lepton will search for symbol files (`*.sym`).
+  *Source libraries* is a list of directories where Lepton will
+  search for *source files* (defined by the `source=` attribute)
+  used in hierarchical schematics.
+  - `( reset-component-library )`<br />
+    Clear the list of component libraries.
+  - `( reset-source-library )`<br />
+    Clear the list of source libraries.
+  - `( component-library PATH NAME )`<br />
+    Add the directory `PATH` to the list of component libraries
+    giving it a display name `NAME` which will be shown in the
+    "Add Component" dialog in `lepton-schematic`, for example:<br />
+    `( component-library "/home/dmn/sym" "MySymbols" )`<br />
+  - `( component-library-search PATH PREFIX )`<br />
+    Add the directory `PATH` recursively with all its sub-directories
+    to the list of component libraries. Directories added with this
+    command will be shown in the "Add Component" `lepton-schematic`
+    dialog prefixed with the string `PREFIX`, for example:<br />
+    `( component-library-search "/home/dmn/my-libs" "MyLibs::" )`
+- Color scheme used for exporting/printing by `lepton-cli export`
+  and `lepton-schematic`'s `File->Write Image...` (if "Image type"
+  is set to PDF) and `File->Print...` main menu commands.
+  - `( primitive-load FILE )`<br />
+    Load a color scheme from file `FILE`, for example:<br />
+    `( primitive-load "/usr/share/lepton-eda/print-colormap-darkbg" )`
+
+### `gschemrc`
+
+Configuration file for `lepton-schematic` schematic editor.<br />
+Files named `gschemrc` are read from `~/.config/lepton-eda/`
+(user configuration) and from a directory where you run
+`lepton-schematic` (configuration for current directory).
+Expressions in this file controls the following settings:
+
+- Color scheme used to draw schematics.
+  - `( primitive-load FILE )`<br />
+    Load a color scheme from file `FILE`, for example:<br />
+    `( primitive-load "/usr/share/lepton-eda/gschem-colormap-bw" )`
+
+- Custom keyboard shortcuts.
+  - `( global-set-key KEY ACTION )`<br />
+    Assign key combination `KEY` to action `ACTION`, for example:<br />
+    `( global-set-key "<Control><Shift>N" '&file-new-window )`<br />
+    `( global-set-key "A A" '&add-attribute )`<br />
+    Other actions and shortcut definitions can be found in the
+    [menu.scm](https://github.com/lepton-eda/lepton-eda/blob/1.9.11-20200604/schematic/scheme/conf/schematic/menu.scm)
+    and
+    [keys.scm](https://github.com/lepton-eda/lepton-eda/blob/1.9.11-20200604/schematic/scheme/conf/schematic/keys.scm)
+    files.
 
 
 
