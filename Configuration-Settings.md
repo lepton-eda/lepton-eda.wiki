@@ -29,7 +29,7 @@ The directory for user configuration files is `$XDG_CONFIG_HOME/lepton-eda/`
 
 ## Table of contents
 * [Resources](#user-content-resources)
-* [Overview](#user-content-overview)
+* [Overview of the new configuration system](#user-content-overview-of-the-new-configuration-system)
 * [Configuration settings for tools in the Lepton EDA suite](#user-content-configuration-settings-for-tools-in-the-lepton-eda-suite)
   * [lepton-schematic](#user-content-1-lepton-schematic)
     * [[schematic.gui]](#user-content-schematic.gui)
@@ -87,9 +87,7 @@ settings upgrade process.
 
 
 
-## Overview
-
-Below is a simplified description of how to work with new configuration system.
+## Overview of the new configuration system
 
 Configuration parameters are always evaluated within a *configuration
 context*.  Each context is associated with a configuration file
