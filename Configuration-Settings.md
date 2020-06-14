@@ -130,6 +130,8 @@ controls the following settings:
     command will be shown in the "Add Component" `lepton-schematic`
     dialog prefixed with the string `PREFIX`, for example:<br />
     `( component-library-search "/home/dmn/my-libs" "MyLibs::" )`
+  - `( source-library PATH )`<br />
+    Add the directory `PATH` to the list of source libraries.
 - Color scheme used for exporting/printing by `lepton-cli export`
   and `lepton-schematic`'s `File->Write Image...` (if "Image type"
   is set to PDF) and `File->Print...` main menu commands.
