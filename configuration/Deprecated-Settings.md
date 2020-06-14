@@ -36,8 +36,7 @@ file (look for `define-rc-deprecated-config` entries there).
 
 <a id="deprecated-gafrc"></a>
 
-The following *gafrc* options will be deprecated
-in an upcoming Lepton EDA release (1.9.10):
+The following *gafrc* options are deprecated starting with Lepton EDA release 1.9.10:
 
 \# | Old *gafrc* file options  | New options
 ---|---------------------------|--------------------------------------
@@ -79,8 +78,7 @@ The following *gnetlistrc* and *gschemrc* options are deprecated:
 5  | sort-component-library       | [schematic.library]::[sort](Configuration-Settings#user-content-sort)
 6  | untitled-name                | [schematic]::[default-filename](Configuration-Settings#user-content-default-filename)
 
-The following *gschemrc* options will be deprecated
-in an upcoming Lepton EDA release (1.9.10):
+The following *gschemrc* options are deprecated starting with Lepton EDA release 1.9.10:
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|---------------------------------------------
