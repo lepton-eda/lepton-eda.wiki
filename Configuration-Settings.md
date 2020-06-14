@@ -18,6 +18,8 @@ configuration file are named `lepton.conf`, `lepton-user.conf` and
 `lepton-system.conf`, respectively.
 Use the [lepton-upcfg](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
 utility to upgrade your settings stored in `geda*.conf` files.
+The directory for user configuration files is `$XDG_CONFIG_HOME/lepton-eda/`
+(usually, `~/.config/lepton-eda/`), `~/.gEDA/` is not used anymore.
 
 **NOTE 2:** Recently added options and groups of options may be marked with
 **[ release ]**, designating their introduction in the specified Lepton EDA
