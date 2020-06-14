@@ -178,36 +178,39 @@ There are five configuration contexts:
 
 * `SYSTEM`
   * contains system-wide settings
-  * configuration file: [`geda-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/geda-system.conf)
-    ([`lepton-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/lepton-system.conf) **[ 1.9.10 ]**)
+  * configuration file:
+    [`lepton-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/lepton-system.conf)
+    **[ 1.9.10 ]** (former
+    [`geda-system.conf`](https://github.com/lepton-eda/lepton-eda/blob/master/liblepton/lib/geda-system.conf)
+    )
   * configuration file location: `$PREFIX/share/lepton-eda/`
     (`$PREFIX` is the installation prefix, e.g. `/usr` or `/usr/local`)
   * parent context: `DEFAULT`
-  * `lepton-cli config` option to access this context: `--system`
+  * `lepton-cli config` option to access this context: `--system` (`-s`)
 
 * `USER`
   * contains per-user settings
-  * configuration file: `geda-user.conf` (`lepton-user.conf` **[ 1.9.10 ]**)
+  * configuration file: `lepton-user.conf` **[ 1.9.10 ]** (former `geda-user.conf`)
   * configuration file location: `$XDG_CONFIG_HOME/lepton-eda/`
-    (`$XDG_CONFIG_HOME` usually expands to `$HOME/.config`)
+    (usually, `~/.config/lepton-eda/`)
   * parent context: `SYSTEM`
-  * `lepton-cli config` option to access this context: `--user`
+  * `lepton-cli config` option to access this context: `--user` (`-u`)
 
 * `PATH`
   * contains per-project (per-directory) settings
-  * configuration file: `geda.conf` (`lepton.conf` **[ 1.9.10 ]**)
+  * configuration file: `lepton.conf` **[ 1.9.10 ]** (former `geda.conf`)
   * configuration file location: current directory (or directory specified by `--project`)
   * parent context: `USER`
-  * `lepton-cli config` option to access this context: `--project[=PATH]`
+  * `lepton-cli config` option to access this context: `--project[=PATH]` (`-p`)
 
 * `CACHE`
   * contains program-specific settings (dialog geometry, command history, etc.;
     normally, you do not use it directly)
   * configuration file: `gui.conf`
   * configuration file location: `$XDG_CACHE_HOME/lepton-eda/`
-    (`$XDG_CACHE_HOME` usually expands to `$HOME/.cache`)
+    (usually, `~/.cache/lepton-eda/`)
   * parent context: none
-  * `lepton-cli config` option to access this context: `--cache`
+  * `lepton-cli config` option to access this context: `--cache` (`-c`)
 
 
 *Context inheritance* means that if particular configuration parameter
