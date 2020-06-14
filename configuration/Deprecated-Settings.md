@@ -49,7 +49,7 @@ The following *gafrc* options are deprecated starting with Lepton EDA release 1.
 
 <a id="deprecated-gnetlistrc"></a>
 
-The following *gnetlistrc* and *gschemrc* options are deprecated:
+The following *gnetlistrc* options are deprecated:
 
 \# | Old *gnetlistrc* file options | New options
 ---|-------------------------------|----------------------------------------------------------------------------------
@@ -68,6 +68,8 @@ The following *gnetlistrc* and *gschemrc* options are deprecated:
 13 | unnamed-netname               | [netlist]::[default-net-name](Configuration-Settings#user-content-default-net-name)
 
 <a id="deprecated-gschemrc"></a>
+
+The following *gschemrc* options are deprecated:
 
 \# |  Old *gschemrc* file options | New options
 ---|------------------------------|----------------------------------------------------------------
