@@ -15,15 +15,13 @@ using the `lepton-cli config` command.
 **[ release ]**, designating their introduction in the specified Lepton EDA
 *release*, for example: **[ 1.9.10 ]** => available since Lepton EDA 1.9.10.
 
-In an upcoming Lepton EDA release (1.9.10) all the *gschemrc*
-and many *gafrc* options will be deprecated. Some configuration groups will
-be renamed. New and renamed options are marked with **[ 1.9.10 ]**.
-
-**NOTE 2:** An upcoming Lepton EDA release (1.9.10) will no longer use
-legacy names for its configuration files (`geda.conf`, `geda-user.conf`,
-`geda-system.conf`). Settings will be read from the `lepton.conf`,
-`lepton-user.conf`, and `lepton-system.conf` files, respectively.
-Use the `lepton-upcfg` utility to upgrade your settings.
+**NOTE 2:** In Lepton EDA 1.9.10 most of the *gafrc* and *gschemrc*
+options are deprecated. Legacy names for configuration files are no longer
+used: instead of `geda.conf`, `geda-user.conf` and `geda-system.conf`,
+configuration file are named `lepton.conf`, `lepton-user.conf` and
+`lepton-system.conf`, respectively.
+Use the [lepton-upcfg](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
+utility to upgrade your settings stored in `geda*.conf` files.
 
 
 
