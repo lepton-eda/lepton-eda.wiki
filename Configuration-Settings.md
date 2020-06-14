@@ -11,17 +11,17 @@ The work is underway to convert these to the new configuration system.
   2. New settings are stored in `*.conf` ini-like text files and can be accessed
 using the `lepton-cli config` command.
 
-**NOTE 1:** Recently added options and groups of options may be marked with
-**[ release ]**, designating their introduction in the specified Lepton EDA
-*release*, for example: **[ 1.9.10 ]** => available since Lepton EDA 1.9.10.
-
-**NOTE 2:** In Lepton EDA 1.9.10 most of the *gafrc* and *gschemrc*
+**NOTE 1:** In Lepton EDA 1.9.10 most of the *gafrc* and *gschemrc*
 options are deprecated. Legacy names for configuration files are no longer
 used: instead of `geda.conf`, `geda-user.conf` and `geda-system.conf`,
 configuration file are named `lepton.conf`, `lepton-user.conf` and
 `lepton-system.conf`, respectively.
 Use the [lepton-upcfg](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
 utility to upgrade your settings stored in `geda*.conf` files.
+
+**NOTE 2:** Recently added options and groups of options may be marked with
+**[ release ]**, designating their introduction in the specified Lepton EDA
+*release*, for example: **[ 1.9.10 ]** => available since Lepton EDA 1.9.10.
 
 
 
