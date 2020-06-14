@@ -18,6 +18,9 @@ Starting with Lepton EDA release
 most of the *gafrc* and *gschemrc* options are
 [deprecated](Deprecated-Settings#user-content-deprecated-settings)
 and replaced with new configuration parameters.<br />
+[All](https://github.com/graahnul-grom/lepton-eda/wiki/Deprecated-Settings#user-content-deprecated-gnetlistrc)
+the *gnetlistrc* options are deprecated. Please stop using this
+legacy configuration file.<br />
 Legacy names for configuration files are no longer
 used: instead of `geda.conf`, `geda-user.conf` and `geda-system.conf`,
 configuration files are named `lepton.conf`, `lepton-user.conf` and
