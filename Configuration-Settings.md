@@ -14,21 +14,22 @@ using the `lepton-cli config` command.
 
 **Important:**<br />
 Starting with Lepton EDA release
-[1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319)
-most of the *gafrc* and *gschemrc* options are
+[1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319):
+- Most of the *gafrc* and *gschemrc* options are
 [deprecated](Deprecated-Settings#user-content-deprecated-settings)
-and replaced with new configuration parameters.<br />
-[All](https://github.com/graahnul-grom/lepton-eda/wiki/Deprecated-Settings#user-content-deprecated-gnetlistrc)
-the *gnetlistrc* options are deprecated. Please stop using this
-legacy configuration file.<br />
-Legacy names for configuration files are no longer
+and replaced with new configuration parameters.
+- All the
+[*gnetlistrc* options](https://github.com/graahnul-grom/lepton-eda/wiki/Deprecated-Settings#user-content-deprecated-gnetlistrc)
+are deprecated. Please stop using this legacy configuration file.
+- Legacy names for configuration files are no longer
 used: instead of `geda.conf`, `geda-user.conf` and `geda-system.conf`,
 configuration files are named `lepton.conf`, `lepton-user.conf` and
 `lepton-system.conf`, respectively.
-Use the [lepton-upcfg(1)](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
-utility to upgrade your settings stored in `geda*.conf` files.<br />
-The directory for user configuration files is `$XDG_CONFIG_HOME/lepton-eda/`
-(usually, `~/.config/lepton-eda/`), `~/.gEDA/` directory is not used anymore.
+The [lepton-upcfg(1)](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
+utility can upgrade your settings stored in `geda*.conf` files.
+- The directory for user configuration files is `$XDG_CONFIG_HOME/lepton-eda/`
+(usually, `~/.config/lepton-eda/`).
+- The directory `~/.gEDA/` is not used anymore.
 
 **Note:** Recently added options and groups of options may be marked with
 **[ release ]**, designating their introduction in the specified Lepton EDA
