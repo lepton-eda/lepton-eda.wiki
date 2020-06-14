@@ -6,15 +6,16 @@ suite configuration system.
 <br />
 Currently, there are two types of configuration files:
   1. Traditionally, Lepton EDA and gEDA settings were stored as Scheme source code
-files, and some of them are still in use: `gafrc` and `gschemrc`.
-The work is underway to convert these to the new configuration system.
+files, and some of them are still in use: `gafrc` and `gschemrc`
+([see below](#user-content-legacy-configuration-files-still-in-use)).
+The work is underway to convert them to the new configuration system.
   2. New settings are stored in `*.conf` ini-like text files and can be accessed
 using the `lepton-cli config` command.
 
 **NOTE 1:** In Lepton EDA 1.9.10 most of the *gafrc* and *gschemrc*
 options are deprecated. Legacy names for configuration files are no longer
 used: instead of `geda.conf`, `geda-user.conf` and `geda-system.conf`,
-configuration file are named `lepton.conf`, `lepton-user.conf` and
+configuration files are named `lepton.conf`, `lepton-user.conf` and
 `lepton-system.conf`, respectively.
 Use the [lepton-upcfg](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
 utility to upgrade your settings stored in `geda*.conf` files.
