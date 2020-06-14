@@ -76,7 +76,6 @@ utility can upgrade your settings stored in `geda*.conf` files.
 #### Documentation
 * lepton-cli [man page](https://graahnul-grom.github.io/ref-man/lepton-cli.html)
 * lepton-upcfg [man page](https://graahnul-grom.github.io/ref-man/lepton-upcfg.html)
-* gschemrc [options](https://graahnul-grom.github.io/lepton-schematic-and-system-gschemrc.html) for lepton-schematic (deprecated in **[ 1.9.10 ]**)
 * Configuration system [specification](https://github.com/lepton-eda/lepton-eda/blob/master/docs/specifications/config-api.txt)
 * Lepton EDA Scheme [reference manual](https://graahnul-grom.github.io/ref-scheme-api/index.html) - chapter 2.5: [configuration functions](https://graahnul-grom.github.io/ref-scheme-api/Configuration-functions.html)
 
@@ -84,12 +83,15 @@ utility can upgrade your settings stored in `geda*.conf` files.
 * Lepton EDA [home page](https://github.com/lepton-eda/lepton-eda)
 * gitter.im [chat room](https://gitter.im/Lepton-EDA/Lobby): get in touch with Lepton EDA users and developers
 * gEDA [mailing lists](http://wiki.geda-project.org/geda:mailinglists)
-* [dmn](https://github.com/graahnul-grom)'s lepton [page](https://graahnul-grom.github.io/)
+* gEDA [wiki](http://wiki.geda-project.org)
+* dmn's [documentation, links and resources for Lepton EDA users and developers](https://graahnul-grom.github.io/) page
 
 #### Utilities
-* GUI configuration utility: [lepton-conf](https://github.com/graahnul-grom/lepton-conf) ([home page](https://graahnul-grom.github.io/lepton-conf)).
-`lepton-conf` now has the ability to work with both legacy (`geda*.conf`)
-and new (`lepton*.conf`) configuration files, which could be helpful in
+* GUI configuration utility:
+[lepton-conf](https://github.com/graahnul-grom/lepton-conf)
+([home page](https://graahnul-grom.github.io/lepton-conf)).
+`lepton-conf` has the ability to work with either legacy (`geda*.conf`)
+or new (`lepton*.conf`) configuration files, which could be helpful in
 settings upgrade process.
 
 #### Other resources (outdated, but may be useful)
