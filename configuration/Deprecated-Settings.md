@@ -22,7 +22,7 @@ It means that the option you are trying to set in the *old-style*
 configuration file (e.g. in `gnetlistrc`, `gschemrc`) has been replaced
 by the new one, and it should be defined in one of the `*.conf`
 configuration files, as described in the
-[Overview](Configuration-Settings#user-content-overview) section.
+[Overview](Configuration-Settings#user-content-overview-of-the-new-configuration-system) section.
 Old settings are still valid, but they will be removed in future
 releases, hence the warning.
 
