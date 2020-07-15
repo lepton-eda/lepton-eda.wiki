@@ -1,6 +1,23 @@
 Under `Cygwin`, it is recommended to use Lepton EDA [release 1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319)
 to avoid compilation problems possible with other versions.
 
+In short, after installing dependencies (see below), the build process
+boils down to the following commands, executed in the Lepton source directory.
+Run them in sequence, ignoring error messages issued by `make`:
+
+```
+./autogen.sh
+./configure --disable-nls
+make LDFLAGS="-no-undefined -lgio-2.0 -lgobject-2.0"
+make LDFLAGS="-no-undefined" install
+make LDFLAGS="-no-undefined -llepton -lleptonrenderer -lgio-2.0 -lgobject-2.0"
+make LDFLAGS="-no-undefined" install
+```
+
+After that, lepton-eda should be installed in `/usr/local/` and ready to use.
+<br />
+<br />
+
 
 Contributed by [@mario-giovinazzo](https://github.com/mario-giovinazzo).
 
