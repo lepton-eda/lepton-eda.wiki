@@ -1,3 +1,7 @@
+Under `Cygwin`, it is recommended to use Lepton EDA [release 1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319)
+to avoid compilation problems possible with other versions.
+
+
 Contributed by [@mario-giovinazzo](https://github.com/mario-giovinazzo).
 
 ## How to build lepton-eda on windows 64 bit under CYGWIN starting from zero.
