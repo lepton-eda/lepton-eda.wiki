@@ -3,7 +3,7 @@ to avoid compilation problems possible with other versions.
 
 In short, after installing dependencies (see below), the build process
 boils down to the following commands, executed in the Lepton source directory.
-Run them in sequence, ignoring error messages issued by `make`:
+Run them in sequence, **ignoring errors**:
 
 ```
 ./autogen.sh
