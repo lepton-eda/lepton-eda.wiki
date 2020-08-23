@@ -19,7 +19,7 @@ Our *λεπτόν* to FOSS EDA world.
 
 ### User Guides and How-To's
 
-* [Lepton SPICE HowTo for beginners](spicehowto)
+* [`Lepton SPICE HowTo for beginners`](spicehowto)
 
 ## Development
 
