@@ -21,6 +21,10 @@ Our *λεπτόν* to FOSS EDA world.
 
 * [`Lepton SPICE HowTo for beginners`](spicehowto)
 
+### Useful resources
+
+* [`Simulation`](Simulation)
+
 ## Development
 
 * [`Roadmap`](Roadmap) [`Release Engineering`](Release-engineering) [`Coverity Scan`](Coverity-Scan)
