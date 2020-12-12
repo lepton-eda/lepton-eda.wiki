@@ -1,9 +1,42 @@
-Under `Cygwin`, it is recommended to use Lepton EDA [release 1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319)
-to avoid compilation problems possible with other versions.
+The latest Lepton EDA [release 1.9.13](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.13-20201211)
+can easily be built and installed under `Cygwin`.
+<br />
+Please note that `lepton-attrib`, the batch attribute editor,
+now depends on the `gtkextra` library. Though there is no
+readily available package in `Cygwin` distribution, you can
+download the source code from http://gtkextra.sourceforge.net
+(version 3.0.0 or higher, current version is 3.3.4).
+Build and install it the usual way:
+`./configure --prefix=/usr/local && make && make install`.
+<br />
+Alternatively, you can disable building of `lepton-attrib`:
+pass the `--disable-attrib` command line option to the
+`lepton-eda` `configure` script.
 
-In short, after installing dependencies (see below), the build process
-boils down to the following commands, executed in the Lepton source directory.
-Run them in sequence, **ignoring errors**:
+After downloading and extracting the `lepton-eda` source archive
+and installing dependencies (see below), run the following commands:
+
+```
+./configure --prefix=/usr/local
+make LDFLAGS="-no-undefined -lgio-2.0 -lgobject-2.0"
+make LDFLAGS="-no-undefined" install
+```
+
+After that, the Lepton EDA suite should be installed in
+`/usr/local/` and ready to use.
+
+Please note that previous releases might not compile and/or
+work under `Cygwin` (except 1.9.10, you can find the
+instructions below). It is highly recommended to use the
+release 1.9.13.
+<br />
+<br />
+
+
+#### Build instructions for Lepton EDA [release 1.9.10](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.10-20200319).
+
+After installing dependencies, execute the following commands
+in the Lepton source directory. Run them in sequence, **ignoring errors**:
 
 ```
 ./autogen.sh
@@ -13,13 +46,13 @@ make LDFLAGS="-no-undefined" install
 make LDFLAGS="-no-undefined -llepton -lleptonrenderer -lgio-2.0 -lgobject-2.0"
 make LDFLAGS="-no-undefined" install
 ```
-
-After that, lepton-eda should be installed in `/usr/local/` and ready to use.
 <br />
 <br />
 
 
-Contributed by [@mario-giovinazzo](https://github.com/mario-giovinazzo).
+The original article,
+<br />
+contributed by [@mario-giovinazzo](https://github.com/mario-giovinazzo).
 
 ## How to build lepton-eda on windows 64 bit under CYGWIN starting from zero.
 
