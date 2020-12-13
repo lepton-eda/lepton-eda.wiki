@@ -790,7 +790,7 @@ $ lepton-cli config --project "schematic.gui" "font" "Monospace Regular"
 
 <a id="schematic.attrib"></a>`[schematic.attrib]` group **[ 1.9.10 ]**:
 
-The parameters in this group replaces the deprecated options used
+The first four parameters in this group replaces the deprecated options used
 to be set in `gafrc` files.
 
 * <a id="promote"></a>`promote` **[ 1.9.10 ]**
@@ -829,6 +829,41 @@ to be set in `gafrc` files.
     are enabled and this keyword is disabled, then component slotting
     will NOT work (and maybe other functions which depend on hidden
     attributes, since those attributes are deleted from memory)."*
+
+* <a id="symbol-attribs"></a>`symbol-attribs` **[ 1.9.12 ]**
+  * type: string list
+  * default value: `netname;footprint;value;refdes;source;model-name;
+                    model;net;device;numslots;slot;slotdef;graphical;
+                    description;documentation;symversion;comment;author;
+                    dist-license;use-license;file`
+  * The list specifies attributes presented in the `Add attribute` and
+    `Edit attribute` dialogs for symbols and nets. The attribute names
+    are case sensitive. The order of the names in the list determines
+    the order they are displayed.
+    <br />
+    **Note:** The attribute names from parent configuration contexts are
+    not inherited and will be overridden by the child context value.
+    If the user will specify, e.g., `foo;bar` here, only these two names
+    are displayed.
+    <br />
+    **Note:** For now the `symbol-attribs` and `pin-attribs` lists are
+    displayed together, but this may change in future.
+
+* <a id="pin-attribs"></a>`pin-attribs` **[ 1.9.12 ]**
+  * type: string list
+  * default value: `pinnumber;pinseq;pintype;pinlabel`
+  * The list specifies attributes presented in the `Add attribute` and
+    `Edit attribute` dialogs for pins. The attribute names
+    are case sensitive. The order of the names in the list determines
+    the order they are displayed.
+    <br />
+    **Note:** The attribute names from parent configuration contexts are
+    not inherited and will be overridden by the child context value.
+    If the user will specify, e.g., `foo;bar` here, only these two names
+    are displayed.
+    <br />
+    **Note:** For now the `symbol-attribs` and `pin-attribs` lists are
+    displayed together, but this may change in future.
 
 
 
