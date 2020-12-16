@@ -12,7 +12,7 @@ Our *λεπτόν* to FOSS EDA world.
 * [`Configuration Settings`](Configuration-Settings) [`Lepton Attributes`](Attributes)
 
 ### Portability
-* [`Debian`](Debian) [`Ubuntu`](Ubuntu) [`Cygwin`](Cygwin) [`FreeBSD`](FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`Fedora`](Fedora) [`OSX`](OSX)
+* [`Debian`](Debian) [`Ubuntu`](Ubuntu) [`Cygwin`](Cygwin) [`FreeBSD`](FreeBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`Fedora`](Fedora) [`Arch`](Arch) [`OSX`](OSX)
 
 ### Examples and Screenshots
 * [`Verilog example`](Verilog-example) [`Screenshots`](Screenshots) [`Scheme scripting examples`](Scripting-examples)
