@@ -3,7 +3,7 @@
 Lepton EDA Ubuntu packages are available starting with
 Ubuntu release 19.10 ("eoan").
 
-The latest Lepton EDA release (1.9.11) is available in
+Lepton EDA release 1.9.11 is available in
 Ubuntu 20.10 ("groovy").
 
 Users of Ubuntu 20.04 ("focal") LTS (Long Term Support) are
