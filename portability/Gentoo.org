@@ -2,3 +2,7 @@
 
 It has been reported in [[https://github.com/lepton-eda/lepton-eda/issues/358][#358]] that Lepton EDA successfully builds
 and works on Gentoo systems.
+
+Dominique Michel (@domichel) maintains the ebuild repository [[https://github.com/domichel/GenCool][GenCool]],
+which includes Lepton EDA: [[https://github.com/domichel/GenCool/tree/master/sci-electronics/lepton-eda][sci-electronics/lepton-eda]].
+
