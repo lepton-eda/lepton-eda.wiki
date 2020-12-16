@@ -7,4 +7,5 @@
 - [[Slackware][Slackware]]
 - [[Gentoo][Gentoo]]
 - [[Fedora][Fedora]]
+- [[Arch][Arch]]
 - [[OSX][OSX]]
