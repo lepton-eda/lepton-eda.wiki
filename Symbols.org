@@ -28,3 +28,4 @@ Repositories on github (component libraries and related projects):
 - [[https://github.com/bgamari/skeleton-geda-project]]
 - [[https://github.com/IowaScaledEngineering/ise-symbols]]
 - [[https://github.com/erichVK5/KicadSymbolToGEDA]]
+- [[https://github.com/codeThatThinks/geda-better-symbols]]
