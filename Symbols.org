@@ -1,0 +1,30 @@
+* Component libraries
+
+Please add your links here or ask any member of the project to add
+the link to your library you would want to share with others here.
+
+- http://www.gedasymbols.org/ -- the main resource for gEDA
+  symbols. Please read the info on its main page for how to
+  contribute there.
+
+- [[https://git.gag.com/?a=project_list;pf=hw][Bdale Garbee's repository]]
+
+Repositories on github (component libraries and related projects):
+
+- https://github.com/miloh/geda-symbols
+- https://github.com/sconemad/gedalib
+- https://github.com/UncleRus/gsymbols
+- https://github.com/chujoii/geda-helper
+- https://github.com/freespace/geda-symbols
+- https://github.com/chicagoedt/gEDA_Symbols
+- https://github.com/wojciechk8/geda-sym
+- https://github.com/markrages/geda-ESP8266
+- https://github.com/jpmatsci/gEDA_symbols
+- https://github.com/rxdtxd/geda-gschem-symbols-rxdtxd
+- https://github.com/raphendyr/gEDA
+- https://github.com/stefanct/gedasymbols
+- https://github.com/psmay/psmay-gedasymbols
+- https://github.com/gerard5/gEDA-parts
+- https://github.com/bgamari/skeleton-geda-project
+- https://github.com/IowaScaledEngineering/ise-symbols
+- https://github.com/erichVK5/KicadSymbolToGEDA

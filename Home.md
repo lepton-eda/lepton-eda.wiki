@@ -23,7 +23,7 @@ Our *λεπτόν* to FOSS EDA world.
 
 ### Useful resources
 
-* [`Simulation`](Simulation)
+* [`Simulation`](Simulation) [`Component libraries`](Symbols)
 
 ## Development
 
