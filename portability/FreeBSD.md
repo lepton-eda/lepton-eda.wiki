@@ -3,7 +3,7 @@
 Lepton EDA is a part of the FreeBSD Ports Collection: [cad/lepton-eda](https://svnweb.freebsd.org/ports/head/cad/lepton-eda).
 <br />
 You can build it from the ports tree or install from packages.<br />
-Packages are available for FreeBSD 11, 12 and 13.0-CURRENT.<br />
+Packages are available for FreeBSD 11, 12, 13 (upcoming) and 14.0-CURRENT.<br />
 FreeBSD derivatives, [DragonFly BSD](https://www.dragonflybsd.org/)
 and [GhostBSD](https://ghostbsd.org), also<br />
 provide Lepton EDA packages.
