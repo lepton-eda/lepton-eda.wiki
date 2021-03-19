@@ -51,13 +51,29 @@ See also the <a href='https://graahnul-grom.github.io/cs/index.html'>Color Schem
 page at graahnul-grom.github.io.
 <br />
 <br />
-<img src='lepton_color_scheme_editor.png' />
 ![lepton_color_scheme_editor](screenshots/lepton_color_scheme_editor.png)
 <br />
 
 Let us slightly adjust the colors. I think it's much better now:
 <br />
-<img src='lepton_color_scheme_editor_2.png' />
 ![lepton_color_scheme_editor_2](screenshots/lepton_color_scheme_editor_2.png)
+<br />
+
+Font selector:
+Use <kbd>Options-&gt;Font..</kbd> to select a schematic font:
+click <kbd>Apply</kbd> to see the changes,
+permanently save them with <kbd>Save...</kbd>
+<br />
+Please note that a font size shown in the font
+selection dialog only affects the preview there.
+To set the font size adjust the <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-text-size'>
+schematic.gui::text-size</a> configuration parameter.
+<br />
+<br />
+![lepton_select_font](screenshots/lepton_select_font.png)
+<br />
+![lepton_select_font_2](screenshots/lepton_select_font_2.png)
+<br />
+![lepton_select_font_save_cfg](screenshots/lepton_select_font_save_cfg.png)
 <br />
 
