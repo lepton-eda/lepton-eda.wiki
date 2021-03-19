@@ -53,5 +53,11 @@ page at graahnul-grom.github.io.
 <br />
 <img src='lepton_color_scheme_editor.png' />
 ![lepton_color_scheme_editor](screenshots/lepton_color_scheme_editor.png)
+<br />
 
+Let us slightly adjust the colors. I think it's much better now:
+<br />
+<img src='lepton_color_scheme_editor_2.png' />
+![lepton_color_scheme_editor_2](screenshots/lepton_color_scheme_editor_2.png)
+<br />
 
