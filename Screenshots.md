@@ -33,6 +33,25 @@ Show opened schematic files. Examine parent/child relationship
 of hierarchical schematics, as well as schematics and symbols.
 Open and close pages, switch between them.
 <br />
-![lepton_add_component](screenshots/lepton_page_manager.png)
+![lepton_page_manager](screenshots/lepton_page_manager.png)
 <br />
+
+Color scheme editor:
+Design your own color scheme.
+<br />
+Choose the color you want to edit from the drop-down box,
+e.g. background, graphics or text.
+Whenever controls in the editor are adjusted, it is
+immediately reflected in the schematic.
+Save the color scheme and load it on startup from the
+<a href='https://graahnul-grom.github.io/ref-manual/lepton/gschemrc.html#gschemrc'>gschemrc</a>
+configuration file.
+<br />
+See also the <a href='https://graahnul-grom.github.io/cs/index.html'>Color Schemes</a>
+page at graahnul-grom.github.io.
+<br />
+<br />
+<img src='lepton_color_scheme_editor.png' />
+![lepton_color_scheme_editor](screenshots/lepton_color_scheme_editor.png)
+
 
