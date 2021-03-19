@@ -1,4 +1,4 @@
-The classic screenshot: lightning detector example schematic, dark color scheme:
+The classic screenshot: <a href='https://github.com/lepton-eda/lepton-eda/tree/master/examples/lightning_detector'>lightning detector</a> example schematic, dark color scheme:
 ![lepton_lightning_classic](screenshots/lepton_lightning_classic.png)
 
 lepton-schematic 1.9.8 under [CYGWIN](https://cygwin.com/) on Windows 7:
@@ -10,4 +10,12 @@ preview, a list of current component's attributes
 (configurable: <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-gschem.library'>schematic.library::component-attributes</a>).
 The "In Use" tab lists symbols already added to the schematic.
 ![lepton_add_component](screenshots/lepton_add_component.png)
+
+Attributes editor:
+Examine, modify, add/remove attributes of the selected component.
+Change visibility: show name, value or both; hide them.
+Inherited attributes (grayed out) are those available inside
+a symbol file. You can <kbd>right click-&gt;Promote</kbd> them,
+i.e. add to the schematic.
+![lepton_add_component](screenshots/lepton_attributes_editor.png)
 
