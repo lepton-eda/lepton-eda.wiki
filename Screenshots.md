@@ -77,8 +77,3 @@ schematic.gui::text-size</a> configuration parameter.
 <br />
 ![lepton_select_font](screenshots/lepton_select_font.png)
 <br />
-![lepton_select_font_2](screenshots/lepton_select_font_2.png)
-<br />
-![lepton_select_font_save_cfg](screenshots/lepton_select_font_save_cfg.png)
-<br />
-
