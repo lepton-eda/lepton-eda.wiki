@@ -1,24 +1,30 @@
 The classic screenshot: <a href='https://github.com/lepton-eda/lepton-eda/tree/master/examples/lightning_detector'>lightning detector</a> example schematic, dark color scheme:
 <br />
+<br />
 ![lepton_lightning_classic](screenshots/lepton_lightning_classic.png)
+<br />
 <br />
 
 lepton-schematic 1.9.8 under [CYGWIN](https://cygwin.com/) on Windows 7:
 <br />
+<br />
 ![Screenshot by dmn](screenshots/lepton_cygwin_sep2019.png)
 <br />
+<br />
 
-Add component dialog:
+<u>Add Component Dialog</u>
 <br />
 Working with symbol libraries: searchable tree of available symbols,
 preview, a list of current component's attributes
 (configurable: <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-gschem.library'>schematic.library::component-attributes</a>).
 The "In Use" tab lists symbols already added to the schematic.
 <br />
+<br />
 ![lepton_add_component](screenshots/lepton_add_component.png)
 <br />
+<br />
 
-Attributes editor:
+<u>Attributes Editor</u>
 <br />
 Examine, modify, add/remove attributes of the selected component.
 Change visibility: show name, value or both; hide them.
@@ -26,20 +32,23 @@ Inherited attributes (grayed out) are those available inside
 a symbol file. You can <kbd>right click-&gt;Promote</kbd> them,
 i.e. add to the schematic.
 <br />
-![lepton_add_component](screenshots/lepton_attributes_editor.png)
+<br />
+![lepton_attributes_editor](screenshots/lepton_attributes_editor.png)
 <br />
 <br />
 
-Page manager:
+<u>Page Manager</u>
 <br />
 Show opened schematic files. Examine parent/child relationship
 of hierarchical schematics, as well as schematics and symbols.
 Open and close pages, switch between them.
 <br />
+<br />
 ![lepton_page_manager](screenshots/lepton_page_manager.png)
 <br />
+<br />
 
-Color scheme editor:
+<u>Color Scheme Editor</u>
 <br />
 Design your own color scheme.
 <br />
@@ -57,13 +66,16 @@ page at graahnul-grom.github.io.
 <br />
 ![lepton_color_scheme_editor](screenshots/lepton_color_scheme_editor.png)
 <br />
+<br />
 
 Let us slightly adjust the colors. I think it's much better now:
 <br />
+<br />
 ![lepton_color_scheme_editor_2](screenshots/lepton_color_scheme_editor_2.png)
 <br />
+<br />
 
-Font selector:
+<u>Font Selector</u>
 <br />
 Use <kbd>Options-&gt;Font..</kbd> to select a schematic font:
 click <kbd>Apply</kbd> to see the changes,
@@ -76,4 +88,5 @@ schematic.gui::text-size</a> configuration parameter.
 <br />
 <br />
 ![lepton_select_font](screenshots/lepton_select_font.png)
+<br />
 <br />
