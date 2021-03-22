@@ -50,7 +50,7 @@ Open and close pages, switch between them.
 
 <u>Color Scheme Editor</u>
 <br />
-Design your own color scheme.
+Design your own color scheme (<kbd>View-&gt;Color Scheme Editor...</kbd>).
 <br />
 Choose the color you want to edit from the drop-down box,
 e.g. background, graphics or text.
@@ -84,7 +84,7 @@ permanently save them with <kbd>Save...</kbd>
 Please note that a font size shown in the font
 selection dialog only affects the preview there.
 To set the font size adjust the <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-text-size'>
-schematic.gui::text-size</a> configuration parameter.
+schematic.gui::text-size</a> configuration parameter (10 by default).
 <br />
 <br />
 ![lepton_select_font](screenshots/lepton_select_font.png)
