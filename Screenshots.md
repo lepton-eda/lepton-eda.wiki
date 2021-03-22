@@ -9,6 +9,7 @@ lepton-schematic 1.9.8 under [CYGWIN](https://cygwin.com/) on Windows 7:
 <br />
 
 Add component dialog:
+<br />
 Working with symbol libraries: searchable tree of available symbols,
 preview, a list of current component's attributes
 (configurable: <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-gschem.library'>schematic.library::component-attributes</a>).
@@ -18,6 +19,7 @@ The "In Use" tab lists symbols already added to the schematic.
 <br />
 
 Attributes editor:
+<br />
 Examine, modify, add/remove attributes of the selected component.
 Change visibility: show name, value or both; hide them.
 Inherited attributes (grayed out) are those available inside
@@ -29,6 +31,7 @@ i.e. add to the schematic.
 <br />
 
 Page manager:
+<br />
 Show opened schematic files. Examine parent/child relationship
 of hierarchical schematics, as well as schematics and symbols.
 Open and close pages, switch between them.
@@ -37,6 +40,7 @@ Open and close pages, switch between them.
 <br />
 
 Color scheme editor:
+<br />
 Design your own color scheme.
 <br />
 Choose the color you want to edit from the drop-down box,
@@ -60,6 +64,7 @@ Let us slightly adjust the colors. I think it's much better now:
 <br />
 
 Font selector:
+<br />
 Use <kbd>Options-&gt;Font..</kbd> to select a schematic font:
 click <kbd>Apply</kbd> to see the changes,
 permanently save them with <kbd>Save...</kbd>
