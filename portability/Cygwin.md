@@ -1,11 +1,16 @@
-The latest Lepton EDA [release 1.9.13](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.13-20201211)
+Lepton EDA releases [1.9.13](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.13-20201211)
+and [1.9.14](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.14-20210407)
 can easily be built and installed under `Cygwin`.
 <br />
+<br />
 Please note that `lepton-attrib`, the batch attribute editor,
-now depends on the `gtkextra` library. Though there is no
+now depends on the `gtkextra` library.
+<br />
+Though there is no
 readily available package in `Cygwin` distribution, you can
 download the source code from http://gtkextra.sourceforge.net
 (version 3.0.0 or higher, current version is 3.3.4).
+<br />
 Build and install it the usual way:
 `./configure --prefix=/usr/local && make && make install`.
 <br />
@@ -28,7 +33,7 @@ After that, the Lepton EDA suite should be installed in
 Please note that previous releases might not compile and/or
 work under `Cygwin` (except 1.9.10, you can find the
 instructions below). It is highly recommended to use the
-release 1.9.13.
+releases mentioned above.
 <br />
 <br />
 
