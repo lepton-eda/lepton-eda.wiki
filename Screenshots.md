@@ -90,3 +90,10 @@ schematic.gui::text-size</a> configuration parameter (10 by default).
 ![lepton_select_font](screenshots/lepton_select_font.png)
 <br />
 <br />
+
+Use lepton-schematic as a general-purpose drawing tool:
+<br />
+<br />
+![rocket_science](screenshots/rocket_science.png)
+<br />
+<br />
