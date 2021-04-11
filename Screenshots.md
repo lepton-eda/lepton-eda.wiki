@@ -37,6 +37,13 @@ i.e. add to the schematic.
 <br />
 <br />
 
+Add a new attribute:
+<br />
+<br />
+![lepton_add_attribute](screenshots/lepton_add_attribute.png)
+<br />
+<br />
+
 <u>Page Manager</u>
 <br />
 Show opened schematic files. Examine parent/child relationship
