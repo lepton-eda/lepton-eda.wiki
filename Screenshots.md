@@ -37,7 +37,9 @@ i.e. add to the schematic.
 <br />
 <br />
 
-Add a new attribute:
+Adding a new attribute.
+<br />
+Click on the expander to show/hide the "Add Attribute" section:
 <br />
 <br />
 ![lepton_add_attribute](screenshots/lepton_add_attribute.png)
