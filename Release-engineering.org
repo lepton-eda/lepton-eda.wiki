@@ -67,7 +67,8 @@ make release notes later.
 
 - In the toplevel /configure.ac/ file update the package version
   in the *AC_INIT* macro, the date in the *AX_GIT_VERSION* macro,
-  and update /liblepton/'s and /libleptonrenderer/'s shared
+  and update /liblepton/'s, /libleptongui/'s, and
+  /libleptonattrib/'s shared
   library versions (the libraries' *so* versions should follow
   what is described in [[https://sourceware.org/autobook/autobook/autobook_61.html][Autobook's Library Versioning]] chapter ([[https://autotools.io/libtool/version.html][here]]
   is probably a bit more comprehensible description)).
@@ -79,7 +80,7 @@ make release notes later.
 #+BEGIN_COMMENT
 Things should be done as written: first version changing, then
 generating of auto-generated files. Though I prefer committing
-them in the reverse sequence, to make things looking prettier.
+them in the reverse order, to make things looking prettier.
 #+END_COMMENT
 
 - Run tests:
