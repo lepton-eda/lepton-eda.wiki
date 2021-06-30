@@ -106,3 +106,20 @@ Use lepton-schematic as a general-purpose drawing tool:
 ![rocket_science](screenshots/rocket_science.png)
 <br />
 <br />
+
+<u>Macro widget</u>
+<br />
+Press <kbd>:</kbd> to open the prompt: execute Guile code directly in lepton-schematic.
+<br />
+It supports command history:
+<br />
+<br />
+![lepton_macro_history](screenshots/lepton_macro_history.png)
+<br />
+<br />
+and commands autocompletion:
+<br />
+<br />
+![lepton_macro_autocomplete](screenshots/lepton_macro_autocomplete.png)
+<br />
+<br />
