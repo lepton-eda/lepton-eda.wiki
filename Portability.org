@@ -4,6 +4,7 @@
 - [[Ubuntu][Ubuntu]]
 - [[Cygwin][Cygwin]]
 - [[FreeBSD][FreeBSD]]
+- [[OpenBSD][OpenBSD]]
 - [[Slackware][Slackware]]
 - [[Gentoo][Gentoo]]
 - [[Fedora][Fedora]]
