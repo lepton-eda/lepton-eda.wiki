@@ -1,5 +1,6 @@
-Lepton EDA releases [1.9.13](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.13-20201211)
-and [1.9.14](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.14-20210407)
+Lepton EDA releases [1.9.13](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.13-20201211),
+[1.9.14](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.14-20210407) and
+[1.9.16](https://github.com/lepton-eda/lepton-eda/releases/tag/1.9.16-20210731)
 can easily be built and installed under `Cygwin`.
 <br />
 <br />
@@ -30,7 +31,7 @@ make LDFLAGS="-no-undefined" install
 After that, the Lepton EDA suite should be installed in
 `/usr/local/` and ready to use.
 
-Please note that previous releases might not compile and/or
+Please note that other releases might not compile and/or
 work under `Cygwin` (except 1.9.10, you can find the
 instructions below). It is highly recommended to use the
 releases mentioned above.
