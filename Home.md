@@ -9,7 +9,7 @@ Our *λεπτόν* to FOSS EDA world.
 ## Documentation and Examples
 
 ### Configuration
-* [`Configuration Settings`](Configuration-Settings) [`Lepton Attributes`](Attributes)
+* [`Configuration Settings`](https://lepton-eda.github.io/lepton-manual.html/Configuration.html) [`Lepton Attributes`](Attributes)
 
 ### Portability
 * [`Debian`](Debian) [`Ubuntu`](Ubuntu) [`Cygwin`](Cygwin) [`FreeBSD`](FreeBSD) [`OpenBSD`](OpenBSD) [`Slackware`](Slackware) [`Gentoo`](Gentoo) [`Fedora`](Fedora) [`Arch`](Arch) [`OSX`](OSX)

@@ -16,7 +16,7 @@ lepton-schematic 1.9.8 under [CYGWIN](https://cygwin.com/) on Windows 7:
 <br />
 Working with symbol libraries: searchable tree of available symbols,
 preview, a list of current component's attributes
-(configurable: <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-gschem.library'>schematic.library::component-attributes</a>).
+(configurable: [schematic.library::component-attributes](https://lepton-eda.github.io/lepton-manual.html/schematic_002elibrary-group.html)).
 The "In Use" tab lists symbols already added to the schematic.
 <br />
 <br />
@@ -92,8 +92,9 @@ permanently save them with <kbd>Save...</kbd>
 <br />
 Please note that a font size shown in the font
 selection dialog only affects the preview there.
-To set the font size adjust the <a href='https://github.com/lepton-eda/lepton-eda/wiki/Configuration-Settings#user-content-text-size'>
-schematic.gui::text-size</a> configuration parameter (10 by default).
+To set the font size adjust the
+[schematic.gui::text-size](https://lepton-eda.github.io/lepton-manual.html/schematic_002egui-group.html)
+configuration parameter (10 by default).
 <br />
 <br />
 ![lepton_select_font](screenshots/lepton_select_font.png)
