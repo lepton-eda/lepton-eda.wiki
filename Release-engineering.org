@@ -90,6 +90,12 @@ them in the reverse order, to make things looking prettier.
   make check
 #+END_SRC
 
+#+BEGIN_COMMENT
+If something went wrong, please first make sure that you've
+removed cached pre-compiled chunks of old Scheme modules.  Just
+doing =rm -rf ~/.cache/guile/= makes things work in many cases.
+#+END_COMMENT
+
 - Open up all schematics in *schematic/examples*,
   *schematic/tests*, *netlist/examples* and *netlist/tests* and
   see if anything is shown correctly.
