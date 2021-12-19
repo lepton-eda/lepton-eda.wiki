@@ -26,7 +26,8 @@ new Lepton EDA release is as follows:
 - Update all the versions and dates in all man pages (really, now
   this is done automatically for pages containing the line
   =Copyright \(co 2017-@YEAR@ Lepton Developers.= and generated
-  from an *.in* file).
+  from an *.in* file, that is, for most of the pages; it would not
+  harm to check if some of them are still obsolete, though).
 
 - Update Copyright lines in [[https://github.com/lepton-eda/lepton-eda/blob/master/README.md][README]] and all changed files.  You can
   filter files changed since the previous release, e.g., as
