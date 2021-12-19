@@ -1,5 +1,11 @@
 * Lepton EDA portability
 
+Obviously, we cannot list all the distributions Lepton EDA is
+included in.  Please google for the distribution you're interested
+in or use such sites as
+[[https://repology.org/project/lepton-eda/versions][repology.org]]
+for looking up for it.
+
 - [[Debian][Debian]]
 - [[Ubuntu][Ubuntu]]
 - [[Cygwin][Cygwin]]
