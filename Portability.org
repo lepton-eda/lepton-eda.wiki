@@ -10,3 +10,4 @@
 - [[Fedora][Fedora]]
 - [[Arch][Arch]]
 - [[OSX][OSX]]
+- [[Guix][Guix]]

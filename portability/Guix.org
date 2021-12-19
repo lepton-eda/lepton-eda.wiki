@@ -1,0 +1,5 @@
+* Guix
+
+Guix has recipes for Lepton EDA packages of versions 1.9.11 and
+[[https://guix.gnu.org/en/packages/lepton-eda-1.9.14-20210407/][1.9.14]].
+The latter one is included in Guix 1.3.
