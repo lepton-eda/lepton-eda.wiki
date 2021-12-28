@@ -6,3 +6,6 @@ Lepton EDA has been added to the SlackBuilds.org repository
 - [[https://slackbuilds.org/repository/14.2/development/lepton-eda/][Slackbuilds.org page]]
 - [[https://github.com/graahnul-grom/slackware-lepton-eda][Github repository (SlackBuild)]]
 
+Note: at the moment it's not possible to upload the latest version
+to SlackBuilds.org repository (while waiting for upcoming Slackware release 15.0).
+Please use SlackBuild from the github repository.
