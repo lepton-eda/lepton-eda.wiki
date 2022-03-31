@@ -27,3 +27,7 @@ The workaround for this version is to install corresponding
 `libgtk2.0-dev`, or download and install a newer `lepton-eda`
 package directly from the Debian repository.  See [#873](https://github.com/lepton-eda/lepton-eda/issues/873) for more
 info on this bug.
+
+Hints on Lepton installation in
+[Ubuntu app](https://ubuntu.com/wsl)
+under Windows are described [here](Windows).

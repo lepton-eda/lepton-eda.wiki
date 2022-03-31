@@ -1,0 +1,18 @@
+* Windows
+
+There are at least two known ways of how to install Lepton on
+Windows:
+
+- [[#cygwin][Cygwin]]
+- [[#wsl][WSL]]
+
+** Cygwin
+   How to install Lepton under Cygwin is described [[Cygwin][here]].
+
+** WSL
+   [[https://ubuntu.com/wsl][WSL]] AKA *Ubuntu app* is the way to install *Ubuntu* packages
+   under Windows.  It was reported in [[https://github.com/lepton-eda/lepton-eda/issues/871][#871]] that you can
+   successfully install Lepton on Windows 10.  If you have any
+   issues with installing or launching =lepton-schematic=, please
+   see the solution by the topic starter at the issue page and
+   [[https://wiki.ubuntu.com/WSL#Running_Graphical_Applications][this wiki page]].

@@ -17,3 +17,4 @@ for looking up for it.
 - [[Arch][Arch]]
 - [[OSX][OSX]]
 - [[Guix][Guix]]
+- [[Windows][Windows]]
