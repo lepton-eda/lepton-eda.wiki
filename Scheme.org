@@ -23,6 +23,8 @@ hints.  Here are only some links to hot topics:
 - [[https://docs.racket-lang.org/style/Choosing_the_Right_Construct.html#%28part._.Expressions%29][Don’t nest expressions too deeply]].
 - [[https://docs.racket-lang.org/style/Textual_Matters.html][Textual matters]]: parentheses, indentation, naming and such.
 
+Please note, too deep expression nesting and many parentheses may
+lead to depression and even poison your cat.
 ** =set!= vs =let=
 *** =set!=
 =set!= is often used by people having programming background in
