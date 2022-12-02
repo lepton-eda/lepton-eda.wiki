@@ -6,6 +6,19 @@ Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraha
 * Programming
 ** =set!= vs =let=
 *** =set!=
+=set!= is often used by people having programming background in
+languages like C that foster
+[[https://en.wikipedia.org/wiki/Imperative_programming][imperative
+programming]] style.  While Scheme allows writing programs in any
+paradigm,
+[[https://en.wikipedia.org/wiki/Functional_programming][functional
+programming]] is the preferred paradigm since its invention.
+Functional programming is helpful as it allows for eliminating
+side effects, ensuring
+[[https://en.wikipedia.org/wiki/Referential_transparency][referential
+transparency]], reducing the amount of bugs, facilitating
+debugging and testing.
+
 =set!= is about mutation of existing bindings, hence about [[https://en.wikipedia.org/wiki/Side_effect_(computer_science)][side effects]].
 
 =set!= is not just like an assignment operator in other languages, [[https://www.gnu.org/software/guile/manual/html_node/Variables-and-the-VM.html#Variables-and-the-VM][it causes overhead and indirectness]]:
