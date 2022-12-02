@@ -20,6 +20,9 @@ transparency]], reducing the amount of bugs, facilitating
 debugging and testing.
 
 =set!= is about mutation of existing bindings, hence about [[https://en.wikipedia.org/wiki/Side_effect_(computer_science)][side effects]].
+Quote from [[http://www.paulgraham.com/onlisp.html][On Lisp]] by Paul Graham:
+
+/Functional programming means writing programs which work by returning values instead of by performing side-effects.  Side-effects include destructive changes to objects ... and assignments to variables... If side-effects are few and localized, programs become easier to read, test, and debug.../
 
 =set!= is not just like an assignment operator in other languages, [[https://www.gnu.org/software/guile/manual/html_node/Variables-and-the-VM.html#Variables-and-the-VM][it causes overhead and indirectness]]:
 
