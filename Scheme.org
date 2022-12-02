@@ -10,6 +10,19 @@ Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraha
 - [[https://schemers.org/]['(schemers . org)]] provides a lot of valuable links
 
 * Programming
+** Style
+[[https://docs.racket-lang.org/style/index.html][Racket Style Guide]] has nice examples of good and bad programming
+style when writing code in Scheme.  While not all there is
+suitable for Scheme since Racket a peculiar Scheme, most of the
+text matters.
+
+It is encouraged to read all the chapter since it has many useful
+hints.  Here are only some links to hot topics:
+
+- [[https://docs.racket-lang.org/style/Choosing_the_Right_Construct.html#%28part._.Definitions%29][Prefer =define= over =let= if possible]].
+- [[https://docs.racket-lang.org/style/Choosing_the_Right_Construct.html#%28part._.Expressions%29][Don’t nest expressions too deeply]].
+- [[https://docs.racket-lang.org/style/Textual_Matters.html][Textual matters]]: parentheses, indentation, naming and such.
+
 ** =set!= vs =let=
 *** =set!=
 =set!= is often used by people having programming background in
