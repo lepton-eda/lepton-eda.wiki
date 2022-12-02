@@ -37,7 +37,7 @@ indirection .../
 generally should be avoided.
 
 *** =let=
-Scheme is lexically scoped LISP and =let= helps you to limit and maintain a local scope some variable is defined in.  
+Scheme is lexically scoped LISP and =let= helps you to limit and maintain a local scope some variable is defined in.
 
 In complex code it is helpful to name variables on different levels differently.
 Compare:
