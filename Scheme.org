@@ -2,3 +2,20 @@
 Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraham.com/avg.html][powerful]] and based on [[http://www.paulgraham.com/diff.html][great fundamental concepts]].
 
 [[https://www.gnu.org/software/guile/][Guile]] is one of [[http://community.schemewiki.org/?scheme-faq-standards#implementations][Scheme implementations]] and is the preferred extension language system for the [[https://www.gnu.org][GNU Project]].
+
+* Programming
+** =set!= vs =let=
+*** =set!=
+=set!= is about mutation of existing bindings, hence about [[https://en.wikipedia.org/wiki/Side_effect_(computer_science)][side effects]].
+
+=set!= is not just like an assignment operator in other languages, [[https://www.gnu.org/software/guile/manual/html_node/Variables-and-the-VM.html#Variables-and-the-VM][it causes overhead and indirectness]]:
+
+/... ‘set!’, actually forces an extra memory allocation and
+indirection .../
+
+=set!= is even prohibited in [[https://www.gnu.org/software/guile/manual/html_node/Sandboxed-Evaluation.html][some circumstances]], a quote:
+
+/... Mutation may allow a sandboxed evaluation to break some invariant in users of data supplied to it. A lot of code culturally doesn’t expect mutation... we don’t currently have an easy way to disallow set! to an imported binding, so currently no binding set includes set!.../
+
+*Bottom line:* While =set!= may be useful in several cases, it
+generally should be avoided.
