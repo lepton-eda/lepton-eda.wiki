@@ -35,3 +35,36 @@ indirection .../
 
 *Bottom line:* While =set!= may be useful in several cases, it
 generally should be avoided.
+
+* Functional vs imperative style
+** Example
+
+Look at this contrived example of imperative style:
+#+BEGIN_SRC scheme
+(define (imp x)
+  (let ((y #f)
+        (z #f)
+        (sqr #f))
+    (set! y (car x))
+    (set! z (cdr x))
+    (set! sqr (* y y))
+    (cons z sqr)))
+#+END_SRC
+
+This function written in functional style may look like:
+
+#+BEGIN_SRC scheme
+(define (func x)
+  (let ((y (car x)))
+    (cons (cdr x) (* y y))))
+#+END_SRC
+
+Both functions return the same results:
+#+BEGIN_EXAMPLE
+scheme@(guile-user)> (imp '(3 . 5))
+$1 = (5 . 9)
+scheme@(guile-user)> (func '(3 . 5))
+$2 = (5 . 9)
+#+END_EXAMPLE
+
+Which one is more readable?
