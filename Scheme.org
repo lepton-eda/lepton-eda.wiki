@@ -36,6 +36,38 @@ indirection .../
 *Bottom line:* While =set!= may be useful in several cases, it
 generally should be avoided.
 
+*** =let=
+Scheme is lexically scoped LISP and =let= helps you to limit and maintain a local scope some variable is defined in.  
+
+In complex code it is helpful to name variables on different levels differently.
+Compare:
+
+#+BEGIN_SRC scheme
+(let ((x 1))
+  ;; some code...
+  (let ((x 2))
+    ;; some code...
+    (set! x 0)
+    (let ((x 3))
+      ;; some code...
+    ...
+    ;; What value is displayed here?
+    (display x)
+    ...
+
+(let ((x 1))
+  ;; some code...
+  (let ((x1 2))
+    ;; some code...
+    (set! x 0)
+    (let ((x2 3))
+      ;; some code...
+    ...
+    ;; No doubts what value is displayed.
+    (display x1)
+    ...
+#+END_SRC
+
 * Functional vs imperative style
 ** Example
 
