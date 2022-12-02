@@ -1,0 +1,4 @@
+* Lepton tools are written in Guile Scheme
+Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraham.com/avg.html][powerful]] and based on [[http://www.paulgraham.com/diff.html][great fundamental concepts]].
+
+[[https://www.gnu.org/software/guile/][Guile]] is one of [[http://community.schemewiki.org/?scheme-faq-standards#implementations][Scheme implementations]] and is the preferred extension language system for the [[https://www.gnu.org][GNU Project]].
