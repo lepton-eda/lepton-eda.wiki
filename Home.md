@@ -27,7 +27,7 @@ Our *λεπτόν* to FOSS EDA world.
 
 ## Development
 
-* [`Roadmap`](Roadmap) [`Release Engineering`](Release-engineering) [`Coverity Scan`](Coverity-Scan)
+* [`Roadmap`](Roadmap) [`Release Engineering`](Release-engineering) [`Coverity Scan`](Coverity-Scan) [`Scheme`](scheme)
 
 ### Blueprints
 * [`Resource libraries`](Resource-libraries) [`Composite signal support`](Composite-signal-support) [`Menu and Toolbar system`](Menu-and-toolbar-system) [`Per project libraries`](Per-project-symbol-and-source-libraries)
