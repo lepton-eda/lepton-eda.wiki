@@ -3,6 +3,12 @@ Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraha
 
 [[https://www.gnu.org/software/guile/][Guile]] is one of [[http://community.schemewiki.org/?scheme-faq-standards#implementations][Scheme implementations]] and is the preferred extension language system for the [[https://www.gnu.org][GNU Project]].
 
+* Reading
+** Guile
+- [[https://www.gnu.org/software/guile/manual/][GNU Guile Reference Manual]]
+** Scheme
+- [[https://schemers.org/]['(schemers . org)]] provides a lot of valuable links
+
 * Programming
 ** =set!= vs =let=
 *** =set!=
