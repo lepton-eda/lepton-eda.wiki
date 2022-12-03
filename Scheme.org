@@ -121,3 +121,31 @@ $2 = (5 . 9)
 #+END_EXAMPLE
 
 Which one is more readable?
+
+* Editing
+
+** Emacs
+Admittably, *Emacs* is the best editor for editing Scheme code
+(I'm deliberately counting out *DrRacket* here as it is specially
+designed for /Racket/).
+
+There are several packages for *Emacs* that facilitate coding in
+Scheme even more:
+
+- https://www.nongnu.org/geiser/ /Geiser/ is a Scheme porcelain
+  inside Emacs, it provides a generic Emacs/Scheme interaction
+  mode, featuring an enhanced REPL and a set of minor modes
+  improving Emacs' basic scheme major mode.
+- https://paredit.org /Paredit/ or
+  https://github.com/abo-abo/lispy /Lispy/  (vi-like Paredit) are
+  greate modes for editing S-expressions.
+- /Rainbow-delimiters/ highlights parens according to their depth.
+
+** Vi-like editors
+I'm not aware of any special extensions for editing Lisp/Scheme in
+*Vi*-like editors, please let me know if you know something and
+want it to be mentioned here.
+
+FWIW, *Emacs* can work in Vi-like mode. The /Evil/ mode along with
+the /Lispy/ or /Evil-lispy/ package may be the way to try working
+in *Emacs* without throwing out your vi-editing habits.
