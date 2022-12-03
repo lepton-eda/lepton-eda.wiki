@@ -132,14 +132,12 @@ designed for /Racket/).
 There are several packages for *Emacs* that facilitate coding in
 Scheme even more:
 
-- https://www.nongnu.org/geiser/ /Geiser/ is a Scheme porcelain
-  inside Emacs, it provides a generic Emacs/Scheme interaction
-  mode, featuring an enhanced REPL and a set of minor modes
-  improving Emacs' basic scheme major mode.
-- https://paredit.org /Paredit/ or
-  https://github.com/abo-abo/lispy /Lispy/  (vi-like Paredit) are
-  greate modes for editing S-expressions.
-- /Rainbow-delimiters/ highlights parens according to their depth.
+- [[https://www.nongnu.org/geiser/][Geiser]] is a Scheme porcelain inside Emacs, it provides a generic
+  Emacs/Scheme interaction mode, featuring an enhanced REPL and a
+  set of minor modes improving Emacs' basic scheme major mode.
+- [[https://paredit.org][Paredit]] or [[https://github.com/abo-abo/lispy][Lispy]] (vi-like Paredit) are greate modes for editing
+  S-expressions.
+- [[https://github.com/Fanael/rainbow-delimiters][Rainbow-delimiters]] highlights parens according to their depth.
 
 ** Vi-like editors
 I'm not aware of any special extensions for editing Lisp/Scheme in
