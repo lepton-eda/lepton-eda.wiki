@@ -54,8 +54,8 @@ indirection .../
 
 /... Mutation may allow a sandboxed evaluation to break some invariant in users of data supplied to it. A lot of code culturally doesn’t expect mutation... we don’t currently have an easy way to disallow set! to an imported binding, so currently no binding set includes set!.../
 
-*Bottom line:* While =set!= may be useful in several cases, it
-generally should be avoided.
+*Bottom line:* Use =set!= to assign toplevel variables and data in
+closures, and avoid using it in other local contexts.
 
 *** =let=
 Scheme is lexically scoped LISP and =let= helps you to limit and maintain a local scope some variable is defined in.
