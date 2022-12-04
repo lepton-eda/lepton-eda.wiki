@@ -13,11 +13,11 @@ Scheme is a simple but elegant dialect of LISP and LISP's are [[http://paulgraha
 ** Style
 [[https://docs.racket-lang.org/style/index.html][Racket Style Guide]] has nice examples of good and bad programming
 style when writing code in Scheme.  While not all there is
-suitable for Scheme since Racket a peculiar Scheme, most of the
+suitable for Scheme since Racket is a peculiar Scheme, most of the
 text matters.
 
-It is encouraged to read all the chapter since it has many useful
-hints.  Here are only some links to hot topics:
+It is encouraged to read all the chapter at the link since it has
+many useful hints.  Here are only some links to hot topics:
 
 - [[https://docs.racket-lang.org/style/Choosing_the_Right_Construct.html#%28part._.Definitions%29][Prefer =define= over =let= if possible]].
 - [[https://docs.racket-lang.org/style/Choosing_the_Right_Construct.html#%28part._.Expressions%29][Don’t nest expressions too deeply]].
@@ -135,7 +135,7 @@ Scheme even more:
 - [[https://www.nongnu.org/geiser/][Geiser]] is a Scheme porcelain inside Emacs, it provides a generic
   Emacs/Scheme interaction mode, featuring an enhanced REPL and a
   set of minor modes improving Emacs' basic scheme major mode.
-- [[https://paredit.org][Paredit]] or [[https://github.com/abo-abo/lispy][Lispy]] (vi-like Paredit) are greate modes for editing
+- [[https://paredit.org][Paredit]] or [[https://github.com/abo-abo/lispy][Lispy]] (vi-like Paredit) are great modes for editing
   S-expressions.
 - [[https://github.com/Fanael/rainbow-delimiters][Rainbow-delimiters]] highlights parens according to their depth.
 
