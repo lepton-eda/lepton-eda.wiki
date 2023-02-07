@@ -8,7 +8,7 @@ Ubuntu 20.10 ("groovy").
 
 Users of Ubuntu 20.04 ("focal") LTS (Long Term Support) are
 encouraged to download the Ubuntu 20.10 package `lepton-eda_1.9.11`
-from https://packages.ubuntu.com/groovy/lepton-eda and install
+and install
 it instead of the release 1.9.10 provided by their distribution.
 In case 1.9.10 or earlier release was previously installed and used,
 the Guile cache must be cleared by deleting the `~/.cache/guile`
